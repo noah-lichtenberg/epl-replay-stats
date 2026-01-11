@@ -1,0 +1,1179 @@
+game_id,format,generation,game_type,turns,start_ts,end_ts,duration_sec,player,side,opponent,winner,kills,deaths,damage_dealt_pct,damage_taken_pct,hp_restored_pct,pivot_moves_pct,pivot_moves_num,pivot_moves_den,switches,zoroark_on_p1,zoroark_on_p2,zoroark_on_either,zoroark_form_p1,zoroark_form_p2
+gen9ubers-2034429019,[Gen 9] Ubers,9,singles,82,1705184505,1705186460,1955,oberon123,p1,Catalyxx,1,5,2,960.0,965.0,551.0,18.75,12,64,32,0,0,0,none,none
+gen9ubers-2034429019,[Gen 9] Ubers,9,singles,82,1705184505,1705186460,1955,Catalyxx,p2,oberon123,0,2,6,751.0,1046.0,379.0,4.545,3,66,22,0,0,0,none,none
+gen9anythinggoes-2130301655,[Gen 9] Anything Goes,9,singles,29,1716651874,1716652633,759,On_we_clash,p1,nom2.0,0,2,6,288.0,195.0,31.0,5.0,1,20,13,0,0,0,none,none
+gen9anythinggoes-2130301655,[Gen 9] Anything Goes,9,singles,29,1716651874,1716652633,759,nom2.0,p2,On_we_clash,1,6,2,183.0,288.0,0.0,25.0,5,20,15,0,0,0,none,none
+gen9anythinggoes-2182879360,[Gen 9] Anything Goes,9,singles,25,1724023035,1724023984,949,On_we_clash,p1,Catalyxx,1,6,4,428.0,399.0,0.0,0.0,0,18,10,0,0,0,none,none
+gen9anythinggoes-2182879360,[Gen 9] Anything Goes,9,singles,25,1724023035,1724023984,949,Catalyxx,p2,On_we_clash,0,4,6,343.0,428.0,101.0,0.0,0,17,11,0,0,0,none,none
+gen9anythinggoes-2245906073,[Gen 9] Anything Goes,9,singles,32,1731891259,1731892137,878,jp789012,p1,therealtoad999,1,6,3,331.0,344.0,0.0,4.0,1,25,11,0,0,0,none,none
+gen9anythinggoes-2245906073,[Gen 9] Anything Goes,9,singles,32,1731891259,1731892137,878,therealtoad999,p2,jp789012,0,2,6,323.0,401.0,0.0,5.263,1,19,14,0,0,0,none,none
+gen9draft-2284486276,[Gen 9] Draft,9,singles,22,1737355027,1737355826,799,oberon123,p1,Hunkadunks,1,4,2,337.0,295.0,130.0,5.263,1,19,6,0,0,0,none,none
+gen9draft-2284486276,[Gen 9] Draft,9,singles,22,1737355027,1737355826,799,Hunkadunks,p2,oberon123,0,1,6,295.0,483.0,167.0,13.333,2,15,12,0,0,0,none,none
+gen9draft-2351991162,[Gen 9] Draft,9,singles,21,1745784777,1745785641,864,PKMNSGaming!,p1,Deven711,0,4,6,217.0,280.0,0.0,0.0,0,12,11,0,0,0,none,none
+gen9draft-2351991162,[Gen 9] Draft,9,singles,21,1745784777,1745785641,864,Deven711,p2,PKMNSGaming!,1,6,4,280.0,217.0,0.0,6.25,1,16,10,0,0,0,none,none
+gen9natdexdraft-2405675433,[Gen 9] NatDex Draft,9,singles,36,1752960992,1752962290,1298,cool260,p1,Ninfire,1,6,4,401.0,323.0,0.0,17.857,5,28,15,0,0,0,none,none
+gen9natdexdraft-2405675433,[Gen 9] NatDex Draft,9,singles,36,1752960992,1752962290,1298,Ninfire,p2,cool260,0,4,6,317.0,401.0,0.0,0.0,0,23,15,0,0,0,none,none
+gen9natdexdraft-2468740448,[Gen 9] NatDex Draft,9,singles,30,1761435527,1761436711,1184,cookiecorner,p1,radicate,1,5,5,305.0,378.0,116.0,39.13,9,23,17,0,0,0,none,none
+gen9natdexdraft-2468740448,[Gen 9] NatDex Draft,9,singles,30,1761435527,1761436711,1184,radicate,p2,cookiecorner,0,5,6,342.0,385.0,62.0,14.286,3,21,14,0,0,0,none,none
+gen9ubers-2034555677,[Gen 9] Ubers,9,singles,20,1705197263,1705198120,857,PKMNSGaming!,p1,Donjozo,1,4,5,117.0,419.0,50.0,7.692,1,13,12,0,0,0,none,none
+gen9ubers-2034555677,[Gen 9] Ubers,9,singles,20,1705197263,1705198120,857,Donjozo,p2,PKMNSGaming!,0,4,6,419.0,117.0,0.0,13.333,2,15,9,0,0,0,none,none
+gen9anythinggoes-2130544913,[Gen 9] Anything Goes,9,singles,21,1716681615,1716682563,948,Oberon123,p1,jp789012,1,6,3,271.0,300.0,56.0,0.0,0,14,8,0,0,0,none,none
+gen9anythinggoes-2130544913,[Gen 9] Anything Goes,9,singles,21,1716681615,1716682563,948,jp789012,p2,Oberon123,0,2,6,270.0,271.0,0.0,12.5,2,16,10,0,0,0,none,none
+gen9draft-2182355641,[Gen 9] Draft,9,singles,40,1723952012,1723953085,1073,ninfire,p1,nom2.0,1,5,2,421.0,288.0,40.0,7.143,2,28,15,0,0,0,none,none
+gen9draft-2182355641,[Gen 9] Draft,9,singles,40,1723952012,1723953085,1073,nom2.0,p2,ninfire,0,2,6,288.0,439.0,46.0,19.231,5,26,23,0,0,0,none,none
+gen9draft-2245901019,[Gen 9] Draft,9,singles,18,1731890601,1731891145,544,nomthesnommom,p1,PKMNSGaming!,0,2,6,222.0,289.0,0.0,16.667,2,12,9,0,0,0,none,none
+gen9draft-2245901019,[Gen 9] Draft,9,singles,18,1731890601,1731891145,544,PKMNSGaming!,p2,nomthesnommom,1,5,2,240.0,234.0,54.0,0.0,0,13,7,0,0,0,none,none
+gen9draft-2352145215,[Gen 9] Draft,9,singles,27,1745802563,1745803182,619,Ninfire,p1,Zrik,1,5,1,247.0,341.0,40.0,0.0,0,17,11,0,0,0,none,none
+gen9draft-2352145215,[Gen 9] Draft,9,singles,27,1745802563,1745803182,619,Zrik,p2,Ninfire,0,1,6,341.0,247.0,15.0,28.571,4,14,19,0,0,0,none,none
+gen9natdexdraft-2405512780,[Gen 9] NatDex Draft,9,singles,25,1752939516,1752940479,963,NYSleepy,p1,benny22223,1,6,2,163.0,261.0,0.0,14.286,2,14,14,0,0,0,none,none
+gen9natdexdraft-2405512780,[Gen 9] NatDex Draft,9,singles,25,1752939516,1752940479,963,benny22223,p2,NYSleepy,0,2,6,261.0,238.0,40.0,14.286,2,14,13,0,0,0,none,none
+gen9natdexdraft-2469362375,[Gen 9] NatDex Draft,9,singles,63,1761528791,1761530211,1420,Zrik,p1,therealtoad999,0,2,6,330.0,550.0,195.0,17.949,7,39,28,0,0,0,none,none
+gen9natdexdraft-2469362375,[Gen 9] NatDex Draft,9,singles,63,1761528791,1761530211,1420,therealtoad999,p2,Zrik,1,6,2,550.0,330.0,0.0,1.923,1,52,12,0,0,0,none,none
+gen9ubers-2032635775,[Gen 9] Ubers,9,singles,23,1704995195,1704995718,523,Vecna4,p1,On_we_clash,1,6,5,276.0,253.0,0.0,0.0,0,18,8,0,0,0,none,none
+gen9ubers-2032635775,[Gen 9] Ubers,9,singles,23,1704995195,1704995718,523,On_we_clash,p2,Vecna4,0,5,6,253.0,307.0,0.0,0.0,0,18,8,0,0,0,none,none
+gen9anythinggoes-2131009393,[Gen 9] Anything Goes,9,singles,30,1716751300,1716752957,1657,Tripachuu,p1,PKMNSGaming!,0,0,6,338.0,613.0,251.0,4.545,1,22,12,0,0,0,none,none
+gen9anythinggoes-2131009393,[Gen 9] Anything Goes,9,singles,30,1716751300,1716752957,1657,PKMNSGaming!,p2,Tripachuu,1,5,0,541.0,338.0,0.0,39.286,11,28,16,0,0,0,none,none
+gen9draft-2182906130,[Gen 9] Draft,9,singles,119,1724026119,1724027784,1665,Pakuiui,p1,koreki,1,5,5,848.0,1161.0,439.0,17.568,13,74,63,0,0,0,none,none
+gen9draft-2182906130,[Gen 9] Draft,9,singles,119,1724026119,1724027784,1665,koreki,p2,Pakuiui,0,4,6,870.0,1063.0,716.0,36.842,28,76,69,0,0,0,none,none
+gen9draft-2245863965,[Gen 9] Draft,9,singles,24,1731885816,1731886538,722,ninfire,p1,Catalyxx,1,6,4,517.0,327.0,0.0,5.263,1,19,9,0,0,0,none,none
+gen9draft-2245863965,[Gen 9] Draft,9,singles,24,1731885816,1731886538,722,Catalyxx,p2,ninfire,0,4,6,303.0,517.0,39.0,0.0,0,18,8,0,0,0,none,none
+gen9anythinggoes-2285520775,[Gen 9] Anything Goes,9,singles,29,1737490585,1737491114,529,jp789012,p1,radicate,0,3,6,147.0,447.0,42.0,0.0,0,18,9,0,0,0,none,none
+gen9anythinggoes-2285520775,[Gen 9] Anything Goes,9,singles,29,1737490585,1737491114,529,radicate,p2,jp789012,1,6,3,417.0,147.0,0.0,10.714,3,28,6,0,0,0,none,none
+gen9draft-2352170690,[Gen 9] Draft,9,singles,38,1745805679,1745806318,639,nom2.0,p1,NYSleepy,0,5,6,503.0,447.0,35.0,26.923,7,26,20,0,0,0,none,none
+gen9draft-2352170690,[Gen 9] Draft,9,singles,38,1745805679,1745806318,639,NYSleepy,p2,nom2.0,1,6,5,435.0,503.0,120.0,0.0,0,29,13,0,0,0,none,none
+gen9natdexdraft-2406267957,[Gen 9] NatDex Draft,9,singles,30,1753053934,1753055762,1828,nom2.0,p1,the_loogie,0,4,6,350.0,420.0,57.0,33.333,7,21,18,0,0,0,none,none
+gen9natdexdraft-2406267957,[Gen 9] NatDex Draft,9,singles,30,1753053934,1753055762,1828,the_loogie,p2,nom2.0,1,5,4,384.0,361.0,0.0,40.0,8,20,22,0,0,0,none,none
+gen9natdexdraft-2469331695,[Gen 9] NatDex Draft,9,singles,20,1761524748,1761525330,582,cool260,p1,ferguma,0,3,6,270.0,323.0,0.0,0.0,0,13,7,0,0,0,none,none
+gen9natdexdraft-2469331695,[Gen 9] NatDex Draft,9,singles,20,1761524748,1761525330,582,ferguma,p2,cool260,1,6,3,323.0,270.0,0.0,6.25,1,16,9,0,0,0,none,none
+gen9anythinggoes-2033831241,[Gen 9] Anything Goes,9,singles,39,1705112652,1705114128,1476,Jtheking,p1,benny22223,1,6,2,408.0,353.0,91.0,10.0,3,30,17,0,0,0,none,none
+gen9anythinggoes-2033831241,[Gen 9] Anything Goes,9,singles,39,1705112652,1705114128,1476,benny22223,p2,Jtheking,0,1,6,206.0,457.0,112.0,16.0,4,25,18,0,0,0,none,none
+gen9ubers-2131101690,[Gen 9] Ubers,9,singles,13,1716762140,1716762676,536,Vecna4,p1,the_loogie,0,0,6,31.0,79.0,0.0,0.0,0,7,8,0,0,0,none,none
+gen9ubers-2131101690,[Gen 9] Ubers,9,singles,13,1716762140,1716762676,536,the_loogie,p2,Vecna4,1,6,0,79.0,56.0,0.0,7.692,1,13,2,0,0,0,none,none
+gen9anythinggoes-2182131424,[Gen 9] Anything Goes,9,singles,15,1723924135,1723924617,482,Zrik,p1,Deven711,0,0,6,94.0,351.0,0.0,40.0,2,5,10,0,0,0,none,none
+gen9anythinggoes-2182131424,[Gen 9] Anything Goes,9,singles,15,1723924135,1723924617,482,Deven711,p2,Zrik,1,6,0,351.0,94.0,0.0,0.0,0,10,6,0,0,0,none,none
+gen9draft-2245821677,[Gen 9] Draft,9,singles,25,1731880707,1731881359,652,the_loogie,p1,Deven711,0,1,6,291.0,200.0,0.0,11.111,2,18,12,0,0,0,none,none
+gen9draft-2245821677,[Gen 9] Draft,9,singles,25,1731880707,1731881359,652,Deven711,p2,the_loogie,1,5,2,200.0,291.0,56.0,0.0,0,15,11,0,0,0,none,none
+gen9draft-2288729888,[Gen 9] Draft,9,singles,40,1737924431,1737925551,1120,Clanksie,p1,therealtoad999,1,6,3,365.0,262.0,0.0,0.0,0,28,14,0,0,0,none,none
+gen9draft-2288729888,[Gen 9] Draft,9,singles,40,1737924431,1737925551,1120,therealtoad999,p2,Clanksie,0,2,6,152.0,365.0,0.0,4.167,1,24,17,0,0,0,none,none
+gen9draft-2351222099,[Gen 9] Draft,9,singles,30,1745683422,1745684721,1299,blakbackjk,p1,Destroyva,0,0,6,231.0,399.0,57.0,15.789,3,19,17,0,0,0,none,none
+gen9draft-2351222099,[Gen 9] Draft,9,singles,30,1745683422,1745684721,1299,Destroyva,p2,blakbackjk,1,6,2,399.0,358.0,36.0,7.692,2,26,9,0,0,0,none,none
+gen9natdexdraft-2405738732,[Gen 9] NatDex Draft,9,singles,45,1752970260,1752971310,1050,ferguma,p1,saurass,1,6,5,376.0,601.0,137.0,15.625,5,32,21,0,0,0,none,none
+gen9natdexdraft-2405738732,[Gen 9] NatDex Draft,9,singles,45,1752970260,1752971310,1050,saurass,p2,ferguma,0,5,6,601.0,376.0,50.0,12.903,4,31,18,0,0,0,none,none
+gen9natdexdraft-2469147857,[Gen 9] NatDex Draft,9,singles,17,1761502284,1761503150,866,Ninfire,p1,Destroyva,0,3,6,152.0,311.0,0.0,0.0,0,14,7,0,0,0,none,none
+gen9natdexdraft-2469147857,[Gen 9] NatDex Draft,9,singles,17,1761502284,1761503150,866,Destroyva,p2,Ninfire,1,4,3,249.0,152.0,0.0,15.385,2,13,8,0,0,0,none,none
+gen9ubers-2033792857,[Gen 9] Ubers,9,singles,36,1705108629,1705109608,979,ferguma,p1,the_loogie,1,6,0,400.0,372.0,25.0,33.333,8,24,18,0,0,0,none,none
+gen9ubers-2033792857,[Gen 9] Ubers,9,singles,36,1705108629,1705109608,979,the_loogie,p2,ferguma,0,0,6,372.0,469.0,0.0,9.091,2,22,17,0,0,0,none,none
+gen9anythinggoes-2131160168,[Gen 9] Anything Goes,9,singles,39,1716770016,1716771150,1134,NYSleepy,p1,bradybunchbtd,1,5,2,251.0,413.0,219.0,8.333,2,24,19,0,0,0,none,none
+gen9anythinggoes-2131160168,[Gen 9] Anything Goes,9,singles,39,1716770016,1716771150,1134,bradybunchbtd,p2,NYSleepy,0,2,6,413.0,288.0,0.0,16.667,4,24,22,0,0,0,none,none
+gen9draft-2182793337,[Gen 9] Draft,9,singles,41,1724013504,1724014019,515,Donjozo,p1,ferguma,0,3,6,397.0,418.0,0.0,26.667,8,30,23,0,0,0,none,none
+gen9draft-2182793337,[Gen 9] Draft,9,singles,41,1724013504,1724014019,515,ferguma,p2,Donjozo,1,6,3,418.0,397.0,137.0,20.0,6,30,18,0,0,0,none,none
+gen9draft-2245363426,[Gen 9] Draft,9,singles,28,1731810104,1731810961,857,Pakuiui,p1,NYSleepy,1,6,4,527.0,381.0,0.0,0.0,0,18,15,0,0,0,none,none
+gen9draft-2245363426,[Gen 9] Draft,9,singles,28,1731810104,1731810961,857,NYSleepy,p2,Pakuiui,0,3,6,381.0,527.0,0.0,40.0,8,20,20,0,0,0,none,none
+gen9draft-2287703650,[Gen 9] Draft,9,singles,24,1737769236,1737770022,786,ninfire,p1,blakbackjk,1,6,0,394.0,205.0,0.0,14.286,3,21,6,0,0,0,none,none
+gen9draft-2287703650,[Gen 9] Draft,9,singles,24,1737769236,1737770022,786,blakbackjk,p2,ninfire,0,0,6,205.0,394.0,0.0,16.667,2,12,13,0,0,0,none,none
+gen9draft-2351489776,[Gen 9] Draft,9,singles,31,1745714323,1745715254,931,clissimo,p1,cookiecorner,0,3,6,240.0,376.0,0.0,6.667,1,15,19,0,0,0,none,none
+gen9draft-2351489776,[Gen 9] Draft,9,singles,31,1745714323,1745715254,931,cookiecorner,p2,clissimo,1,6,3,376.0,240.0,0.0,4.545,1,22,12,0,0,0,none,none
+gen9natdexdraft-2406292991,[Gen 9] NatDex Draft,9,singles,36,1753057435,1753058566,1131,blakbackjk,p1,therealtoad999,0,2,6,350.0,409.0,6.0,0.0,0,22,19,0,0,0,none,none
+gen9natdexdraft-2406292991,[Gen 9] NatDex Draft,9,singles,36,1753057435,1753058566,1131,therealtoad999,p2,blakbackjk,1,5,2,409.0,356.0,4.0,7.407,2,27,13,0,0,0,none,none
+gen9natdexdraft-2469219359,[Gen 9] NatDex Draft,9,singles,38,1761510677,1761511328,651,puptup,p1,LARGE MEATY KLAWFS,1,6,4,764.0,228.0,0.0,0.0,0,30,11,0,0,0,none,none
+gen9natdexdraft-2469219359,[Gen 9] NatDex Draft,9,singles,38,1761510677,1761511328,651,LARGE MEATY KLAWFS,p2,puptup,0,3,6,228.0,776.0,383.0,0.0,0,25,14,0,0,0,none,none
+gen9anythinggoes-2032555072,[Gen 9] Anything Goes,9,singles,26,1704988890,1704989470,580,dooley DLC,p1,Puptup,0,1,6,381.0,321.0,0.0,15.789,3,19,13,0,0,0,none,none
+gen9anythinggoes-2032555072,[Gen 9] Anything Goes,9,singles,26,1704988890,1704989470,580,Puptup,p2,dooley DLC,1,6,1,290.0,381.0,0.0,11.111,2,18,12,0,0,0,none,none
+gen9anythinggoes-2129343761,[Gen 9] Anything Goes,9,singles,28,1716518678,1716519747,1069,Ninfire,p1,benny22223,1,6,3,316.0,422.0,0.0,18.182,4,22,12,0,0,0,none,none
+gen9anythinggoes-2129343761,[Gen 9] Anything Goes,9,singles,28,1716518678,1716519747,1069,benny22223,p2,Ninfire,0,3,6,398.0,316.0,0.0,0.0,0,16,14,0,0,0,none,none
+gen9ubers-2182866444,[Gen 9] Ubers,9,singles,23,1724021530,1724022175,645,Vecna4,p1,NYSleepy,0,3,6,274.0,304.0,0.0,7.692,1,13,11,1,0,1,zoroark-hisui,none
+gen9ubers-2182866444,[Gen 9] Ubers,9,singles,23,1724021530,1724022175,645,NYSleepy,p2,Vecna4,1,6,3,254.0,298.0,0.0,11.111,2,18,8,1,0,1,zoroark-hisui,none
+gen9draft-2245242952,[Gen 9] Draft,9,singles,33,1731794356,1731795384,1028,ferguma,p1,Hunkadunks,1,6,3,390.0,413.0,114.0,16.667,4,24,13,0,0,0,none,none
+gen9draft-2245242952,[Gen 9] Draft,9,singles,33,1731794356,1731795384,1028,Hunkadunks,p2,ferguma,0,3,6,413.0,390.0,0.0,20.833,5,24,16,0,0,0,none,none
+gen9draft-2287628149,[Gen 9] Draft,9,singles,30,1737759322,1737759732,410,koreki,p1,Catalyxx,0,1,6,304.0,188.0,0.0,3.846,1,26,8,0,0,0,none,none
+gen9draft-2287628149,[Gen 9] Draft,9,singles,30,1737759322,1737759732,410,Catalyxx,p2,koreki,1,6,1,188.0,304.0,80.0,22.222,6,27,9,0,0,0,none,none
+gen9draft-2351952927,[Gen 9] Draft,9,singles,36,1745780718,1745781628,910,cool260,p1,Puptup,0,3,6,331.0,530.0,0.0,3.704,1,27,13,0,0,0,none,none
+gen9draft-2351952927,[Gen 9] Draft,9,singles,36,1745780718,1745781628,910,Puptup,p2,cool260,1,6,3,487.0,343.0,85.0,25.0,7,28,17,0,0,0,none,none
+gen9natdexdraft-2405658001,[Gen 9] NatDex Draft,9,singles,24,1752958633,1752959464,831,Puptup,p1,jp789012,1,6,2,201.0,431.0,37.0,0.0,0,14,12,0,0,0,none,none
+gen9natdexdraft-2405658001,[Gen 9] NatDex Draft,9,singles,24,1752958633,1752959464,831,jp789012,p2,Puptup,0,1,6,327.0,207.0,0.0,5.882,1,17,12,0,0,0,none,none
+gen9natdexdraft-2468813327,[Gen 9] NatDex Draft,9,singles,25,1761446081,1761447057,976,oberon123,p1,NYSleepy,1,6,3,429.0,288.0,0.0,16.667,3,18,14,0,0,0,none,none
+gen9natdexdraft-2468813327,[Gen 9] NatDex Draft,9,singles,25,1761446081,1761447057,976,NYSleepy,p2,oberon123,0,2,6,282.0,435.0,86.0,12.5,2,16,14,0,0,0,none,none
+gen9ubers-2031293439,[Gen 9] Ubers,9,singles,24,1704852652,1704853355,703,Pakuiui,p1,nom2.0,1,5,3,416.0,113.0,0.0,17.647,3,17,9,0,0,0,none,none
+gen9ubers-2031293439,[Gen 9] Ubers,9,singles,24,1704852652,1704853355,703,nom2.0,p2,Pakuiui,0,3,5,89.0,416.0,0.0,7.692,1,13,13,0,0,0,none,none
+gen9anythinggoes-2130594616,[Gen 9] Anything Goes,9,singles,21,1716688604,1716688986,382,Koreki,p1,Deven711,0,2,6,234.0,262.0,37.0,33.333,4,12,13,0,0,0,none,none
+gen9anythinggoes-2130594616,[Gen 9] Anything Goes,9,singles,21,1716688604,1716688986,382,Deven711,p2,Koreki,1,6,3,225.0,265.0,0.0,10.0,2,20,6,0,0,0,none,none
+gen9draft-2181655109,[Gen 9] Draft,9,singles,37,1723854383,1723855561,1178,the_loogie,p1,Jtheking,0,4,6,433.0,520.0,82.0,26.923,7,26,20,0,0,0,none,none
+gen9draft-2181655109,[Gen 9] Draft,9,singles,37,1723854383,1723855561,1178,Jtheking,p2,the_loogie,1,6,4,520.0,433.0,94.0,23.077,6,26,20,0,0,0,none,none
+gen9anythinggoes-2245171601,[Gen 9] Anything Goes,9,singles,39,1731785578,1731786721,1143,On_we_clash,p1,oberon123,1,6,3,419.0,343.0,24.0,2.778,1,36,7,1,0,1,zoroark-hisui,none
+gen9anythinggoes-2245171601,[Gen 9] Anything Goes,9,singles,39,1731785578,1731786721,1143,oberon123,p2,On_we_clash,0,2,6,288.0,419.0,57.0,12.0,3,25,16,1,0,1,zoroark-hisui,none
+gen9draft-2288853776,[Gen 9] Draft,9,singles,22,1737939573,1737940080,507,seattle sewattles,p1,Puptup,0,2,4,251.0,319.0,0.0,0.0,0,16,9,0,0,0,none,none
+gen9draft-2288853776,[Gen 9] Draft,9,singles,22,1737939573,1737940080,507,Puptup,p2,seattle sewattles,1,3,2,233.0,251.0,0.0,5.556,1,18,8,0,0,0,none,none
+gen9draft-2351983251,[Gen 9] Draft,9,singles,32,1745783932,1745784518,586,pecharunthater,p1,the_loogie,1,4,3,308.0,426.0,12.0,0.0,0,20,14,0,0,0,none,none
+gen9draft-2351983251,[Gen 9] Draft,9,singles,32,1745783932,1745784518,586,the_loogie,p2,pecharunthater,0,3,6,402.0,308.0,0.0,27.273,6,22,19,0,0,0,none,none
+gen9natdexdraft-2406032483,[Gen 9] NatDex Draft,9,singles,32,1753023970,1753024991,1021,oberon123,p1,Catalyxx,0,1,6,181.0,488.0,18.0,11.765,2,17,18,0,0,0,none,none
+gen9natdexdraft-2406032483,[Gen 9] NatDex Draft,9,singles,32,1753023970,1753024991,1021,Catalyxx,p2,oberon123,1,6,1,452.0,187.0,0.0,19.231,5,26,13,0,0,0,none,none
+gen9natdexdraft-2469282766,[Gen 9] NatDex Draft,9,singles,26,1761518333,1761518723,390,jp789012,p1,Spottedwoot,0,2,6,216.0,341.0,0.0,0.0,0,19,9,0,0,0,none,none
+gen9natdexdraft-2469282766,[Gen 9] NatDex Draft,9,singles,26,1761518333,1761518723,390,Spottedwoot,p2,jp789012,1,5,2,248.0,222.0,0.0,5.0,1,20,9,0,0,0,none,none
+gen9ubers-2032693865,[Gen 9] Ubers,9,singles,51,1704999673,1705000477,804,Ninfire,p1,Koreki,1,6,1,737.0,710.0,327.0,4.651,2,43,12,0,0,0,none,none
+gen9ubers-2032693865,[Gen 9] Ubers,9,singles,51,1704999673,1705000477,804,Koreki,p2,Ninfire,0,0,6,710.0,743.0,281.0,9.524,4,42,17,0,0,0,none,none
+gen9anythinggoes-2130869999,[Gen 9] Anything Goes,9,singles,36,1716735106,1716736003,897,Donjozo,p1,Catalyxx,0,3,6,352.0,402.0,40.0,24.0,6,25,16,0,0,0,none,none
+gen9anythinggoes-2130869999,[Gen 9] Anything Goes,9,singles,36,1716735106,1716736003,897,Catalyxx,p2,Donjozo,1,6,3,390.0,352.0,213.0,7.692,2,26,15,0,0,0,none,none
+gen9draft-2179711216,[Gen 9] Draft,9,singles,32,1723604875,1723605756,881,oberon123,p1,jp789012,0,4,6,528.0,441.0,0.0,4.545,1,22,14,0,0,0,none,none
+gen9draft-2179711216,[Gen 9] Draft,9,singles,32,1723604875,1723605756,881,jp789012,p2,oberon123,1,4,4,318.0,528.0,231.0,9.524,2,21,14,0,0,0,none,none
+gen9draft-2241472705,[Gen 9] Draft,9,singles,38,1731294202,1731295229,1027,ninfire,p1,On_we_clash,0,5,6,495.0,462.0,92.0,8.696,2,23,15,0,1,1,none,zoroark-hisui
+gen9draft-2241472705,[Gen 9] Draft,9,singles,38,1731294202,1731295229,1027,On_we_clash,p2,ninfire,1,6,5,443.0,495.0,96.0,0.0,0,26,15,0,1,1,none,zoroark-hisui
+gen9draft-2288325587,[Gen 9] Draft,9,singles,52,1737862084,1737862958,874,ferguma,p1,nysleepy,1,6,2,412.0,463.0,126.0,24.39,10,41,22,0,0,0,none,none
+gen9draft-2288325587,[Gen 9] Draft,9,singles,52,1737862084,1737862958,874,nysleepy,p2,ferguma,0,1,6,395.0,412.0,77.0,11.111,3,27,24,0,0,0,none,none
+gen9draft-2351573431,[Gen 9] Draft,9,singles,16,1745725333,1745725834,501,radicate,p1,Bombirdiero,0,3,6,140.0,198.0,0.0,11.111,1,9,10,0,0,0,none,none
+gen9draft-2351573431,[Gen 9] Draft,9,singles,16,1745725333,1745725834,501,Bombirdiero,p2,radicate,1,6,3,198.0,140.0,0.0,0.0,0,11,7,0,0,0,none,none
+gen9natdexdraft-2406120620,[Gen 9] NatDex Draft,9,singles,17,1753035125,1753035772,647,Deven711,p1,Destroyva,0,3,6,138.0,108.0,0.0,10.0,1,10,9,0,0,0,none,none
+gen9natdexdraft-2406120620,[Gen 9] NatDex Draft,9,singles,17,1753035125,1753035772,647,Destroyva,p2,Deven711,1,6,3,108.0,138.0,0.0,0.0,0,10,9,0,0,0,none,none
+gen9natdexdraft-2468224032,[Gen 9] NatDex Draft,9,singles,19,1761355682,1761355897,215,Catalyxx,p1,Deven711,1,6,1,155.0,55.0,0.0,0.0,0,18,2,0,0,0,none,none
+gen9natdexdraft-2468224032,[Gen 9] NatDex Draft,9,singles,19,1761355682,1761355897,215,Deven711,p2,Catalyxx,0,1,6,55.0,155.0,0.0,0.0,0,8,8,0,0,0,none,none
+gen9anythinggoes-2131171636,[Gen 9] Anything Goes,9,singles,31,1716771551,1716772134,583,ferguma,p1,Puptup,1,6,2,410.0,423.0,0.0,34.783,8,23,18,0,0,0,none,none
+gen9anythinggoes-2131171636,[Gen 9] Anything Goes,9,singles,31,1716771551,1716772134,583,Puptup,p2,ferguma,0,2,6,357.0,410.0,98.0,0.0,0,20,17,0,0,0,none,none
+gen9draft-2241385407,[Gen 9] Draft,9,singles,33,1731282954,1731283553,599,Deven711,p1,Catalyxx,0,0,6,318.0,340.0,0.0,4.762,1,21,15,0,0,0,none,none
+gen9draft-2241385407,[Gen 9] Draft,9,singles,33,1731282954,1731283553,599,Catalyxx,p2,Deven711,1,4,0,183.0,318.0,161.0,4.348,1,23,13,0,0,0,none,none
+gen9draft-2288812704,[Gen 9] Draft,9,singles,37,1737934292,1737935324,1032,the_loogie,p1,Deven711,0,2,6,299.0,590.0,288.0,13.636,3,22,21,0,0,0,none,none
+gen9draft-2288812704,[Gen 9] Draft,9,singles,37,1737934292,1737935324,1032,Deven711,p2,the_loogie,1,6,2,565.0,299.0,59.0,22.222,6,27,17,0,0,0,none,none
+gen9draft-2352920451,[Gen 9] Draft,9,singles,24,1745896565,1745897227,662,Clanksie,p1,Catalyxx,0,3,6,257.0,402.0,0.0,0.0,0,14,13,0,0,0,none,none
+gen9draft-2352920451,[Gen 9] Draft,9,singles,24,1745896565,1745897227,662,Catalyxx,p2,Clanksie,1,5,3,384.0,314.0,0.0,0.0,0,15,12,0,0,0,none,none
+gen9natdexdraft-2406304341,[Gen 9] NatDex Draft,9,singles,19,1753059013,1753059660,647,adekunle,p1,Zrik,1,6,4,222.0,201.0,36.0,12.5,2,16,9,0,0,0,none,none
+gen9natdexdraft-2406304341,[Gen 9] NatDex Draft,9,singles,19,1753059013,1753059660,647,Zrik,p2,adekunle,0,4,6,158.0,222.0,0.0,0.0,0,12,9,0,0,0,none,none
+gen9natdexdraft-2469127472,[Gen 9] NatDex Draft,9,singles,25,1761499848,1761501064,1216,clanksie,p1,the_loogie,1,6,4,443.0,283.0,0.0,0.0,0,19,10,0,0,0,none,none
+gen9natdexdraft-2469127472,[Gen 9] NatDex Draft,9,singles,25,1761499848,1761501064,1216,the_loogie,p2,clanksie,0,4,6,283.0,443.0,0.0,14.286,2,14,14,0,0,0,none,none
+gen9anythinggoes-2037747145,[Gen 9] Anything Goes,9,singles,29,1705539965,1705540663,698,Jtheking,p1,Puptup,0,4,6,436.0,389.0,0.0,14.286,3,21,15,0,0,0,none,none
+gen9anythinggoes-2037747145,[Gen 9] Anything Goes,9,singles,29,1705539965,1705540663,698,Puptup,p2,Jtheking,1,6,4,389.0,436.0,100.0,5.556,1,18,16,0,0,0,none,none
+gen9draft-2187098532,[Gen 9] Draft,9,singles,28,1724540371,1724540935,564,Pakuiui,p1,Catalyxx,0,3,6,259.0,439.0,0.0,10.0,2,20,13,0,0,0,none,none
+gen9draft-2187098532,[Gen 9] Draft,9,singles,28,1724540371,1724540935,564,Catalyxx,p2,Pakuiui,1,6,3,439.0,358.0,0.0,7.692,2,26,7,0,0,0,none,none
+gen9draft-2241280845,[Gen 9] Draft,9,singles,42,1731270389,1731271219,830,Pakuiui,p1,ferguma,0,4,6,357.0,488.0,181.0,0.0,0,25,21,0,0,0,none,none
+gen9draft-2241280845,[Gen 9] Draft,9,singles,42,1731270389,1731271219,830,ferguma,p2,Pakuiui,1,4,4,488.0,363.0,0.0,26.667,8,30,23,0,0,0,none,none
+gen9draft-2288836470,[Gen 9] Draft,9,singles,25,1737937331,1737938353,1022,Zrik,p1,cool260,1,5,5,349.0,332.0,34.0,15.0,3,20,10,0,0,0,none,none
+gen9draft-2288836470,[Gen 9] Draft,9,singles,25,1737937331,1737938353,1022,cool260,p2,Zrik,0,4,6,268.0,349.0,0.0,27.778,5,18,14,0,0,0,none,none
+gen9draft-2351848886,[Gen 9] Draft,9,singles,17,1745769722,1745770362,640,oberon123,p1,Koreki,0,2,6,232.0,73.0,0.0,0.0,0,13,9,0,0,0,none,none
+gen9draft-2351848886,[Gen 9] Draft,9,singles,17,1745769722,1745770362,640,Koreki,p2,oberon123,1,6,5,73.0,319.0,0.0,0.0,0,15,5,0,0,0,none,none
+gen9natdexdraft-2405714734,[Gen 9] NatDex Draft,9,singles,42,1752966680,1752967560,880,clanksie,p1,Donjozo,1,6,4,479.0,261.0,94.0,7.143,2,28,14,0,0,0,none,none
+gen9natdexdraft-2405714734,[Gen 9] NatDex Draft,9,singles,42,1752966680,1752967560,880,Donjozo,p2,clanksie,0,4,6,224.0,516.0,254.0,7.143,2,28,20,0,0,0,none,none
+gen9natdexdraft-2474384115,[Gen 9] NatDex Draft,9,singles,16,1762214994,1762215699,705,clanksie,p1,Deven711,0,2,6,222.0,386.0,0.0,0.0,0,11,9,0,0,0,none,none
+gen9natdexdraft-2474384115,[Gen 9] NatDex Draft,9,singles,16,1762214994,1762215699,705,Deven711,p2,clanksie,1,5,2,386.0,222.0,0.0,0.0,0,12,6,0,0,0,none,none
+gen9anythinggoes-2040130226,[Gen 9] Anything Goes,9,singles,17,1705800507,1705800926,419,ferguma,p1,nom2.0,1,6,1,241.0,175.0,0.0,35.294,6,17,8,0,0,0,none,none
+gen9anythinggoes-2040130226,[Gen 9] Anything Goes,9,singles,17,1705800507,1705800926,419,nom2.0,p2,ferguma,0,1,6,175.0,241.0,0.0,0.0,0,9,11,0,0,0,none,none
+gen9anythinggoes-2135659044,[Gen 9] Anything Goes,9,singles,22,1717365398,1717365983,585,NYSleepy,p1,ferguma,0,0,6,196.0,311.0,24.0,0.0,0,16,11,0,0,0,none,none
+gen9anythinggoes-2135659044,[Gen 9] Anything Goes,9,singles,22,1717365398,1717365983,585,ferguma,p2,NYSleepy,1,6,0,286.0,232.0,0.0,25.0,4,16,11,0,0,0,none,none
+gen9draft-2184841678,[Gen 9] Draft,9,singles,28,1724263893,1724264302,409,nom2.0,p1,Deven711,1,6,4,357.0,315.0,33.0,6.25,1,16,16,0,0,0,none,none
+gen9draft-2184841678,[Gen 9] Draft,9,singles,28,1724263893,1724264302,409,Deven711,p2,nom2.0,0,4,6,315.0,357.0,0.0,0.0,0,17,13,0,0,0,none,none
+gen9anythinggoes-2241253697,[Gen 9] Anything Goes,9,singles,14,1731267262,1731267830,568,pineapplenoah,p1,Clanksie,1,6,2,54.0,176.0,0.0,0.0,0,10,6,0,0,0,none,none
+gen9anythinggoes-2241253697,[Gen 9] Anything Goes,9,singles,14,1731267262,1731267830,568,Clanksie,p2,pineapplenoah,0,2,6,176.0,54.0,0.0,0.0,0,7,7,0,0,0,none,none
+gen9draft-2288903129,[Gen 9] Draft,9,singles,40,1737945887,1737946673,786,Donjozo,p1,clissimo,1,6,3,442.0,396.0,73.0,0.0,0,27,16,0,0,0,none,none
+gen9draft-2288903129,[Gen 9] Draft,9,singles,40,1737945887,1737946673,786,clissimo,p2,Donjozo,0,3,6,396.0,442.0,156.0,5.263,1,19,21,0,0,0,none,none
+gen9draft-2351916492,[Gen 9] Draft,9,singles,48,1745776930,1745778312,1382,saurass,p1,Pakuiui,1,6,0,444.0,475.0,50.0,0.0,0,27,22,0,0,0,none,none
+gen9draft-2351916492,[Gen 9] Draft,9,singles,48,1745776930,1745778312,1382,Pakuiui,p2,saurass,0,0,6,475.0,444.0,161.0,64.706,22,34,42,0,0,0,none,none
+gen9natdexdraft-2406281987,[Gen 9] NatDex Draft,9,singles,48,1753055881,1753057106,1225,cookiecorner,p1,clissimo,1,4,5,412.0,507.0,205.0,10.256,4,39,20,0,0,0,none,none
+gen9natdexdraft-2406281987,[Gen 9] NatDex Draft,9,singles,48,1753055881,1753057106,1225,clissimo,p2,cookiecorner,0,4,6,501.0,505.0,57.0,5.714,2,35,18,0,0,0,none,none
+gen9natdexdraft-2470573767,[Gen 9] NatDex Draft,9,singles,20,1761684988,1761685926,938,the_loogie,p1,jp789012,0,4,6,240.0,85.0,0.0,0.0,0,13,10,0,0,0,none,none
+gen9natdexdraft-2470573767,[Gen 9] NatDex Draft,9,singles,20,1761684988,1761685926,938,jp789012,p2,the_loogie,1,6,4,85.0,252.0,0.0,9.091,1,11,10,0,0,0,none,none
+gen9ubers-2036932591,[Gen 9] Ubers,9,singles,11,1705457008,1705457231,223,Koreki,p1,oberon123,0,0,6,165.0,181.0,0.0,0.0,0,6,6,0,0,0,none,none
+gen9ubers-2036932591,[Gen 9] Ubers,9,singles,11,1705457008,1705457231,223,oberon123,p2,Koreki,1,6,0,181.0,181.0,41.0,0.0,0,10,2,0,0,0,none,none
+gen9anythinggoes-2135165127,[Gen 9] Anything Goes,9,singles,28,1717293612,1717294269,657,ninfire,p1,Deven711,1,6,3,300.0,598.0,100.0,16.667,3,18,13,0,0,0,none,none
+gen9anythinggoes-2135165127,[Gen 9] Anything Goes,9,singles,28,1717293612,1717294269,657,Deven711,p2,ninfire,0,3,6,598.0,415.0,48.0,5.263,1,19,11,0,0,0,none,none
+gen9draft-2187202067,[Gen 9] Draft,9,singles,36,1724553246,1724554098,852,Koreki,p1,On_we_clash,0,2,6,590.0,422.0,2.0,30.769,8,26,18,0,0,0,none,none
+gen9draft-2187202067,[Gen 9] Draft,9,singles,36,1724553246,1724554098,852,On_we_clash,p2,Koreki,1,6,2,334.0,608.0,280.0,10.714,3,28,12,0,0,0,none,none
+gen9draft-2240927553,[Gen 9] Draft,9,singles,37,1731212700,1731213669,969,therealtoad999,p1,Zrik,1,6,5,284.0,373.0,25.0,13.793,4,29,15,0,0,0,none,none
+gen9draft-2240927553,[Gen 9] Draft,9,singles,37,1731212700,1731213669,969,Zrik,p2,therealtoad999,0,5,6,349.0,284.0,34.0,21.429,6,28,18,0,0,0,none,none
+gen9draft-2352212875,[Gen 9] Draft,9,singles,23,1745811065,1745811798,733,Donjozo,p1,Hunkadunks,1,5,2,464.0,260.0,59.0,5.556,1,18,8,0,0,0,none,none
+gen9draft-2352212875,[Gen 9] Draft,9,singles,23,1745811065,1745811798,733,Hunkadunks,p2,Donjozo,0,2,6,195.0,464.0,132.0,17.647,3,17,10,0,0,0,none,none
+gen9natdexdraft-2405669896,[Gen 9] NatDex Draft,9,singles,32,1752960229,1752960630,401,pkmnsgaming!,p1,seattle sewattles,0,1,6,382.0,581.0,30.0,39.13,9,23,21,0,0,0,none,none
+gen9natdexdraft-2405669896,[Gen 9] NatDex Draft,9,singles,32,1752960229,1752960630,401,seattle sewattles,p2,pkmnsgaming!,1,5,2,459.0,382.0,31.0,21.739,5,23,16,0,0,0,none,none
+gen9natdexdraft-2473732224,[Gen 9] NatDex Draft,9,singles,19,1762130980,1762131532,552,Spottedwoot,p1,therealtoad999,0,3,6,235.0,63.0,31.0,0.0,0,11,11,0,0,0,none,none
+gen9natdexdraft-2473732224,[Gen 9] NatDex Draft,9,singles,19,1762130980,1762131532,552,therealtoad999,p2,Spottedwoot,1,6,3,63.0,235.0,0.0,0.0,0,12,7,0,0,0,none,none
+gen9ubers-2039369760,[Gen 9] Ubers,9,singles,19,1705707629,1705709628,1999,benny22223,p1,NYSleepy,1,6,4,324.0,352.0,0.0,6.667,1,15,6,0,0,0,none,none
+gen9ubers-2039369760,[Gen 9] Ubers,9,singles,19,1705707629,1705709628,1999,NYSleepy,p2,benny22223,0,4,6,352.0,330.0,0.0,29.412,5,17,13,0,0,0,none,none
+gen9anythinggoes-2135802627,[Gen 9] Anything Goes,9,singles,26,1717384485,1717385453,968,nom2.0,p1,Catalyxx,0,3,6,318.0,390.0,0.0,11.765,2,17,12,0,0,0,none,none
+gen9anythinggoes-2135802627,[Gen 9] Anything Goes,9,singles,26,1717384485,1717385453,968,Catalyxx,p2,nom2.0,1,6,3,390.0,318.0,105.0,20.0,4,20,13,0,0,0,none,none
+gen9draft-2187533262,[Gen 9] Draft,9,singles,41,1724603131,1724604292,1161,ninfire,p1,Zrik,1,6,3,71.0,356.0,13.0,0.0,0,25,19,0,0,0,none,none
+gen9draft-2187533262,[Gen 9] Draft,9,singles,41,1724603131,1724604292,1161,Zrik,p2,ninfire,0,3,6,343.0,136.0,65.0,12.0,3,25,18,0,0,0,none,none
+gen9draft-2240784463,[Gen 9] Draft,9,singles,37,1731193032,1731193898,866,BlakBackJK,p1,PKMNSGaming!,0,1,6,551.0,606.0,291.0,11.111,3,27,16,0,0,0,none,none
+gen9draft-2240784463,[Gen 9] Draft,9,singles,37,1731193032,1731193898,866,PKMNSGaming!,p2,BlakBackJK,1,4,1,586.0,551.0,112.0,29.63,8,27,18,0,0,0,none,none
+gen9natdexdraft-2472991382,[Gen 9] NatDex Draft,9,singles,30,1762021459,1762022541,1082,NYSleepy,p1,Zrik,1,6,2,583.0,234.0,29.0,4.545,1,22,9,0,0,0,none,none
+gen9natdexdraft-2472991382,[Gen 9] NatDex Draft,9,singles,30,1762021459,1762022541,1082,Zrik,p2,NYSleepy,0,2,6,209.0,583.0,50.0,27.778,5,18,17,0,0,0,none,none
+gen9ubers-2040053973,[Gen 9] Ubers,9,singles,69,1705792341,1705793483,1142,Catalyxx,p1,Donjozo,1,5,4,631.0,1120.0,686.0,0.0,0,60,14,0,0,0,none,none
+gen9ubers-2040053973,[Gen 9] Ubers,9,singles,69,1705792341,1705793483,1142,Donjozo,p2,Catalyxx,0,4,6,1066.0,648.0,202.0,13.043,6,46,21,0,0,0,none,none
+gen9anythinggoes-2135743109,[Gen 9] Anything Goes,9,singles,29,1717376558,1717377770,1212,PKMNSGaming!,p1,the_loogie,1,6,2,495.0,352.0,0.0,4.545,1,22,9,0,0,0,none,none
+gen9anythinggoes-2135743109,[Gen 9] Anything Goes,9,singles,29,1717376558,1717377770,1212,the_loogie,p2,PKMNSGaming!,0,1,6,342.0,495.0,118.0,5.263,1,19,15,0,0,0,none,none
+gen9draft-2187037255,[Gen 9] Draft,9,singles,35,1724533291,1724534079,788,Jtheking,p1,ferguma,0,4,6,298.0,385.0,0.0,13.636,3,22,18,0,0,0,none,none
+gen9draft-2187037255,[Gen 9] Draft,9,singles,35,1724533291,1724534079,788,ferguma,p2,Jtheking,1,6,4,373.0,298.0,94.0,8.0,2,25,16,0,0,0,none,none
+gen9anythinggoes-2240305208,[Gen 9] Anything Goes,9,singles,20,1731118549,1731119172,623,Puptup,p1,NYSleepy,0,2,6,230.0,267.0,0.0,10.0,1,10,13,0,0,0,none,none
+gen9anythinggoes-2240305208,[Gen 9] Anything Goes,9,singles,20,1731118549,1731119172,623,NYSleepy,p2,Puptup,1,6,2,267.0,230.0,0.0,22.222,4,18,9,0,0,0,none,none
+gen9draft-2293359366,[Gen 9] Draft,9,singles,27,1738556686,1738557707,1021,blakbackjk,p1,Clanksie,1,6,5,346.0,317.0,0.0,6.25,1,16,16,0,0,0,none,none
+gen9draft-2293359366,[Gen 9] Draft,9,singles,27,1738556686,1738557707,1021,Clanksie,p2,blakbackjk,0,4,6,317.0,346.0,25.0,0.0,0,15,13,0,0,0,none,none
+gen9natdexdraft-2473797015,[Gen 9] NatDex Draft,9,singles,34,1762139452,1762140129,677,puptup,p1,radicate,1,5,3,474.0,586.0,293.0,0.0,0,23,9,0,0,0,none,none
+gen9natdexdraft-2473797015,[Gen 9] NatDex Draft,9,singles,34,1762139452,1762140129,677,radicate,p2,puptup,0,3,6,586.0,504.0,18.0,0.0,0,29,9,0,0,0,none,none
+gen9anythinggoes-2039826728,[Gen 9] Anything Goes,9,singles,47,1705769860,1705770544,684,Pakuiui,p1,Vecna4,1,6,4,498.0,587.0,393.0,2.5,1,40,11,0,0,0,none,none
+gen9anythinggoes-2039826728,[Gen 9] Anything Goes,9,singles,47,1705769860,1705770544,684,Vecna4,p2,Pakuiui,0,4,6,513.0,560.0,95.0,5.882,2,34,14,0,0,0,none,none
+gen9anythinggoes-2135546212,[Gen 9] Anything Goes,9,singles,43,1717352637,1717355142,2505,oberon123,p1,Tripachuu,1,6,5,499.0,607.0,194.0,0.0,0,29,15,0,0,0,none,none
+gen9anythinggoes-2135546212,[Gen 9] Anything Goes,9,singles,43,1717352637,1717355142,2505,Tripachuu,p2,oberon123,0,4,6,594.0,499.0,118.0,24.324,9,37,18,0,0,0,none,none
+gen9draft-2187132108,[Gen 9] Draft,9,singles,43,1724544495,1724545473,978,oberon123,p1,NYSleepy,1,6,2,768.0,375.0,114.0,2.778,1,36,11,0,0,0,none,none
+gen9draft-2187132108,[Gen 9] Draft,9,singles,43,1724544495,1724545473,978,NYSleepy,p2,oberon123,0,2,6,296.0,768.0,372.0,5.882,2,34,14,0,0,0,none,none
+gen9anythinggoes-2240220528,[Gen 9] Anything Goes,9,singles,27,1731107429,1731108472,1043,jp789012,p1,Hunkadunks,1,6,3,470.0,302.0,0.0,0.0,0,17,14,0,0,0,none,none
+gen9anythinggoes-2240220528,[Gen 9] Anything Goes,9,singles,27,1731107429,1731108472,1043,Hunkadunks,p2,jp789012,0,3,6,296.0,488.0,134.0,6.25,1,16,14,0,0,0,none,none
+gen9draft-2293215056,[Gen 9] Draft,9,singles,32,1738537327,1738538326,999,ferguma,p1,Hunkadunks,1,3,0,298.0,169.0,50.0,14.286,3,21,15,0,0,0,none,none
+gen9draft-2293215056,[Gen 9] Draft,9,singles,32,1738537327,1738538326,999,Hunkadunks,p2,ferguma,0,0,6,163.0,368.0,50.0,10.0,2,20,24,0,0,0,none,none
+gen9natdexdraft-2474372932,[Gen 9] NatDex Draft,9,singles,37,1762213611,1762214205,594,mark in da office,p1,ferguma,0,3,6,282.0,338.0,201.0,0.0,0,31,10,0,0,0,none,none
+gen9natdexdraft-2474372932,[Gen 9] NatDex Draft,9,singles,37,1762213611,1762214205,594,ferguma,p2,mark in da office,1,6,4,338.0,331.0,178.0,0.0,0,35,7,0,0,0,none,none
+gen9ubers-2039895889,[Gen 9] Ubers,9,singles,24,1705776700,1705777631,931,On_we_clash,p1,Ninfire,0,2,6,254.0,170.0,0.0,15.385,2,13,17,0,0,0,none,none
+gen9ubers-2039895889,[Gen 9] Ubers,9,singles,24,1705776700,1705777631,931,Ninfire,p2,On_we_clash,1,6,2,170.0,254.0,0.0,26.667,4,15,15,0,0,0,none,none
+gen9anythinggoes-2135536545,[Gen 9] Anything Goes,9,singles,29,1717351539,1717352406,867,jp789012,p1,On_we_clash,0,3,6,283.0,462.0,6.0,30.0,6,20,15,0,0,0,none,none
+gen9anythinggoes-2135536545,[Gen 9] Anything Goes,9,singles,29,1717351539,1717352406,867,On_we_clash,p2,jp789012,1,6,3,462.0,283.0,0.0,17.391,4,23,11,0,0,0,none,none
+gen9draft-2184758706,[Gen 9] Draft,9,singles,31,1724256139,1724256841,702,Donjozo,p1,the_loogie,1,6,1,203.0,296.0,55.0,38.095,8,21,20,0,0,0,none,none
+gen9draft-2184758706,[Gen 9] Draft,9,singles,31,1724256139,1724256841,702,the_loogie,p2,Donjozo,0,0,6,296.0,203.0,0.0,30.435,7,23,19,0,0,0,none,none
+gen9draft-2239599279,[Gen 9] Draft,9,singles,17,1731026562,1731027194,632,oberon123,p1,cool260,1,5,4,476.0,259.0,0.0,15.385,2,13,10,0,0,0,none,none
+gen9draft-2239599279,[Gen 9] Draft,9,singles,17,1731026562,1731027194,632,cool260,p2,oberon123,0,4,6,259.0,495.0,0.0,26.667,4,15,11,0,0,0,none,none
+gen9draft-2293273615,[Gen 9] Draft,9,singles,18,1738544924,1738545346,422,Puptup,p1,Deven711,1,5,4,383.0,216.0,0.0,0.0,0,15,7,0,0,0,none,none
+gen9draft-2293273615,[Gen 9] Draft,9,singles,18,1738544924,1738545346,422,Deven711,p2,Puptup,0,4,6,216.0,395.0,70.0,10.0,1,10,12,0,0,0,none,none
+gen9natdexdraft-2473845919,[Gen 9] NatDex Draft,9,singles,25,1762147101,1762148106,1005,Destroyva,p1,cool260,1,6,4,287.0,375.0,0.0,15.789,3,19,12,0,0,0,none,none
+gen9natdexdraft-2473845919,[Gen 9] NatDex Draft,9,singles,25,1762147101,1762148106,1005,cool260,p2,Destroyva,0,4,6,339.0,287.0,67.0,5.0,1,20,11,0,0,0,none,none
+gen9ubers-2040150919,[Gen 9] Ubers,9,singles,23,1705802762,1705805049,2287,PKMNSGaming!,p1,the_loogie,1,6,5,395.0,230.0,0.0,5.882,1,17,10,0,0,0,none,none
+gen9ubers-2040150919,[Gen 9] Ubers,9,singles,23,1705802762,1705805049,2287,the_loogie,p2,PKMNSGaming!,0,5,6,230.0,395.0,0.0,21.429,3,14,14,0,0,0,none,none
+gen9anythinggoes-2134585338,[Gen 9] Anything Goes,9,singles,27,1717207459,1717208124,665,Koreki,p1,Puptup,0,2,6,320.0,451.0,0.0,9.524,2,21,12,0,0,0,none,none
+gen9anythinggoes-2134585338,[Gen 9] Anything Goes,9,singles,27,1717207459,1717208124,665,Puptup,p2,Koreki,1,5,2,451.0,320.0,125.0,4.762,1,21,11,0,0,0,none,none
+gen9anythinggoes-2184997513,[Gen 9] Anything Goes,9,singles,22,1724279232,1724279778,546,Vecna4,p1,jp789012,0,3,6,309.0,290.0,0.0,14.286,2,14,11,0,0,0,none,none
+gen9anythinggoes-2184997513,[Gen 9] Anything Goes,9,singles,22,1724279232,1724279778,546,jp789012,p2,Vecna4,1,6,3,284.0,309.0,87.0,5.882,1,17,9,0,0,0,none,none
+gen9draft-2237694078,[Gen 9] Draft,9,singles,29,1730787419,1730788186,767,the_loogie,p1,nom2.0,1,6,0,232.0,250.0,45.0,13.043,3,23,15,0,0,0,none,none
+gen9draft-2237694078,[Gen 9] Draft,9,singles,29,1730787419,1730788186,767,nom2.0,p2,the_loogie,0,0,6,250.0,232.0,127.0,0.0,0,20,10,0,0,0,none,none
+gen9draft-2293340087,[Gen 9] Draft,9,singles,24,1738553855,1738554932,1077,cookiecorner,p1,the_loogie,1,5,5,141.0,357.0,51.0,7.143,1,14,13,0,0,0,none,none
+gen9draft-2293340087,[Gen 9] Draft,9,singles,24,1738553855,1738554932,1077,the_loogie,p2,cookiecorner,0,5,6,282.0,238.0,31.0,5.263,1,19,11,0,0,0,none,none
+gen9natdexdraft-2473001173,[Gen 9] NatDex Draft,9,singles,42,1762022687,1762023573,886,oberon123,p1,Catalyxx,0,2,6,426.0,552.0,50.0,17.143,6,35,18,1,0,1,zoroark-hisui,none
+gen9natdexdraft-2473001173,[Gen 9] NatDex Draft,9,singles,42,1762022687,1762023573,886,Catalyxx,p2,oberon123,1,5,2,486.0,426.0,237.0,0.0,0,39,8,1,0,1,zoroark-hisui,none
+gen9anythinggoes-2135675961,[Gen 9] Anything Goes,9,singles,36,1717367559,1717369381,1822,Vecna4,p1,benny22223,0,4,6,423.0,166.0,18.0,24.0,6,25,20,0,0,0,none,none
+gen9anythinggoes-2135675961,[Gen 9] Anything Goes,9,singles,36,1717367559,1717369381,1822,benny22223,p2,Vecna4,1,6,4,142.0,423.0,94.0,4.545,1,22,15,0,0,0,none,none
+gen9draft-2237554794,[Gen 9] Draft,9,singles,21,1730767786,1730768401,615,Pakuiui,p1,Catalyxx,1,5,1,257.0,192.0,0.0,12.5,2,16,9,0,0,0,none,none
+gen9draft-2237554794,[Gen 9] Draft,9,singles,21,1730767786,1730768401,615,Catalyxx,p2,Pakuiui,0,1,6,192.0,257.0,0.0,6.667,1,15,11,0,0,0,none,none
+gen9draft-2293348394,[Gen 9] Draft,9,singles,28,1738555032,1738555634,602,radicate,p1,Catalyxx,0,3,6,487.0,356.0,31.0,21.739,5,23,12,0,0,0,none,none
+gen9draft-2293348394,[Gen 9] Draft,9,singles,28,1738555032,1738555634,602,Catalyxx,p2,radicate,1,6,4,336.0,487.0,100.0,27.273,6,22,14,0,0,0,none,none
+gen9draft-2355089874,[Gen 9] Draft,9,singles,26,1746151159,1746152061,902,Pakuiui,p1,Ninfire,0,5,6,431.0,352.0,0.0,11.765,2,17,12,0,0,0,none,none
+gen9draft-2355089874,[Gen 9] Draft,9,singles,26,1746151159,1746152061,902,Ninfire,p2,Pakuiui,1,6,5,352.0,431.0,0.0,0.0,0,17,12,0,0,0,none,none
+gen9natdexdraft-2408131084,[Gen 9] NatDex Draft,9,singles,28,1753316651,1753317672,1021,Ninfire,p1,therealtoad999,1,6,3,498.0,169.0,17.0,0.0,0,21,9,0,0,0,none,none
+gen9natdexdraft-2408131084,[Gen 9] NatDex Draft,9,singles,28,1753316651,1753317672,1021,therealtoad999,p2,Ninfire,0,3,6,131.0,498.0,0.0,7.143,1,14,15,0,0,0,none,none
+gen9natdexdraft-2473541530,[Gen 9] NatDex Draft,9,singles,42,1762107729,1762108799,1070,cookiecorner,p1,Ninfire,1,5,4,580.0,626.0,320.0,17.5,7,40,13,0,0,0,none,none
+gen9natdexdraft-2473541530,[Gen 9] NatDex Draft,9,singles,42,1762107729,1762108799,1070,Ninfire,p2,cookiecorner,0,3,6,528.0,742.0,249.0,0.0,0,33,14,0,0,0,none,none
+gen9ubers-2046082916,[Gen 9] Ubers,9,singles,21,1706455519,1706456164,645,Koreki,p1,On_we_clash,1,5,2,181.0,304.0,50.0,25.0,4,16,11,0,0,0,none,none
+gen9ubers-2046082916,[Gen 9] Ubers,9,singles,21,1706455519,1706456164,645,On_we_clash,p2,Koreki,0,1,6,286.0,181.0,0.0,0.0,0,14,9,0,0,0,none,none
+gen9draft-2192649312,[Gen 9] Draft,9,singles,21,1725235450,1725235850,400,Catalyxx,p1,Deven711,1,6,1,56.0,429.0,165.0,0.0,0,15,8,0,0,0,none,none
+gen9draft-2192649312,[Gen 9] Draft,9,singles,21,1725235450,1725235850,400,Deven711,p2,Catalyxx,0,0,6,429.0,74.0,0.0,8.333,1,12,12,0,0,0,none,none
+gen9draft-2236920100,[Gen 9] Draft,9,singles,38,1730687654,1730688482,828,ferguma,p1,ninfire,0,2,6,313.0,613.0,0.0,35.714,10,28,25,0,0,0,none,none
+gen9draft-2236920100,[Gen 9] Draft,9,singles,38,1730687654,1730688482,828,ninfire,p2,ferguma,1,4,2,514.0,329.0,50.0,14.815,4,27,16,0,0,0,none,none
+gen9draft-2292755573,[Gen 9] Draft,9,singles,17,1738465027,1738465797,770,cool260,p1,therealtoad999,1,6,2,193.0,145.0,0.0,0.0,0,15,5,0,0,0,none,none
+gen9draft-2292755573,[Gen 9] Draft,9,singles,17,1738465027,1738465797,770,therealtoad999,p2,cool260,0,2,6,127.0,193.0,0.0,9.091,1,11,8,0,0,0,none,none
+gen9draft-2357845591,[Gen 9] Draft,9,singles,39,1746502274,1746503267,993,nom2.0,p1,Hunkadunks,1,5,4,469.0,472.0,0.0,58.621,17,29,30,0,0,0,none,none
+gen9draft-2357845591,[Gen 9] Draft,9,singles,39,1746502274,1746503267,993,Hunkadunks,p2,nom2.0,0,3,6,472.0,481.0,78.0,0.0,0,20,24,0,0,0,none,none
+gen9natdexdraft-2410454577,[Gen 9] NatDex Draft,9,singles,25,1753655214,1753655969,755,the_loogie,p1,Saurass,0,3,6,329.0,317.0,0.0,13.333,2,15,14,0,0,0,none,none
+gen9natdexdraft-2410454577,[Gen 9] NatDex Draft,9,singles,25,1753655214,1753655969,755,Saurass,p2,the_loogie,1,6,3,317.0,329.0,0.0,17.647,3,17,13,0,0,0,none,none
+gen9natdexdraft-2477953163,[Gen 9] NatDex Draft,9,singles,38,1762703795,1762705081,1286,Destroyva,p1,NYSleepy,0,1,6,315.0,422.0,139.0,16.129,5,31,14,0,0,0,none,none
+gen9natdexdraft-2477953163,[Gen 9] NatDex Draft,9,singles,38,1762703795,1762705081,1286,NYSleepy,p2,Destroyva,1,5,1,422.0,315.0,160.0,0.0,0,29,9,0,0,0,none,none
+gen9ubers-2044214812,[Gen 9] Ubers,9,singles,50,1706232753,1706233450,697,Vecna4,p1,NYSleepy,0,1,6,418.0,688.0,302.0,16.667,7,42,15,0,0,0,none,none
+gen9ubers-2044214812,[Gen 9] Ubers,9,singles,50,1706232753,1706233450,697,NYSleepy,p2,Vecna4,1,6,1,688.0,418.0,0.0,4.255,2,47,8,0,0,0,none,none
+gen9draft-2191985647,[Gen 9] Draft,9,singles,31,1725144891,1725145719,828,Pakuiui,p1,nom2.0,1,5,1,131.0,464.0,0.0,10.0,2,20,14,0,0,0,none,none
+gen9draft-2191985647,[Gen 9] Draft,9,singles,31,1725144891,1725145719,828,nom2.0,p2,Pakuiui,0,1,6,464.0,192.0,0.0,50.0,11,22,24,0,0,0,none,none
+gen9draft-2236912964,[Gen 9] Draft,9,singles,27,1730686749,1730687545,796,nom2.0,p1,therealtoad999,0,2,6,366.0,234.0,6.0,0.0,0,17,10,0,0,0,none,none
+gen9draft-2236912964,[Gen 9] Draft,9,singles,27,1730686749,1730687545,796,therealtoad999,p2,nom2.0,1,6,3,234.0,384.0,50.0,0.0,0,19,8,0,0,0,none,none
+gen9draft-2356080253,[Gen 9] Draft,9,singles,31,1746284409,1746285610,1201,oberon123,p1,PKMNSGaming!,1,6,5,562.0,566.0,91.0,0.0,0,25,11,0,0,0,none,none
+gen9draft-2356080253,[Gen 9] Draft,9,singles,31,1746284409,1746285610,1201,PKMNSGaming!,p2,oberon123,0,3,6,444.0,562.0,221.0,0.0,0,21,13,0,0,0,none,none
+gen9natdexdraft-2410347703,[Gen 9] NatDex Draft,9,singles,30,1753642323,1753642821,498,Puptup,p1,nom2.0,1,5,5,310.0,385.0,0.0,0.0,0,18,15,0,0,0,none,none
+gen9natdexdraft-2410347703,[Gen 9] NatDex Draft,9,singles,30,1753642323,1753642821,498,nom2.0,p2,Puptup,0,5,6,360.0,334.0,0.0,15.0,3,20,14,0,0,0,none,none
+gen9natdexdraft-2476463796,[Gen 9] NatDex Draft,9,singles,17,1762480757,1762481093,336,ferguma,p1,Catalyxx,1,6,4,314.0,276.0,0.0,7.143,1,14,7,0,0,0,none,none
+gen9natdexdraft-2476463796,[Gen 9] NatDex Draft,9,singles,17,1762480757,1762481093,336,Catalyxx,p2,ferguma,0,3,6,276.0,314.0,0.0,0.0,0,9,9,0,0,0,none,none
+gen9ubers-2046389421,[Gen 9] Ubers,9,singles,21,1706486209,1706486967,758,PKMNSGaming!,p1,Puptup,1,6,1,201.0,224.0,0.0,25.0,3,12,13,0,0,0,none,none
+gen9ubers-2046389421,[Gen 9] Ubers,9,singles,21,1706486209,1706486967,758,Puptup,p2,PKMNSGaming!,0,1,6,224.0,201.0,0.0,12.5,1,8,18,0,0,0,none,none
+gen9anythinggoes-2139792954,[Gen 9] Anything Goes,9,singles,37,1717914186,1717914888,702,ferguma,p1,Catalyxx,0,2,6,374.0,431.0,0.0,9.091,2,22,19,0,0,0,none,none
+gen9anythinggoes-2139792954,[Gen 9] Anything Goes,9,singles,37,1717914186,1717914888,702,Catalyxx,p2,ferguma,1,6,3,382.0,374.0,62.0,0.0,0,24,17,0,0,0,none,none
+gen9draft-2191444365,[Gen 9] Draft,9,singles,22,1725069966,1725070484,518,ninfire,p1,Koreki,1,5,5,241.0,317.0,0.0,6.667,1,15,12,0,0,0,none,none
+gen9draft-2191444365,[Gen 9] Draft,9,singles,22,1725069966,1725070484,518,Koreki,p2,ninfire,0,5,6,317.0,241.0,0.0,0.0,0,17,7,0,0,0,none,none
+gen9draft-2236909712,[Gen 9] Draft,9,singles,19,1730686335,1730686847,512,BlakBackJK,p1,Clanksie,0,4,6,302.0,218.0,0.0,9.091,1,11,10,0,0,0,none,none
+gen9draft-2236909712,[Gen 9] Draft,9,singles,19,1730686335,1730686847,512,Clanksie,p2,BlakBackJK,1,6,4,218.0,302.0,0.0,0.0,0,13,8,0,0,0,none,none
+gen9draft-2293295106,[Gen 9] Draft,9,singles,46,1738547771,1738548939,1168,jp789012,p1,ninfire,0,3,6,312.0,476.0,0.0,0.0,0,30,18,0,0,0,none,none
+gen9draft-2293295106,[Gen 9] Draft,9,singles,46,1738547771,1738548939,1168,ninfire,p2,jp789012,1,6,4,476.0,342.0,0.0,5.714,2,35,16,0,0,0,none,none
+gen9draft-2357115726,[Gen 9] Draft,9,singles,37,1746417193,1746418154,961,Koreki,p1,Clanksie,1,5,2,577.0,378.0,100.0,20.69,6,29,15,0,0,0,none,none
+gen9draft-2357115726,[Gen 9] Draft,9,singles,37,1746417193,1746418154,961,Clanksie,p2,Koreki,0,1,6,302.0,610.0,39.0,0.0,0,24,17,0,0,0,none,none
+gen9natdexdraft-2410512201,[Gen 9] NatDex Draft,9,singles,133,1753662783,1753665201,2418,NYSleepy,p1,blakbackjk,1,6,4,1053.0,1270.0,667.0,21.978,20,91,48,0,0,0,none,none
+gen9natdexdraft-2410512201,[Gen 9] NatDex Draft,9,singles,133,1753662783,1753665201,2418,blakbackjk,p2,NYSleepy,0,2,6,1065.0,1318.0,841.0,2.564,3,117,22,0,0,0,none,none
+gen9natdexdraft-2478918504,[Gen 9] NatDex Draft,9,singles,32,1762828933,1762829782,849,cookiecorner,p1,Clanksie,1,6,3,368.0,382.0,174.0,16.0,4,25,14,0,0,0,none,none
+gen9natdexdraft-2478918504,[Gen 9] NatDex Draft,9,singles,32,1762828933,1762829782,849,Clanksie,p2,cookiecorner,0,2,6,328.0,368.0,97.0,8.333,2,24,11,0,0,0,none,none
+gen9ubers-2044786215,[Gen 9] Ubers,9,singles,31,1706295627,1706296489,862,oberon123,p1,nom2.0,1,6,1,284.0,298.0,85.0,14.286,3,21,15,0,0,0,none,none
+gen9ubers-2044786215,[Gen 9] Ubers,9,singles,31,1706295627,1706296489,862,nom2.0,p2,oberon123,0,1,6,267.0,284.0,0.0,6.25,1,16,15,0,0,0,none,none
+gen9anythinggoes-2139696028,[Gen 9] Anything Goes,9,singles,36,1717898499,1717899722,1223,PKMNSGaming!,p1,ninfire,1,6,4,522.0,582.0,146.0,16.667,5,30,15,0,0,0,none,none
+gen9anythinggoes-2139696028,[Gen 9] Anything Goes,9,singles,36,1717898499,1717899722,1223,ninfire,p2,PKMNSGaming!,0,3,6,527.0,522.0,193.0,4.348,1,23,14,0,0,0,none,none
+gen9anythinggoes-2192489116,[Gen 9] Anything Goes,9,singles,38,1725217322,1725218274,952,On_we_clash,p1,Zrik,1,6,2,391.0,316.0,30.0,0.0,0,29,10,0,0,0,none,none
+gen9anythinggoes-2192489116,[Gen 9] Anything Goes,9,singles,38,1725217322,1725218274,952,Zrik,p2,On_we_clash,0,2,6,292.0,397.0,154.0,17.391,4,23,19,0,0,0,none,none
+gen9anythinggoes-2236904562,[Gen 9] Anything Goes,9,singles,57,1730685687,1730686535,848,Puptup,p1,On_we_clash,1,4,2,548.0,599.0,218.0,3.448,1,29,23,0,0,0,none,none
+gen9anythinggoes-2236904562,[Gen 9] Anything Goes,9,singles,57,1730685687,1730686535,848,On_we_clash,p2,Puptup,0,2,6,599.0,669.0,352.0,13.636,6,44,25,0,0,0,none,none
+gen9draft-2292645433,[Gen 9] Draft,9,singles,22,1738449864,1738450404,540,Donjozo,p1,Zrik,1,6,2,257.0,116.0,0.0,0.0,0,16,8,0,0,0,none,none
+gen9draft-2292645433,[Gen 9] Draft,9,singles,22,1738449864,1738450404,540,Zrik,p2,Donjozo,0,2,6,110.0,293.0,0.0,0.0,0,11,12,0,0,0,none,none
+gen9draft-2356831530,[Gen 9] Draft,9,singles,29,1746384271,1746385056,785,radicate,p1,saurass,0,4,6,367.0,260.0,0.0,16.667,3,18,15,0,0,0,none,none
+gen9draft-2356831530,[Gen 9] Draft,9,singles,29,1746384271,1746385056,785,saurass,p2,radicate,1,6,4,260.0,385.0,60.0,9.524,2,21,13,0,0,0,none,none
+gen9natdexdraft-2410427502,[Gen 9] NatDex Draft,9,singles,39,1753651820,1753652845,1025,jp789012,p1,benny22223,1,6,3,221.0,226.0,36.0,21.429,6,28,19,0,0,0,none,none
+gen9natdexdraft-2410427502,[Gen 9] NatDex Draft,9,singles,39,1753651820,1753652845,1025,benny22223,p2,jp789012,0,3,6,178.0,308.0,78.0,12.5,3,24,20,0,0,0,none,none
+gen9natdexdraft-2478180174,[Gen 9] NatDex Draft,9,singles,37,1762732207,1762732800,593,puptup,p1,Spottedwoot,0,3,6,492.0,433.0,155.0,0.0,0,26,12,0,0,0,none,none
+gen9natdexdraft-2478180174,[Gen 9] NatDex Draft,9,singles,37,1762732207,1762732800,593,Spottedwoot,p2,puptup,1,6,3,383.0,492.0,125.0,6.897,2,29,17,0,0,0,none,none
+gen9anythinggoes-2045739781,[Gen 9] Anything Goes,9,singles,21,1706405881,1706406573,692,benny22223,p1,ferguma,0,2,6,223.0,336.0,12.0,0.0,0,13,10,0,0,0,none,none
+gen9anythinggoes-2045739781,[Gen 9] Anything Goes,9,singles,21,1706405881,1706406573,692,ferguma,p2,benny22223,1,6,2,305.0,255.0,50.0,12.5,2,16,10,0,0,0,none,none
+gen9anythinggoes-2139724495,[Gen 9] Anything Goes,9,singles,36,1717902542,1717903458,916,oberon123,p1,the_loogie,1,6,1,339.0,391.0,317.0,0.0,0,23,4,0,0,0,none,none
+gen9anythinggoes-2139724495,[Gen 9] Anything Goes,9,singles,36,1717902542,1717903458,916,the_loogie,p2,oberon123,0,1,6,391.0,339.0,0.0,10.345,3,29,16,0,0,0,none,none
+gen9anythinggoes-2192070123,[Gen 9] Anything Goes,9,singles,14,1725155523,1725155877,354,Vecna4,p1,ferguma,0,1,6,23.0,192.0,0.0,0.0,0,6,9,1,0,1,zoroark-hisui,none
+gen9anythinggoes-2192070123,[Gen 9] Anything Goes,9,singles,14,1725155523,1725155877,354,ferguma,p2,Vecna4,1,6,1,192.0,99.0,0.0,8.333,1,12,5,1,0,1,zoroark-hisui,none
+gen9anythinggoes-2236716951,[Gen 9] Anything Goes,9,singles,26,1730663310,1730664027,717,jp789012,p1,PKMNSGaming!,1,6,3,303.0,255.0,43.0,0.0,0,20,9,0,0,0,none,none
+gen9anythinggoes-2236716951,[Gen 9] Anything Goes,9,singles,26,1730663310,1730664027,717,PKMNSGaming!,p2,jp789012,0,3,6,212.0,303.0,0.0,0.0,0,16,13,0,0,0,none,none
+gen9draft-2356722174,[Gen 9] Draft,9,singles,44,1746372663,1746373399,736,Donjozo,p1,the_loogie,1,5,3,451.0,566.0,228.0,11.538,3,26,21,0,0,0,none,none
+gen9draft-2356722174,[Gen 9] Draft,9,singles,44,1746372663,1746373399,736,the_loogie,p2,Donjozo,0,3,6,506.0,451.0,0.0,11.111,4,36,16,0,0,0,none,none
+gen9natdexdraft-2410397138,[Gen 9] NatDex Draft,9,singles,25,1753648179,1753648811,632,cool260,p1,Ferguma,0,1,6,190.0,441.0,0.0,13.333,2,15,15,0,0,0,none,none
+gen9natdexdraft-2410397138,[Gen 9] NatDex Draft,9,singles,25,1753648179,1753648811,632,Ferguma,p2,cool260,1,6,1,441.0,190.0,0.0,17.647,3,17,11,0,0,0,none,none
+gen9natdexdraft-2478012969,[Gen 9] NatDex Draft,9,singles,17,1762711546,1762712020,474,Oberon123,p1,radicate,1,4,2,53.0,194.0,0.0,12.5,2,16,5,1,0,1,zoroark-hisui,none
+gen9natdexdraft-2478012969,[Gen 9] NatDex Draft,9,singles,17,1762711546,1762712020,474,radicate,p2,Oberon123,0,2,6,194.0,53.0,6.0,9.091,1,11,9,1,0,1,zoroark-hisui,none
+gen9ubers-2042400308,[Gen 9] Ubers,9,singles,22,1706047007,1706047485,478,Donjozo,p1,Jtheking,1,5,3,206.0,408.0,0.0,5.882,1,17,8,0,0,0,none,none
+gen9ubers-2042400308,[Gen 9] Ubers,9,singles,22,1706047007,1706047485,478,Jtheking,p2,Donjozo,0,2,6,408.0,316.0,0.0,11.111,2,18,10,0,0,0,none,none
+gen9anythinggoes-2140224771,[Gen 9] Anything Goes,9,singles,40,1717975698,1717976531,833,NYSleepy,p1,Puptup,0,3,6,301.0,511.0,165.0,20.69,6,29,20,0,0,0,none,none
+gen9anythinggoes-2140224771,[Gen 9] Anything Goes,9,singles,40,1717975698,1717976531,833,Puptup,p2,NYSleepy,1,5,3,487.0,307.0,68.0,0.0,0,25,18,0,0,0,none,none
+gen9anythinggoes-2236695534,[Gen 9] Anything Goes,9,singles,46,1730660880,1730661945,1065,pineapplenoah,p1,the_loogie,0,4,6,337.0,508.0,224.0,9.091,3,33,18,0,0,0,none,none
+gen9anythinggoes-2236695534,[Gen 9] Anything Goes,9,singles,46,1730660880,1730661945,1065,the_loogie,p2,pineapplenoah,1,5,4,309.0,429.0,90.0,16.0,4,25,21,0,0,0,none,none
+gen9draft-2291500973,[Gen 9] Draft,9,singles,48,1738282897,1738283969,1072,oberon123,p1,koreki,1,6,2,593.0,366.0,128.0,27.027,10,37,23,0,0,0,none,none
+gen9draft-2291500973,[Gen 9] Draft,9,singles,48,1738282897,1738283969,1072,koreki,p2,oberon123,0,2,6,366.0,593.0,187.0,3.571,1,28,22,0,0,0,none,none
+gen9draft-2357752092,[Gen 9] Draft,9,singles,25,1746490787,1746491468,681,nysleepy,p1,clissimo,1,6,4,242.0,458.0,22.0,10.0,2,20,8,0,0,0,none,none
+gen9draft-2357752092,[Gen 9] Draft,9,singles,25,1746490787,1746491468,681,clissimo,p2,nysleepy,0,4,6,458.0,242.0,0.0,6.25,1,16,10,0,0,0,none,none
+gen9natdexdraft-2410470562,[Gen 9] NatDex Draft,9,singles,36,1753657286,1753657835,549,Deven711,p1,PKMNSGaming!,0,4,6,347.0,488.0,0.0,9.677,3,31,12,0,0,0,none,none
+gen9natdexdraft-2410470562,[Gen 9] NatDex Draft,9,singles,36,1753657286,1753657835,549,PKMNSGaming!,p2,Deven711,1,4,4,348.0,422.0,0.0,9.375,3,32,13,0,0,0,none,none
+gen9natdexdraft-2477648371,[Gen 9] NatDex Draft,9,singles,31,1762650093,1762650797,704,Deven711,p1,Zrik,0,3,6,371.0,140.0,0.0,0.0,0,19,14,0,0,0,none,none
+gen9natdexdraft-2477648371,[Gen 9] NatDex Draft,9,singles,31,1762650093,1762650797,704,Zrik,p2,Deven711,1,6,3,140.0,425.0,95.0,27.273,6,22,15,0,0,0,none,none
+gen9anythinggoes-2046411636,[Gen 9] Anything Goes,9,singles,19,1706488580,1706490203,1623,Pakuiui,p1,Catalyxx,0,2,6,332.0,285.0,56.0,8.333,1,12,11,0,0,0,none,none
+gen9anythinggoes-2046411636,[Gen 9] Anything Goes,9,singles,19,1706488580,1706490203,1623,Catalyxx,p2,Pakuiui,1,6,2,261.0,332.0,0.0,14.286,2,14,8,0,0,0,none,none
+gen9anythinggoes-2139183221,[Gen 9] Anything Goes,9,singles,24,1717823277,1717823921,644,On_we_clash,p1,Donjozo,1,6,5,210.0,245.0,0.0,0.0,0,18,9,0,0,0,none,none
+gen9anythinggoes-2139183221,[Gen 9] Anything Goes,9,singles,24,1717823277,1717823921,644,Donjozo,p2,On_we_clash,0,5,6,239.0,222.0,0.0,0.0,0,14,12,0,0,0,none,none
+gen9draft-2192519180,[Gen 9] Draft,9,singles,32,1725220559,1725221698,1139,oberon123,p1,the_loogie,1,6,5,371.0,401.0,33.0,9.091,2,22,15,0,0,0,none,none
+gen9draft-2192519180,[Gen 9] Draft,9,singles,32,1725220559,1725221698,1139,the_loogie,p2,oberon123,0,5,6,377.0,371.0,0.0,13.043,3,23,16,0,0,0,none,none
+gen9draft-2236347233,[Gen 9] Draft,9,singles,23,1730603548,1730604502,954,NYSleepy,p1,cool260,0,2,6,246.0,210.0,0.0,27.273,3,11,15,0,0,0,none,none
+gen9draft-2236347233,[Gen 9] Draft,9,singles,23,1730603548,1730604502,954,cool260,p2,NYSleepy,1,6,2,210.0,246.0,0.0,22.222,4,18,10,0,0,0,none,none
+gen9draft-2357076886,[Gen 9] Draft,9,singles,33,1746412029,1746412959,930,Zrik,p1,Destroyva,0,3,6,332.0,584.0,228.0,8.333,2,24,16,0,0,0,none,none
+gen9draft-2357076886,[Gen 9] Draft,9,singles,33,1746412029,1746412959,930,Destroyva,p2,Zrik,1,6,3,584.0,332.0,94.0,10.345,3,29,9,0,0,0,none,none
+gen9natdexdraft-2409346317,[Gen 9] NatDex Draft,9,singles,25,1753485342,1753486585,1243,adekunle,p1,oberon123,1,5,4,270.0,456.0,0.0,5.882,1,17,12,0,0,0,none,none
+gen9natdexdraft-2409346317,[Gen 9] NatDex Draft,9,singles,25,1753485342,1753486585,1243,oberon123,p2,adekunle,0,4,6,456.0,270.0,0.0,5.263,1,19,12,0,0,0,none,none
+gen9natdexdraft-2478280918,[Gen 9] NatDex Draft,9,singles,24,1762745687,1762746341,654,cool260,p1,the_loogie,0,4,6,362.0,425.0,0.0,0.0,0,20,9,0,0,0,none,none
+gen9natdexdraft-2478280918,[Gen 9] NatDex Draft,9,singles,24,1762745687,1762746341,654,the_loogie,p2,cool260,1,4,4,425.0,411.0,0.0,0.0,0,19,7,0,0,0,none,none
+gen9ubers-2045682315,[Gen 9] Ubers,9,singles,25,1706399601,1706401291,1690,the_loogie,p1,Ninfire,1,6,0,175.0,121.0,12.0,23.529,4,17,13,0,0,0,none,none
+gen9ubers-2045682315,[Gen 9] Ubers,9,singles,25,1706399601,1706401291,1690,Ninfire,p2,the_loogie,0,0,6,103.0,175.0,39.0,50.0,8,16,19,0,0,0,none,none
+gen9anythinggoes-2140334382,[Gen 9] Anything Goes,9,singles,28,1717990795,1717991275,480,nom2.0,p1,Deven711,0,2,6,342.0,268.0,0.0,26.316,5,19,14,0,0,0,none,none
+gen9anythinggoes-2140334382,[Gen 9] Anything Goes,9,singles,28,1717990795,1717991275,480,Deven711,p2,nom2.0,1,6,2,268.0,342.0,50.0,0.0,0,23,8,0,0,0,none,none
+gen9draft-2189104812,[Gen 9] Draft,9,singles,42,1724790081,1724790688,607,Donjozo,p1,jp789012,0,1,6,426.0,569.0,202.0,20.0,7,35,17,0,0,0,none,none
+gen9draft-2189104812,[Gen 9] Draft,9,singles,42,1724790081,1724790688,607,jp789012,p2,Donjozo,1,6,1,569.0,432.0,177.0,6.25,2,32,11,0,0,0,none,none
+gen9draft-2255439376,[Gen 9] Draft,9,singles,16,1733174557,1733175366,809,oberon123,p1,Hunkadunks,0,1,6,179.0,354.0,0.0,0.0,0,12,7,0,0,0,none,none
+gen9draft-2255439376,[Gen 9] Draft,9,singles,16,1733174557,1733175366,809,Hunkadunks,p2,oberon123,1,6,2,354.0,225.0,18.0,7.692,1,13,7,0,0,0,none,none
+gen9draft-2356883118,[Gen 9] Draft,9,singles,25,1746389589,1746389946,357,Puptup,p1,Deven711,0,3,6,276.0,283.0,106.0,11.111,2,18,15,0,0,0,none,none
+gen9draft-2356883118,[Gen 9] Draft,9,singles,25,1746389589,1746389946,357,Deven711,p2,Puptup,1,6,3,228.0,288.0,47.0,11.765,2,17,12,0,0,0,none,none
+gen9natdexdraft-2410564918,[Gen 9] NatDex Draft,9,singles,29,1753669629,1753670377,748,Zrik,p1,clissimo,0,5,6,421.0,353.0,47.0,4.167,1,24,10,0,0,0,none,none
+gen9natdexdraft-2410564918,[Gen 9] NatDex Draft,9,singles,29,1753669629,1753670377,748,clissimo,p2,Zrik,1,5,5,322.0,421.0,0.0,12.5,3,24,9,0,0,0,none,none
+gen9natdexdraft-2477106064,[Gen 9] NatDex Draft,9,singles,29,1762566009,1762567009,1000,Ninfire,p1,large meaty klawfs,0,3,6,356.0,205.0,0.0,0.0,0,19,14,0,0,0,none,none
+gen9natdexdraft-2477106064,[Gen 9] NatDex Draft,9,singles,29,1762566009,1762567009,1000,large meaty klawfs,p2,Ninfire,1,6,4,205.0,356.0,0.0,0.0,0,22,8,0,0,0,none,none
+gen9anythinggoes-2139562533,[Gen 9] Anything Goes,9,singles,54,1717880258,1717881915,1657,benny22223,p1,jp789012,0,4,6,661.0,375.0,0.0,8.824,3,34,20,0,0,0,none,none
+gen9anythinggoes-2139562533,[Gen 9] Anything Goes,9,singles,54,1717880258,1717881915,1657,jp789012,p2,benny22223,1,6,4,375.0,703.0,252.0,6.522,3,46,12,0,0,0,none,none
+gen9draft-2254953275,[Gen 9] Draft,9,singles,41,1733112006,1733112560,554,ninfire,p1,jp789012,1,6,3,737.0,647.0,400.0,2.564,1,39,7,0,0,0,none,none
+gen9draft-2254953275,[Gen 9] Draft,9,singles,41,1733112006,1733112560,554,jp789012,p2,ninfire,0,3,6,647.0,737.0,441.0,0.0,0,27,8,0,0,0,none,none
+gen9draft-2297241366,[Gen 9] Draft,9,singles,38,1739078246,1739079150,904,Zrik,p1,Catalyxx,0,1,6,270.0,551.0,0.0,30.0,9,30,17,0,0,0,none,none
+gen9draft-2297241366,[Gen 9] Draft,9,singles,38,1739078246,1739079150,904,Catalyxx,p2,Zrik,1,5,1,476.0,371.0,233.0,8.0,2,25,15,0,0,0,none,none
+gen9draft-2357045965,[Gen 9] Draft,9,singles,25,1746408200,1746408798,598,Catalyxx,p1,cookiecorner,1,5,0,337.0,244.0,0.0,11.111,2,18,10,0,0,0,none,none
+gen9draft-2357045965,[Gen 9] Draft,9,singles,25,1746408200,1746408798,598,cookiecorner,p2,Catalyxx,0,0,6,244.0,411.0,0.0,0.0,0,17,12,0,0,0,none,none
+gen9natdexdraft-2410636100,[Gen 9] NatDex Draft,9,singles,29,1753680591,1753681306,715,seattle sewattles,p1,clanksie,1,6,1,424.0,201.0,0.0,20.0,5,25,10,0,0,0,none,none
+gen9natdexdraft-2410636100,[Gen 9] NatDex Draft,9,singles,29,1753680591,1753681306,715,clanksie,p2,seattle sewattles,0,1,6,201.0,473.0,111.0,12.5,2,16,17,0,0,0,none,none
+gen9natdexdraft-2478136064,[Gen 9] NatDex Draft,9,singles,17,1762726528,1762727030,502,therealtoad999,p1,jp789012,0,1,6,166.0,93.0,0.0,0.0,0,13,7,0,0,0,none,none
+gen9natdexdraft-2478136064,[Gen 9] NatDex Draft,9,singles,17,1762726528,1762727030,502,jp789012,p2,therealtoad999,1,6,1,93.0,234.0,0.0,0.0,0,14,4,0,0,0,none,none
+gen9ubers-2051701262,[Gen 9] Ubers,9,singles,25,1707078908,1707079240,332,Vecna4,p1,ferguma,0,2,6,282.0,389.0,82.0,0.0,0,16,13,0,0,0,none,none
+gen9ubers-2051701262,[Gen 9] Ubers,9,singles,25,1707078908,1707079240,332,ferguma,p2,Vecna4,1,5,2,357.0,282.0,0.0,10.0,2,20,8,0,0,0,none,none
+gen9anythinggoes-2139943286,[Gen 9] Anything Goes,9,singles,34,1717941720,1717942712,992,Tripachuu,p1,Koreki,0,3,6,291.0,437.0,117.0,0.0,0,22,13,0,0,0,none,none
+gen9anythinggoes-2139943286,[Gen 9] Anything Goes,9,singles,34,1717941720,1717942712,992,Koreki,p2,Tripachuu,1,6,4,401.0,304.0,93.0,16.0,4,25,16,0,0,0,none,none
+gen9draft-2193349893,[Gen 9] Draft,9,singles,40,1725323512,1725324445,933,ninfire,p1,Catalyxx,0,2,6,444.0,332.0,0.0,7.407,2,27,19,0,0,0,none,none
+gen9draft-2193349893,[Gen 9] Draft,9,singles,40,1725323512,1725324445,933,Catalyxx,p2,ninfire,1,6,3,332.0,444.0,0.0,20.0,6,30,15,0,0,0,none,none
+gen9anythinggoes-2254932512,[Gen 9] Anything Goes,9,singles,26,1733109150,1733109660,510,pineapplenoah,p1,Puptup,0,0,6,264.0,457.0,31.0,5.263,1,19,11,0,0,0,none,none
+gen9anythinggoes-2254932512,[Gen 9] Anything Goes,9,singles,26,1733109150,1733109660,510,Puptup,p2,pineapplenoah,1,6,1,457.0,264.0,80.0,5.263,1,19,10,0,0,0,none,none
+gen9draft-2297695885,[Gen 9] Draft,9,singles,24,1739146863,1739147210,347,Koreki,p1,marble collector,1,5,2,286.0,227.0,0.0,5.263,1,19,9,0,0,0,none,none
+gen9draft-2297695885,[Gen 9] Draft,9,singles,24,1739146863,1739147210,347,marble collector,p2,Koreki,0,2,6,227.0,286.0,0.0,0.0,0,16,10,0,0,0,none,none
+gen9draft-2355098598,[Gen 9] Draft,9,singles,25,1746152278,1746152776,498,blakbackjk,p1,pecharunthater,0,1,6,174.0,355.0,0.0,6.667,1,15,10,0,0,0,none,none
+gen9draft-2355098598,[Gen 9] Draft,9,singles,25,1746152278,1746152776,498,pecharunthater,p2,blakbackjk,1,6,2,355.0,199.0,6.0,0.0,0,20,8,0,0,0,none,none
+gen9natdexdraft-2410289674,[Gen 9] NatDex Draft,9,singles,29,1753635468,1753636322,854,Catalyxx,p1,cookiecorner,1,6,3,278.0,388.0,32.0,9.524,2,21,10,0,0,0,none,none
+gen9natdexdraft-2410289674,[Gen 9] NatDex Draft,9,singles,29,1753635468,1753636322,854,cookiecorner,p2,Catalyxx,0,3,6,388.0,306.0,21.0,5.263,1,19,11,0,0,0,none,none
+gen9natdexdraft-2480959324,[Gen 9] NatDex Draft,9,singles,19,1763094587,1763095225,638,oberon123,p1,large meaty klawfs,0,5,6,275.0,308.0,18.0,13.333,2,15,9,0,0,0,none,none
+gen9natdexdraft-2480959324,[Gen 9] NatDex Draft,9,singles,19,1763094587,1763095225,638,large meaty klawfs,p2,oberon123,1,6,5,266.0,275.0,50.0,0.0,0,16,7,0,0,0,none,none
+gen9ubers-2051813331,[Gen 9] Ubers,9,singles,31,1707090117,1707090937,820,Puptup,p1,Catalyxx,1,5,3,403.0,530.0,200.0,0.0,0,22,11,0,0,0,none,none
+gen9ubers-2051813331,[Gen 9] Ubers,9,singles,31,1707090117,1707090937,820,Catalyxx,p2,Puptup,0,3,6,510.0,403.0,61.0,14.286,3,21,16,0,0,0,none,none
+gen9anythinggoes-2140287222,[Gen 9] Anything Goes,9,singles,27,1717984190,1717985011,821,bradybunchbtd,p1,Vecna4,1,6,4,408.0,265.0,0.0,20.0,4,20,14,0,0,0,none,none
+gen9anythinggoes-2140287222,[Gen 9] Anything Goes,9,singles,27,1717984190,1717985011,821,Vecna4,p2,bradybunchbtd,0,4,6,265.0,408.0,0.0,6.25,1,16,14,0,0,0,none,none
+gen9draft-2197540362,[Gen 9] Draft,9,singles,42,1725847511,1725848405,894,nom2.0,p1,On_we_clash,1,6,5,458.0,371.0,0.0,29.63,8,27,24,0,0,0,none,none
+gen9draft-2197540362,[Gen 9] Draft,9,singles,42,1725847511,1725848405,894,On_we_clash,p2,nom2.0,0,5,6,371.0,483.0,0.0,3.704,1,27,20,0,0,0,none,none
+gen9draft-2254896443,[Gen 9] Draft,9,singles,29,1733104511,1733104939,428,nom2.0,p1,ferguma,0,5,6,527.0,370.0,19.0,4.545,1,22,11,0,0,0,none,none
+gen9draft-2254896443,[Gen 9] Draft,9,singles,29,1733104511,1733104939,428,ferguma,p2,nom2.0,1,5,5,314.0,527.0,89.0,9.091,2,22,12,0,0,0,none,none
+gen9draft-2297044752,[Gen 9] Draft,9,singles,27,1739051232,1739052283,1051,oberon123,p1,therealtoad999,1,6,2,262.0,366.0,0.0,42.105,8,19,15,0,0,0,none,none
+gen9draft-2297044752,[Gen 9] Draft,9,singles,27,1739051232,1739052283,1051,therealtoad999,p2,oberon123,0,2,6,366.0,262.0,0.0,0.0,0,18,11,0,0,0,none,none
+gen9draft-2357071433,[Gen 9] Draft,9,singles,21,1746411340,1746411983,643,cool260,p1,Bombirdiero,0,3,6,187.0,309.0,0.0,7.692,1,13,8,0,0,0,none,none
+gen9draft-2357071433,[Gen 9] Draft,9,singles,21,1746411340,1746411983,643,Bombirdiero,p2,cool260,1,6,3,309.0,187.0,0.0,0.0,0,16,8,0,0,0,none,none
+gen9natdexdraft-2410441702,[Gen 9] NatDex Draft,9,singles,22,1753653579,1753654241,662,Destroyva,p1,MrKillza,1,6,1,379.0,286.0,84.0,23.529,4,17,9,0,0,0,none,none
+gen9natdexdraft-2410441702,[Gen 9] NatDex Draft,9,singles,22,1753653579,1753654241,662,MrKillza,p2,Destroyva,0,1,6,286.0,379.0,50.0,0.0,0,15,9,0,0,0,none,none
+gen9natdexdraft-2479027533,[Gen 9] NatDex Draft,9,singles,20,1762847121,1762847550,429,cool260,p1,Spottedwoot,0,4,6,190.0,281.0,0.0,0.0,0,16,7,0,0,0,none,none
+gen9natdexdraft-2479027533,[Gen 9] NatDex Draft,9,singles,20,1762847121,1762847550,429,Spottedwoot,p2,cool260,1,6,5,281.0,190.0,50.0,0.0,0,17,7,0,0,0,none,none
+gen9ubers-2049718623,[Gen 9] Ubers,9,singles,28,1706837473,1706838564,1091,oberon123,p1,Jtheking,1,6,2,228.0,313.0,91.0,13.043,3,23,12,0,0,0,none,none
+gen9ubers-2049718623,[Gen 9] Ubers,9,singles,28,1706837473,1706838564,1091,Jtheking,p2,oberon123,0,2,6,313.0,259.0,0.0,5.556,1,18,12,0,0,0,none,none
+gen9draft-2193326277,[Gen 9] Draft,9,singles,16,1725320792,1725320993,201,Deven711,p1,Koreki,1,4,4,347.0,262.0,0.0,0.0,0,13,7,0,0,0,none,none
+gen9draft-2193326277,[Gen 9] Draft,9,singles,16,1725320792,1725320993,201,Koreki,p2,Deven711,0,3,6,236.0,347.0,0.0,0.0,0,13,6,0,0,0,none,none
+gen9draft-2254883545,[Gen 9] Draft,9,singles,24,1733102876,1733104038,1162,cool260,p1,the_loogie,0,1,6,319.0,181.0,0.0,42.857,6,14,17,0,0,0,none,none
+gen9draft-2254883545,[Gen 9] Draft,9,singles,24,1733102876,1733104038,1162,the_loogie,p2,cool260,1,6,1,181.0,331.0,56.0,7.143,1,14,13,0,0,0,none,none
+gen9draft-2297658634,[Gen 9] Draft,9,singles,53,1739141678,1739142547,869,jp789012,p1,Deven711,0,5,6,582.0,750.0,321.0,5.0,2,40,21,0,0,0,none,none
+gen9draft-2297658634,[Gen 9] Draft,9,singles,53,1739141678,1739142547,869,Deven711,p2,jp789012,1,6,5,743.0,623.0,284.0,2.632,1,38,15,0,0,0,none,none
+gen9natdexdraft-2482127130,[Gen 9] NatDex Draft,9,singles,25,1763262352,1763263029,677,ferguma,p1,NYSleepy,1,6,3,225.0,194.0,41.0,20.0,4,20,12,0,0,0,none,none
+gen9natdexdraft-2482127130,[Gen 9] NatDex Draft,9,singles,25,1763262352,1763263029,677,NYSleepy,p2,ferguma,0,3,6,144.0,263.0,0.0,11.765,2,17,12,0,0,0,none,none
+gen9ubers-2051637273,[Gen 9] Ubers,9,singles,35,1707072725,1707073844,1119,nom2.0,p1,Ninfire,1,6,4,431.0,507.0,0.0,13.043,3,23,18,0,0,0,none,none
+gen9ubers-2051637273,[Gen 9] Ubers,9,singles,35,1707072725,1707073844,1119,Ninfire,p2,nom2.0,0,4,6,458.0,437.0,6.0,10.526,2,19,20,0,0,0,none,none
+gen9anythinggoes-2144408436,[Gen 9] Anything Goes,9,singles,34,1718553443,1718555351,1908,oberon123,p1,ferguma,0,5,6,291.0,470.0,93.0,13.636,3,22,18,0,0,0,none,none
+gen9anythinggoes-2144408436,[Gen 9] Anything Goes,9,singles,34,1718553443,1718555351,1908,ferguma,p2,oberon123,1,6,5,452.0,291.0,0.0,4.545,1,22,16,0,0,0,none,none
+gen9draft-2197499459,[Gen 9] Draft,9,singles,42,1725842782,1725843537,755,Pakuiui,p1,Zrik,0,3,6,435.0,709.0,240.0,3.704,1,27,19,0,0,0,none,none
+gen9draft-2197499459,[Gen 9] Draft,9,singles,42,1725842782,1725843537,755,Zrik,p2,Pakuiui,1,6,3,629.0,485.0,235.0,25.806,8,31,22,0,0,0,none,none
+gen9draft-2254874238,[Gen 9] Draft,9,singles,17,1733101693,1733102743,1050,Zrik,p1,Hunkadunks,0,5,6,282.0,210.0,69.0,38.462,5,13,13,0,0,0,none,none
+gen9draft-2254874238,[Gen 9] Draft,9,singles,17,1733101693,1733102743,1050,Hunkadunks,p2,Zrik,1,6,5,192.0,282.0,0.0,18.182,2,11,12,0,0,0,none,none
+gen9draft-2297667819,[Gen 9] Draft,9,singles,38,1739142863,1739144124,1261,ninfire,p1,cookiecorner,0,3,6,418.0,361.0,0.0,12.0,3,25,19,0,0,0,none,none
+gen9draft-2297667819,[Gen 9] Draft,9,singles,38,1739142863,1739144124,1261,cookiecorner,p2,ninfire,1,6,4,361.0,474.0,195.0,10.714,3,28,16,0,0,0,none,none
+gen9natdexdraft-2482727425,[Gen 9] NatDex Draft,9,singles,16,1763353871,1763354735,864,Zrik,p1,Clanksie,1,6,4,369.0,350.0,0.0,7.692,1,13,7,0,0,0,none,none
+gen9natdexdraft-2482727425,[Gen 9] NatDex Draft,9,singles,16,1763353871,1763354735,864,Clanksie,p2,Zrik,0,3,6,350.0,369.0,0.0,11.111,1,9,10,0,0,0,none,none
+gen9anythinggoes-2050957671,[Gen 9] Anything Goes,9,singles,50,1706986768,1706987619,851,NYSleepy,p1,Donjozo,1,5,4,638.0,611.0,147.0,10.0,4,40,19,0,0,0,none,none
+gen9anythinggoes-2050957671,[Gen 9] Anything Goes,9,singles,50,1706986768,1706987619,851,Donjozo,p2,NYSleepy,0,3,6,539.0,729.0,203.0,0.0,0,38,16,0,0,0,none,none
+gen9anythinggoes-2144395032,[Gen 9] Anything Goes,9,singles,30,1718551820,1718553077,1257,PKMNSGaming!,p1,Catalyxx,0,1,6,94.0,254.0,71.0,13.333,2,15,15,0,0,0,none,none
+gen9anythinggoes-2144395032,[Gen 9] Anything Goes,9,singles,30,1718551820,1718553077,1257,Catalyxx,p2,PKMNSGaming!,1,6,1,216.0,94.0,0.0,5.556,1,18,15,0,0,0,none,none
+gen9draft-2196823676,[Gen 9] Draft,9,singles,33,1725754774,1725755752,978,oberon123,p1,ferguma,1,6,5,493.0,529.0,0.0,4.167,1,24,14,0,0,0,none,none
+gen9draft-2196823676,[Gen 9] Draft,9,singles,33,1725754774,1725755752,978,ferguma,p2,oberon123,0,4,6,475.0,518.0,90.0,8.696,2,23,14,0,0,0,none,none
+gen9draft-2254824256,[Gen 9] Draft,9,singles,42,1733095393,1733096963,1570,Pakuiui,p1,PKMNSGaming!,0,5,6,769.0,247.0,0.0,7.407,2,27,19,0,0,0,none,none
+gen9draft-2254824256,[Gen 9] Draft,9,singles,42,1733095393,1733096963,1570,PKMNSGaming!,p2,Pakuiui,1,6,5,247.0,769.0,141.0,14.815,4,27,20,0,0,0,none,none
+gen9draft-2295927117,[Gen 9] Draft,9,singles,31,1738892932,1738893671,739,ferguma,p1,cool260,0,3,6,418.0,390.0,0.0,9.091,2,22,13,0,0,0,none,none
+gen9draft-2295927117,[Gen 9] Draft,9,singles,31,1738892932,1738893671,739,cool260,p2,ferguma,1,6,3,390.0,431.0,0.0,15.385,4,26,11,0,0,0,none,none
+gen9natdexdraft-2482511222,[Gen 9] NatDex Draft,9,singles,22,1763325027,1763325704,677,therealtoad999,p1,Deven711,0,4,6,90.0,230.0,0.0,0.0,0,14,7,0,0,0,none,none
+gen9natdexdraft-2482511222,[Gen 9] NatDex Draft,9,singles,22,1763325027,1763325704,677,Deven711,p2,therealtoad999,1,6,4,230.0,230.0,0.0,5.556,1,18,9,0,0,0,none,none
+gen9anythinggoes-2051154835,[Gen 9] Anything Goes,9,singles,42,1707007607,1707008728,1121,Pakuiui,p1,On_we_clash,1,6,5,438.0,329.0,62.0,7.407,2,27,22,0,0,0,none,none
+gen9anythinggoes-2051154835,[Gen 9] Anything Goes,9,singles,42,1707007607,1707008728,1121,On_we_clash,p2,Pakuiui,0,5,6,317.0,438.0,0.0,12.0,3,25,18,0,0,0,none,none
+gen9anythinggoes-2144587135,[Gen 9] Anything Goes,9,singles,26,1718574886,1718575530,644,ninfire,p1,Puptup,1,6,2,355.0,256.0,0.0,10.526,2,19,11,0,0,0,none,none
+gen9anythinggoes-2144587135,[Gen 9] Anything Goes,9,singles,26,1718574886,1718575530,644,Puptup,p2,ninfire,0,1,6,256.0,355.0,47.0,25.0,4,16,17,0,0,0,none,none
+gen9draft-2196795633,[Gen 9] Draft,9,singles,18,1725751330,1725751770,440,Donjozo,p1,NYSleepy,1,6,1,283.0,197.0,0.0,20.0,3,15,8,0,0,0,none,none
+gen9draft-2196795633,[Gen 9] Draft,9,singles,18,1725751330,1725751770,440,NYSleepy,p2,Donjozo,0,1,6,197.0,283.0,0.0,7.692,1,13,9,0,0,0,none,none
+gen9draft-2254800220,[Gen 9] Draft,9,singles,19,1733092493,1733093252,759,BlakBackJK,p1,therealtoad999,0,1,6,253.0,56.0,24.0,18.182,2,11,14,0,0,0,none,none
+gen9draft-2254800220,[Gen 9] Draft,9,singles,19,1733092493,1733093252,759,therealtoad999,p2,BlakBackJK,1,6,1,56.0,253.0,0.0,13.333,2,15,7,0,0,0,none,none
+gen9draft-2295310266,[Gen 9] Draft,9,singles,22,1738812079,1738812607,528,Donjozo,p1,radicate,1,6,4,364.0,277.0,49.0,12.5,2,16,12,0,0,0,none,none
+gen9draft-2295310266,[Gen 9] Draft,9,singles,22,1738812079,1738812607,528,radicate,p2,Donjozo,0,4,6,277.0,370.0,0.0,7.143,1,14,10,0,0,0,none,none
+gen9natdexdraft-2482159498,[Gen 9] NatDex Draft,9,singles,24,1763267280,1763267985,705,Destroyva,p1,the_loogie,0,2,6,229.0,299.0,25.0,10.526,2,19,11,0,0,0,none,none
+gen9natdexdraft-2482159498,[Gen 9] NatDex Draft,9,singles,24,1763267280,1763267985,705,the_loogie,p2,Destroyva,1,5,2,263.0,241.0,12.0,0.0,0,15,12,0,0,0,none,none
+gen9ubers-2051167503,[Gen 9] Ubers,9,singles,40,1707009046,1707010130,1084,the_loogie,p1,Koreki,0,2,6,475.0,462.0,70.0,8.0,2,25,17,0,0,0,none,none
+gen9ubers-2051167503,[Gen 9] Ubers,9,singles,40,1707009046,1707010130,1084,Koreki,p2,the_loogie,1,6,2,334.0,487.0,158.0,23.077,6,26,18,0,0,0,none,none
+gen9anythinggoes-2144121740,[Gen 9] Anything Goes,9,singles,79,1718504025,1718505103,1078,On_we_clash,p1,Deven711,1,4,4,691.0,1153.0,907.0,0.0,0,59,11,0,0,0,none,none
+gen9anythinggoes-2144121740,[Gen 9] Anything Goes,9,singles,79,1718504025,1718505103,1078,Deven711,p2,On_we_clash,0,4,6,1153.0,733.0,383.0,0.0,0,70,13,0,0,0,none,none
+gen9anythinggoes-2197463363,[Gen 9] Anything Goes,9,singles,28,1725838513,1725839540,1027,Vecna4,p1,the_loogie,0,4,6,118.0,385.0,18.0,0.0,0,16,13,1,0,1,zoroark-hisui,none
+gen9anythinggoes-2197463363,[Gen 9] Anything Goes,9,singles,28,1725838513,1725839540,1027,the_loogie,p2,Vecna4,1,3,4,218.0,118.0,0.0,10.0,2,20,12,1,0,1,zoroark-hisui,none
+gen9draft-2254324141,[Gen 9] Draft,9,singles,25,1733019902,1733020481,579,oberon123,p1,Deven711,0,4,6,230.0,260.0,0.0,8.333,1,12,11,0,0,0,none,none
+gen9draft-2254324141,[Gen 9] Draft,9,singles,25,1733019902,1733020481,579,Deven711,p2,oberon123,1,6,4,260.0,230.0,0.0,0.0,0,21,8,0,0,0,none,none
+gen9draft-2298436643,[Gen 9] Draft,9,singles,28,1739245965,1739246624,659,Puptup,p1,Clanksie,0,3,6,149.0,398.0,0.0,16.667,3,18,16,0,0,0,none,none
+gen9draft-2298436643,[Gen 9] Draft,9,singles,28,1739245965,1739246624,659,Clanksie,p2,Puptup,1,6,3,398.0,149.0,0.0,0.0,0,17,12,0,0,0,none,none
+gen9natdexdraft-2482632214,[Gen 9] NatDex Draft,9,singles,16,1763340433,1763341032,599,Catalyxx,p1,radicate,1,6,2,199.0,262.0,50.0,15.385,2,13,7,0,0,0,none,none
+gen9natdexdraft-2482632214,[Gen 9] NatDex Draft,9,singles,16,1763340433,1763341032,599,radicate,p2,Catalyxx,0,2,6,262.0,199.0,0.0,42.857,6,14,11,0,0,0,none,none
+gen9ubers-2051790526,[Gen 9] Ubers,9,singles,31,1707087707,1707089983,2276,benny22223,p1,PKMNSGaming!,0,4,6,594.0,452.0,163.0,23.077,6,26,12,0,0,0,none,none
+gen9ubers-2051790526,[Gen 9] Ubers,9,singles,31,1707087707,1707089983,2276,PKMNSGaming!,p2,benny22223,1,5,5,337.0,594.0,100.0,0.0,0,24,15,0,0,0,none,none
+gen9anythinggoes-2144703592,[Gen 9] Anything Goes,9,singles,59,1718590937,1718592118,1181,bradybunchbtd,p1,Koreki,0,2,6,651.0,723.0,383.0,6.818,3,44,19,0,0,0,none,none
+gen9anythinggoes-2144703592,[Gen 9] Anything Goes,9,singles,59,1718590937,1718592118,1181,Koreki,p2,bradybunchbtd,1,4,4,723.0,740.0,497.0,5.263,2,38,22,0,0,0,none,none
+gen9anythinggoes-2196044772,[Gen 9] Anything Goes,9,singles,29,1725653319,1725654180,861,jp789012,p1,jtheking,0,3,6,312.0,561.0,100.0,0.0,0,16,15,0,0,0,none,none
+gen9anythinggoes-2196044772,[Gen 9] Anything Goes,9,singles,29,1725653319,1725654180,861,jtheking,p2,jp789012,1,6,4,561.0,312.0,0.0,36.0,9,25,14,0,0,0,none,none
+gen9anythinggoes-2254204368,[Gen 9] Anything Goes,9,singles,17,1733004173,1733004870,697,On_we_clash,p1,NYSleepy,0,2,6,247.0,276.0,74.0,0.0,0,11,8,0,0,0,none,none
+gen9anythinggoes-2254204368,[Gen 9] Anything Goes,9,singles,17,1733004173,1733004870,697,NYSleepy,p2,On_we_clash,1,6,2,212.0,259.0,0.0,26.667,4,15,9,0,0,0,none,none
+gen9draft-2297150496,[Gen 9] Draft,9,singles,27,1739064908,1739065790,882,Destroyva,p1,nysleepy,1,6,4,385.0,395.0,50.0,5.0,1,20,10,0,0,0,none,none
+gen9draft-2297150496,[Gen 9] Draft,9,singles,27,1739064908,1739065790,882,nysleepy,p2,Destroyva,0,4,6,365.0,385.0,0.0,5.556,1,18,10,0,0,0,none,none
+gen9draft-2362058562,[Gen 9] Draft,9,singles,25,1747019330,1747020320,990,Zrik,p1,Clanksie,0,4,6,369.0,319.0,0.0,6.25,1,16,13,0,0,0,none,none
+gen9draft-2362058562,[Gen 9] Draft,9,singles,25,1747019330,1747020320,990,Clanksie,p2,Zrik,1,6,5,319.0,381.0,27.0,21.053,4,19,15,0,0,0,none,none
+gen9natdexdraft-2414671275,[Gen 9] NatDex Draft,9,singles,47,1754247800,1754248918,1118,Puptup,p1,saurass,0,4,6,470.0,583.0,208.0,0.0,0,34,18,0,0,0,none,none
+gen9natdexdraft-2414671275,[Gen 9] NatDex Draft,9,singles,47,1754247800,1754248918,1118,saurass,p2,Puptup,1,6,5,539.0,593.0,354.0,19.444,7,36,21,0,0,0,none,none
+gen9natdexdraft-2482556314,[Gen 9] NatDex Draft,9,singles,22,1763330633,1763331332,699,jp789012,p1,Ninfire,1,6,3,316.0,203.0,0.0,0.0,0,15,9,0,0,0,none,none
+gen9natdexdraft-2482556314,[Gen 9] NatDex Draft,9,singles,22,1763330633,1763331332,699,Ninfire,p2,jp789012,0,3,6,203.0,316.0,0.0,0.0,0,16,9,0,0,0,none,none
+gen9anythinggoes-2144184281,[Gen 9] Anything Goes,9,singles,34,1718513975,1718515288,1313,nom2.0,p1,the_loogie,1,6,5,463.0,496.0,0.0,10.526,2,19,19,0,0,0,none,none
+gen9anythinggoes-2144184281,[Gen 9] Anything Goes,9,singles,34,1718513975,1718515288,1313,the_loogie,p2,nom2.0,0,5,6,484.0,463.0,0.0,15.385,4,26,16,0,0,0,none,none
+gen9draft-2251088743,[Gen 9] Draft,9,singles,24,1732578009,1732578514,505,nomthesnommom,p1,cool260,0,3,6,231.0,365.0,0.0,6.667,1,15,10,0,0,0,none,none
+gen9draft-2251088743,[Gen 9] Draft,9,singles,24,1732578009,1732578514,505,cool260,p2,nomthesnommom,1,5,3,365.0,231.0,0.0,0.0,0,18,9,0,0,0,none,none
+gen9draft-2297705635,[Gen 9] Draft,9,singles,32,1739148260,1739149459,1199,Hunkadunks,p1,clissimo,1,6,3,379.0,277.0,0.0,0.0,0,19,15,0,0,0,none,none
+gen9draft-2297705635,[Gen 9] Draft,9,singles,32,1739148260,1739149459,1199,clissimo,p2,Hunkadunks,0,3,6,277.0,404.0,6.0,22.222,4,18,19,0,0,0,none,none
+gen9draft-2362003471,[Gen 9] Draft,9,singles,25,1747012368,1747013234,866,nysleepy,p1,radicate,1,5,4,329.0,341.0,56.0,38.889,7,18,17,0,0,0,none,none
+gen9draft-2362003471,[Gen 9] Draft,9,singles,25,1747012368,1747013234,866,radicate,p2,nysleepy,0,4,6,341.0,354.0,0.0,18.75,3,16,14,0,0,0,none,none
+gen9natdexdraft-2412452319,[Gen 9] NatDex Draft,9,singles,29,1753927590,1753928371,781,therealtoad999,p1,nom2.0,0,0,6,261.0,378.0,0.0,5.882,1,17,15,0,0,0,none,none
+gen9natdexdraft-2412452319,[Gen 9] NatDex Draft,9,singles,29,1753927590,1753928371,781,nom2.0,p2,therealtoad999,1,6,0,366.0,297.0,168.0,5.556,1,18,13,0,0,0,none,none
+gen9natdexdraft-2482617272,[Gen 9] NatDex Draft,9,singles,29,1763338449,1763339142,693,cookiecorner,p1,Puptup,1,6,2,471.0,434.0,109.0,32.0,8,25,13,0,0,0,none,none
+gen9natdexdraft-2482617272,[Gen 9] NatDex Draft,9,singles,29,1763338449,1763339142,693,Puptup,p2,cookiecorner,0,1,6,355.0,471.0,71.0,0.0,0,18,14,0,0,0,none,none
+gen9anythinggoes-2057262763,[Gen 9] Anything Goes,9,singles,18,1707700749,1707701269,520,Pakuiui,p1,Puptup,1,6,3,332.0,127.0,0.0,0.0,0,14,6,0,0,0,none,none
+gen9anythinggoes-2057262763,[Gen 9] Anything Goes,9,singles,18,1707700749,1707701269,520,Puptup,p2,Pakuiui,0,3,6,127.0,332.0,0.0,0.0,0,10,10,0,0,0,none,none
+gen9anythinggoes-2144663025,[Gen 9] Anything Goes,9,singles,43,1718585246,1718586290,1044,NYSleepy,p1,jp789012,1,6,0,323.0,379.0,283.0,3.333,1,30,8,0,0,0,none,none
+gen9anythinggoes-2144663025,[Gen 9] Anything Goes,9,singles,43,1718585246,1718586290,1044,jp789012,p2,NYSleepy,0,0,6,379.0,329.0,0.0,18.919,7,37,17,0,0,0,none,none
+gen9draft-2203228387,[Gen 9] Draft,9,singles,19,1726533407,1726534273,866,oberon123,p1,Catalyxx,0,2,4,306.0,473.0,0.0,9.091,1,11,9,0,0,0,none,none
+gen9draft-2203228387,[Gen 9] Draft,9,singles,19,1726533407,1726534273,866,Catalyxx,p2,oberon123,1,4,2,448.0,306.0,0.0,7.692,1,13,7,0,0,0,none,none
+gen9anythinggoes-2251042818,[Gen 9] Anything Goes,9,singles,23,1732572782,1732573556,774,pineapplenoah,p1,Hunkadunks,0,4,6,313.0,409.0,6.0,0.0,0,16,9,0,0,0,none,none
+gen9anythinggoes-2251042818,[Gen 9] Anything Goes,9,singles,23,1732572782,1732573556,774,Hunkadunks,p2,pineapplenoah,1,6,4,397.0,313.0,0.0,6.667,1,15,9,0,0,0,none,none
+gen9draft-2297720251,[Gen 9] Draft,9,singles,37,1739150352,1739151494,1142,blakbackjk,p1,the_loogie,0,3,6,578.0,356.0,52.0,4.348,1,23,15,0,0,0,none,none
+gen9draft-2297720251,[Gen 9] Draft,9,singles,37,1739150352,1739151494,1142,the_loogie,p2,blakbackjk,1,6,3,356.0,616.0,293.0,4.0,1,25,15,0,0,0,none,none
+gen9draft-2362026356,[Gen 9] Draft,9,singles,22,1747015222,1747015670,448,the_loogie,p1,Deven711,0,0,6,253.0,195.0,0.0,0.0,0,13,10,0,0,0,none,none
+gen9draft-2362026356,[Gen 9] Draft,9,singles,22,1747015222,1747015670,448,Deven711,p2,the_loogie,1,6,0,165.0,320.0,118.0,5.556,1,18,6,0,0,0,none,none
+gen9natdexdraft-2414841430,[Gen 9] NatDex Draft,9,singles,44,1754268522,1754269340,818,ferguma,p1,nysleepy,0,2,6,387.0,546.0,184.0,4.167,1,24,23,0,0,0,none,none
+gen9natdexdraft-2414841430,[Gen 9] NatDex Draft,9,singles,44,1754268522,1754269340,818,nysleepy,p2,ferguma,1,6,2,485.0,488.0,0.0,12.121,4,33,17,0,0,0,none,none
+gen9natdexdraft-2487018153,[Gen 9] NatDex Draft,9,singles,69,1763947770,1763949273,1503,cool260,p1,cookiecorner,1,4,4,926.0,589.0,36.0,3.175,2,63,12,0,0,0,none,none
+gen9natdexdraft-2487018153,[Gen 9] NatDex Draft,9,singles,69,1763947770,1763949273,1503,cookiecorner,p2,cool260,0,4,6,516.0,1290.0,767.0,31.034,18,58,34,0,0,0,none,none
+gen9ubers-2057305328,[Gen 9] Ubers,9,singles,20,1707705736,1707706622,886,Catalyxx,p1,the_loogie,1,6,0,158.0,274.0,161.0,6.25,1,16,6,0,0,0,none,none
+gen9ubers-2057305328,[Gen 9] Ubers,9,singles,20,1707705736,1707706622,886,the_loogie,p2,Catalyxx,0,0,6,274.0,195.0,0.0,9.091,1,11,13,0,0,0,none,none
+gen9anythinggoes-2144719489,[Gen 9] Anything Goes,9,singles,22,1718593232,1718593884,652,Donjozo,p1,benny22223,1,5,4,213.0,225.0,0.0,13.333,2,15,13,0,0,0,none,none
+gen9anythinggoes-2144719489,[Gen 9] Anything Goes,9,singles,22,1718593232,1718593884,652,benny22223,p2,Donjozo,0,4,6,207.0,274.0,101.0,0.0,0,16,8,0,0,0,none,none
+gen9draft-2204005637,[Gen 9] Draft,9,singles,27,1726622255,1726622874,619,nom2.0,p1,Jtheking,1,5,2,301.0,347.0,64.0,16.667,3,18,13,0,0,0,none,none
+gen9draft-2204005637,[Gen 9] Draft,9,singles,27,1726622255,1726622874,619,Jtheking,p2,nom2.0,0,2,6,334.0,301.0,0.0,11.111,2,18,14,0,0,0,none,none
+gen9draft-2251040892,[Gen 9] Draft,9,singles,18,1732572573,1732572911,338,ferguma,p1,On_we_clash,1,6,0,240.0,150.0,0.0,13.333,2,15,6,0,1,1,none,zoroark-hisui
+gen9draft-2251040892,[Gen 9] Draft,9,singles,18,1732572573,1732572911,338,On_we_clash,p2,ferguma,0,0,6,150.0,240.0,50.0,15.385,2,13,12,0,1,1,none,zoroark-hisui
+gen9draft-2360690571,[Gen 9] Draft,9,singles,28,1746831678,1746832139,461,nom2.0,p1,Koreki,1,6,2,466.0,199.0,0.0,13.636,3,22,11,0,0,0,none,none
+gen9draft-2360690571,[Gen 9] Draft,9,singles,28,1746831678,1746832139,461,Koreki,p2,nom2.0,0,2,6,187.0,484.0,102.0,0.0,0,14,15,0,0,0,none,none
+gen9natdexdraft-2414878517,[Gen 9] NatDex Draft,9,singles,54,1754273282,1754274993,1711,benny22223,p1,blakbackjk,0,4,6,472.0,606.0,184.0,16.129,5,31,30,0,0,0,none,none
+gen9natdexdraft-2414878517,[Gen 9] NatDex Draft,9,singles,54,1754273282,1754274993,1711,blakbackjk,p2,benny22223,1,6,4,563.0,472.0,90.0,35.135,13,37,33,0,0,0,none,none
+gen9natdexdraft-2487090961,[Gen 9] NatDex Draft,9,singles,35,1763959069,1763959935,866,Catalyxx,p1,clanksie,1,6,2,230.0,489.0,207.0,13.043,3,23,16,0,0,0,none,none
+gen9natdexdraft-2487090961,[Gen 9] NatDex Draft,9,singles,35,1763959069,1763959935,866,clanksie,p2,Catalyxx,0,2,6,489.0,230.0,0.0,8.696,2,23,16,0,0,0,none,none
+gen9ubers-2053448222,[Gen 9] Ubers,9,singles,57,1707262577,1707263103,526,Donjozo,p1,Koreki,1,5,4,530.0,497.0,171.0,10.256,4,39,19,0,0,0,none,none
+gen9ubers-2053448222,[Gen 9] Ubers,9,singles,57,1707262577,1707263103,526,Koreki,p2,Donjozo,0,4,6,491.0,621.0,83.0,12.195,5,41,24,0,0,0,none,none
+gen9ubers-2144592652,[Gen 9] Ubers,9,singles,34,1718575591,1718576613,1022,Vecna4,p1,Tripachuu,1,6,3,489.0,302.0,0.0,11.538,3,26,14,0,0,0,none,none
+gen9ubers-2144592652,[Gen 9] Ubers,9,singles,34,1718575591,1718576613,1022,Tripachuu,p2,Vecna4,0,3,6,302.0,489.0,173.0,0.0,0,29,11,0,0,0,none,none
+gen9draft-2202524381,[Gen 9] Draft,9,singles,33,1726452240,1726452851,611,ninfire,p1,ferguma,1,6,5,431.0,447.0,0.0,8.333,2,24,14,0,0,0,none,none
+gen9draft-2202524381,[Gen 9] Draft,9,singles,33,1726452240,1726452851,611,ferguma,p2,ninfire,0,5,6,300.0,431.0,142.0,4.545,1,22,16,0,0,0,none,none
+gen9draft-2250515287,[Gen 9] Draft,9,singles,44,1732503828,1732504907,1079,oberon123,p1,Catalyxx,0,1,6,557.0,340.0,0.0,6.897,2,29,12,0,0,0,none,none
+gen9draft-2250515287,[Gen 9] Draft,9,singles,44,1732503828,1732504907,1079,Catalyxx,p2,oberon123,1,6,1,328.0,642.0,300.0,0.0,0,33,12,0,0,0,none,none
+gen9draft-2360790408,[Gen 9] Draft,9,singles,31,1746844703,1746845583,880,Donjozo,p1,PKMNSGaming!,1,6,4,384.0,335.0,100.0,12.5,3,24,13,0,0,0,none,none
+gen9draft-2360790408,[Gen 9] Draft,9,singles,31,1746844703,1746845583,880,PKMNSGaming!,p2,Donjozo,0,4,6,335.0,384.0,39.0,13.636,3,22,16,0,0,0,none,none
+gen9natdexdraft-2414884609,[Gen 9] NatDex Draft,9,singles,20,1754274073,1754274803,730,jp789012,p1,Ninfire,0,3,6,346.0,154.0,0.0,6.667,1,15,9,0,0,0,none,none
+gen9natdexdraft-2414884609,[Gen 9] NatDex Draft,9,singles,20,1754274073,1754274803,730,Ninfire,p2,jp789012,1,6,3,154.0,346.0,50.0,0.0,0,17,5,0,0,0,none,none
+gen9natdexdraft-2486862695,[Gen 9] NatDex Draft,9,singles,22,1763927817,1763928264,447,the_loogie,p1,Spottedwoot,1,6,5,225.0,240.0,0.0,0.0,0,16,11,0,0,0,none,none
+gen9natdexdraft-2486862695,[Gen 9] NatDex Draft,9,singles,22,1763927817,1763928264,447,Spottedwoot,p2,the_loogie,0,5,6,240.0,225.0,0.0,0.0,0,12,13,0,0,0,none,none
+gen9anythinggoes-2054391312,[Gen 9] Anything Goes,9,singles,36,1707363487,1707364519,1032,NYSleepy,p1,Ninfire,0,1,6,503.0,452.0,50.0,19.231,5,26,16,0,0,0,none,none
+gen9anythinggoes-2054391312,[Gen 9] Anything Goes,9,singles,36,1707363487,1707364519,1032,Ninfire,p2,NYSleepy,1,6,1,452.0,503.0,0.0,8.333,2,24,17,0,0,0,none,none
+gen9anythinggoes-2203268567,[Gen 9] Anything Goes,9,singles,22,1726537900,1726538545,645,On_we_clash,p1,jp789012,0,3,6,296.0,362.0,0.0,7.143,1,14,10,0,0,0,none,none
+gen9anythinggoes-2203268567,[Gen 9] Anything Goes,9,singles,22,1726537900,1726538545,645,jp789012,p2,On_we_clash,1,6,3,324.0,314.0,37.0,22.222,4,18,11,0,0,0,none,none
+gen9draft-2250499535,[Gen 9] Draft,9,singles,38,1732501815,1732502655,840,therealtoad999,p1,Deven711,1,6,5,361.0,421.0,83.0,7.692,2,26,18,0,0,0,none,none
+gen9draft-2250499535,[Gen 9] Draft,9,singles,38,1732501815,1732502655,840,Deven711,p2,therealtoad999,0,5,6,409.0,398.0,88.0,0.0,0,21,15,0,0,0,none,none
+gen9draft-2302172575,[Gen 9] Draft,9,singles,19,1739755765,1739756602,837,Zrik,p1,blakbackjk,1,6,0,201.0,189.0,0.0,18.182,2,11,9,0,0,0,none,none
+gen9draft-2302172575,[Gen 9] Draft,9,singles,19,1739755765,1739756602,837,blakbackjk,p2,Zrik,0,0,6,189.0,201.0,49.0,23.077,3,13,11,0,0,0,none,none
+gen9draft-2361745705,[Gen 9] Draft,9,singles,28,1746983262,1746984257,995,saurass,p1,ninfire,0,3,6,398.0,281.0,0.0,11.111,2,18,15,0,0,0,none,none
+gen9draft-2361745705,[Gen 9] Draft,9,singles,28,1746983262,1746984257,995,ninfire,p2,saurass,1,6,3,263.0,398.0,50.0,11.111,2,18,14,0,0,0,none,none
+gen9natdexdraft-2414907029,[Gen 9] NatDex Draft,9,singles,24,1754277069,1754277923,854,cool260,p1,the_loogie,1,6,5,269.0,438.0,24.0,16.667,3,18,8,0,0,0,none,none
+gen9natdexdraft-2414907029,[Gen 9] NatDex Draft,9,singles,24,1754277069,1754277923,854,the_loogie,p2,cool260,0,4,6,424.0,269.0,0.0,5.0,1,20,13,0,0,0,none,none
+gen9anythinggoes-2055858927,[Gen 9] Anything Goes,9,singles,22,1707521848,1707522733,885,oberon123,p1,ferguma,0,4,6,371.0,311.0,0.0,0.0,0,14,12,0,0,0,none,none
+gen9anythinggoes-2055858927,[Gen 9] Anything Goes,9,singles,22,1707521848,1707522733,885,ferguma,p2,oberon123,1,6,4,311.0,371.0,0.0,6.25,1,16,9,0,0,0,none,none
+gen9anythinggoes-2148705826,[Gen 9] Anything Goes,9,singles,33,1719167959,1719168801,842,ClashWithoutWifi,p1,Catalyxx,0,2,6,36.0,193.0,0.0,8.696,2,23,12,0,0,0,none,none
+gen9anythinggoes-2148705826,[Gen 9] Anything Goes,9,singles,33,1719167959,1719168801,842,Catalyxx,p2,ClashWithoutWifi,1,6,2,156.0,165.0,0.0,7.692,2,26,9,0,0,0,none,none
+gen9draft-2250467525,[Gen 9] Draft,9,singles,13,1732497772,1732498324,552,BlakBackJK,p1,the_loogie,0,0,6,161.0,269.0,0.0,16.667,1,6,10,0,0,0,none,none
+gen9draft-2250467525,[Gen 9] Draft,9,singles,13,1732497772,1732498324,552,the_loogie,p2,BlakBackJK,1,6,0,269.0,161.0,50.0,8.333,1,12,3,0,0,0,none,none
+gen9draft-2302056196,[Gen 9] Draft,9,singles,22,1739741537,1739742000,463,Deven711,p1,Seattle Sewattles,0,3,6,209.0,281.0,42.0,0.0,0,11,11,0,0,0,none,none
+gen9draft-2302056196,[Gen 9] Draft,9,singles,22,1739741537,1739742000,463,Seattle Sewattles,p2,Deven711,1,6,3,233.0,209.0,0.0,16.667,3,18,10,0,0,0,none,none
+gen9draft-2361866554,[Gen 9] Draft,9,singles,20,1746995977,1746996603,626,cookiecorner,p1,Pakuiui,0,3,6,290.0,83.0,0.0,0.0,0,14,7,0,0,0,none,none
+gen9draft-2361866554,[Gen 9] Draft,9,singles,20,1746995977,1746996603,626,Pakuiui,p2,cookiecorner,1,6,3,83.0,290.0,0.0,21.429,3,14,9,0,0,0,none,none
+gen9natdexdraft-2414706625,[Gen 9] NatDex Draft,9,singles,26,1754251733,1754252580,847,adekunle,p1,Deven711,0,4,6,293.0,350.0,17.0,6.25,1,16,14,0,0,0,none,none
+gen9natdexdraft-2414706625,[Gen 9] NatDex Draft,9,singles,26,1754251733,1754252580,847,Deven711,p2,adekunle,1,6,4,282.0,293.0,150.0,5.0,1,20,9,0,0,0,none,none
+gen9natdexdraft-2486734649,[Gen 9] NatDex Draft,9,singles,34,1763911979,1763912855,876,Puptup,p1,therealtoad999,1,6,1,329.0,267.0,72.0,11.111,3,27,12,0,0,0,none,none
+gen9natdexdraft-2486734649,[Gen 9] NatDex Draft,9,singles,34,1763911979,1763912855,876,therealtoad999,p2,Puptup,0,1,6,225.0,359.0,65.0,0.0,0,21,15,0,0,0,none,none
+gen9ubers-2057284535,[Gen 9] Ubers,9,singles,24,1707703296,1707704097,801,benny22223,p1,On_we_clash,0,3,6,289.0,357.0,12.0,0.0,0,19,8,0,0,0,none,none
+gen9ubers-2057284535,[Gen 9] Ubers,9,singles,24,1707703296,1707704097,801,On_we_clash,p2,benny22223,1,6,3,357.0,324.0,0.0,0.0,0,18,7,0,0,0,none,none
+gen9anythinggoes-2148921860,[Gen 9] Anything Goes,9,singles,83,1719196281,1719198659,2378,PKMNSGaming!,p1,Ferguma,0,3,6,663.0,1142.0,715.0,4.615,3,65,28,0,0,0,none,none
+gen9anythinggoes-2148921860,[Gen 9] Anything Goes,9,singles,83,1719196281,1719198659,2378,Ferguma,p2,PKMNSGaming!,1,2,3,929.0,730.0,48.0,21.875,14,64,37,0,0,0,none,none
+gen9draft-2212531901,[Gen 9] Draft,9,singles,22,1727663010,1727663533,523,nom2.0,p1,Catalyxx,0,1,6,237.0,273.0,0.0,0.0,0,15,11,0,0,0,none,none
+gen9draft-2212531901,[Gen 9] Draft,9,singles,22,1727663010,1727663533,523,Catalyxx,p2,nom2.0,1,4,1,239.0,237.0,0.0,25.0,4,16,11,0,0,0,none,none
+gen9anythinggoes-2250456826,[Gen 9] Anything Goes,9,singles,39,1732496397,1732497136,739,Puptup,p1,jp789012,1,6,2,549.0,355.0,80.0,3.846,1,26,17,0,0,0,none,none
+gen9anythinggoes-2250456826,[Gen 9] Anything Goes,9,singles,39,1732496397,1732497136,739,jp789012,p2,Puptup,0,2,6,283.0,549.0,0.0,0.0,0,24,20,0,0,0,none,none
+gen9draft-2303455321,[Gen 9] Draft,9,singles,17,1739923882,1739924600,718,cookiecorner,p1,Clanksie,1,6,3,148.0,149.0,127.0,0.0,0,14,5,0,0,0,none,none
+gen9draft-2303455321,[Gen 9] Draft,9,singles,17,1739923882,1739924600,718,Clanksie,p2,cookiecorner,0,3,6,149.0,198.0,21.0,0.0,0,8,10,0,0,0,none,none
+gen9draft-2361984114,[Gen 9] Draft,9,singles,21,1747009916,1747010572,656,blakbackjk,p1,Hunkadunks,1,6,2,385.0,355.0,0.0,11.765,2,17,7,0,0,0,none,none
+gen9draft-2361984114,[Gen 9] Draft,9,singles,21,1747009916,1747010572,656,Hunkadunks,p2,blakbackjk,0,2,6,355.0,392.0,28.0,10.0,1,10,10,0,0,0,none,none
+gen9natdexdraft-2414715052,[Gen 9] NatDex Draft,9,singles,21,1754252690,1754253444,754,Zrik,p1,MrKillza,1,6,2,189.0,337.0,116.0,11.111,2,18,6,0,0,0,none,none
+gen9natdexdraft-2414715052,[Gen 9] NatDex Draft,9,singles,21,1754252690,1754253444,754,MrKillza,p2,Zrik,0,1,6,325.0,189.0,0.0,0.0,0,15,9,0,0,0,none,none
+gen9natdexdraft-2485957823,[Gen 9] NatDex Draft,9,singles,44,1763783801,1763784763,962,large meaty klawfs,p1,nysleepy,0,3,6,337.0,633.0,225.0,9.091,3,33,17,0,0,0,none,none
+gen9natdexdraft-2485957823,[Gen 9] NatDex Draft,9,singles,44,1763783801,1763784763,962,nysleepy,p2,large meaty klawfs,1,6,3,633.0,470.0,201.0,0.0,0,34,12,0,0,0,none,none
+gen9ubers-2056262784,[Gen 9] Ubers,9,singles,21,1707580301,1707581068,767,Vecna4,p1,PKMNSGaming!,0,2,6,317.0,192.0,0.0,0.0,0,13,10,0,0,0,none,none
+gen9ubers-2056262784,[Gen 9] Ubers,9,singles,21,1707580301,1707581068,767,PKMNSGaming!,p2,Vecna4,1,6,2,192.0,317.0,0.0,0.0,0,15,8,0,0,0,none,none
+gen9anythinggoes-2148687175,[Gen 9] Anything Goes,9,singles,31,1719165738,1719166858,1120,oberon123,p1,Ninfire,1,5,5,352.0,333.0,45.0,9.091,2,22,13,0,0,0,none,none
+gen9anythinggoes-2148687175,[Gen 9] Anything Goes,9,singles,31,1719165738,1719166858,1120,Ninfire,p2,oberon123,0,5,6,333.0,400.0,0.0,0.0,0,26,7,0,0,0,none,none
+gen9draft-2212538295,[Gen 9] Draft,9,singles,22,1727663800,1727664395,595,Ninfire,p1,jp789012,1,6,3,121.0,179.0,0.0,0.0,0,13,11,0,0,0,none,none
+gen9draft-2212538295,[Gen 9] Draft,9,singles,22,1727663800,1727664395,595,jp789012,p2,Ninfire,0,3,6,179.0,121.0,0.0,16.667,2,12,14,0,0,0,none,none
+gen9draft-2250307565,[Gen 9] Draft,9,singles,81,1732478482,1732480147,1665,smoking da oberpak,p1,ninfire,0,2,6,767.0,1107.0,455.0,0.0,0,63,18,0,0,0,none,none
+gen9draft-2250307565,[Gen 9] Draft,9,singles,81,1732478482,1732480147,1665,ninfire,p2,smoking da oberpak,1,6,5,960.0,947.0,394.0,20.0,13,65,41,0,0,0,none,none
+gen9draft-2301913455,[Gen 9] Draft,9,singles,12,1739725188,1739725857,669,ferguma,p1,Destroyva,1,6,1,92.0,44.0,0.0,9.091,1,11,4,0,0,0,none,none
+gen9draft-2301913455,[Gen 9] Draft,9,singles,12,1739725188,1739725857,669,Destroyva,p2,ferguma,0,1,6,44.0,92.0,0.0,25.0,1,4,9,0,0,0,none,none
+gen9draft-2361241271,[Gen 9] Draft,9,singles,36,1746909907,1746911072,1165,oberon123,p1,cool260,0,1,6,468.0,266.0,0.0,10.345,3,29,18,0,0,0,none,none
+gen9draft-2361241271,[Gen 9] Draft,9,singles,36,1746909907,1746911072,1165,cool260,p2,oberon123,1,5,2,266.0,493.0,0.0,13.793,4,29,14,0,0,0,none,none
+gen9natdexdraft-2414604853,[Gen 9] NatDex Draft,9,singles,24,1754240235,1754241031,796,Catalyxx,p1,Destroyva,1,5,1,296.0,225.0,0.0,33.333,6,18,13,0,0,0,none,none
+gen9natdexdraft-2414604853,[Gen 9] NatDex Draft,9,singles,24,1754240235,1754241031,796,Destroyva,p2,Catalyxx,0,1,6,225.0,326.0,32.0,14.286,2,14,17,0,0,0,none,none
+gen9natdexdraft-2486820577,[Gen 9] NatDex Draft,9,singles,24,1763922817,1763923220,403,ferguma,p1,Deven711,1,6,2,193.0,191.0,6.0,5.0,1,20,6,0,0,0,none,none
+gen9natdexdraft-2486820577,[Gen 9] NatDex Draft,9,singles,24,1763922817,1763923220,403,Deven711,p2,ferguma,0,2,6,191.0,229.0,0.0,0.0,0,17,9,0,0,0,none,none
+gen9ubers-2056611437,[Gen 9] Ubers,9,singles,18,1707618374,1707618966,592,nom2.0,p1,Jtheking,1,6,3,182.0,159.0,0.0,0.0,0,13,9,0,0,0,none,none
+gen9ubers-2056611437,[Gen 9] Ubers,9,singles,18,1707618374,1707618966,592,Jtheking,p2,nom2.0,0,3,6,159.0,182.0,0.0,8.333,1,12,11,0,0,0,none,none
+gen9anythinggoes-2148379109,[Gen 9] Anything Goes,9,singles,27,1719114499,1719115114,615,nom2.0,p1,Puptup,0,4,6,361.0,323.0,0.0,17.647,3,17,15,0,0,0,none,none
+gen9anythinggoes-2148379109,[Gen 9] Anything Goes,9,singles,27,1719114499,1719115114,615,Puptup,p2,nom2.0,1,5,4,323.0,361.0,176.0,13.636,3,22,12,0,0,0,none,none
+gen9draft-2249828548,[Gen 9] Draft,9,singles,52,1732404514,1732406310,1796,Zrik,p1,PKMNSGaming!,0,1,6,350.0,657.0,192.0,24.324,9,37,25,0,0,0,none,none
+gen9draft-2249828548,[Gen 9] Draft,9,singles,52,1732404514,1732406310,1796,PKMNSGaming!,p2,Zrik,1,6,1,425.0,350.0,106.0,17.949,7,39,21,0,0,0,none,none
+gen9draft-2299693127,[Gen 9] Draft,9,singles,38,1739405714,1739406355,641,Donjozo,p1,Puptup,0,4,6,374.0,367.0,129.0,16.667,4,24,19,0,0,0,none,none
+gen9draft-2299693127,[Gen 9] Draft,9,singles,38,1739405714,1739406355,641,Puptup,p2,Donjozo,1,6,4,354.0,374.0,0.0,15.385,4,26,19,0,0,0,none,none
+gen9draft-2360391312,[Gen 9] Draft,9,singles,36,1746802796,1746803298,502,Puptup,p1,jp789012,1,6,4,410.0,451.0,33.0,6.667,2,30,12,0,0,0,none,none
+gen9draft-2360391312,[Gen 9] Draft,9,singles,36,1746802796,1746803298,502,jp789012,p2,Puptup,0,3,6,421.0,416.0,6.0,0.0,0,25,11,0,0,0,none,none
+gen9natdexdraft-2414572992,[Gen 9] NatDex Draft,9,singles,18,1754236496,1754237036,540,oberon123,p1,seattle sewattles,1,6,1,177.0,110.0,0.0,13.333,2,15,6,0,0,0,none,none
+gen9natdexdraft-2414572992,[Gen 9] NatDex Draft,9,singles,18,1754236496,1754237036,540,seattle sewattles,p2,oberon123,0,1,6,104.0,183.0,0.0,33.333,3,9,12,0,0,0,none,none
+gen9natdexdraft-2487008650,[Gen 9] NatDex Draft,9,singles,25,1763946487,1763947306,819,Zrik,p1,Ninfire,1,5,3,298.0,230.0,0.0,11.111,2,18,11,0,0,0,none,none
+gen9natdexdraft-2487008650,[Gen 9] NatDex Draft,9,singles,25,1763946487,1763947306,819,Ninfire,p2,Zrik,0,3,6,230.0,348.0,0.0,0.0,0,18,10,0,0,0,none,none
+gen9anythinggoes-2145641196,[Gen 9] Anything Goes,9,singles,35,1718725506,1718725990,484,Donjozo,p1,koreki,1,6,3,89.0,434.0,92.0,0.0,0,25,11,0,0,0,none,none
+gen9anythinggoes-2145641196,[Gen 9] Anything Goes,9,singles,35,1718725506,1718725990,484,koreki,p2,Donjozo,0,3,6,398.0,101.0,0.0,20.0,4,20,19,0,0,0,none,none
+gen9draft-2217434048,[Gen 9] Draft,9,singles,38,1728259436,1728260192,756,Ninfire,p1,Catalyxx,1,6,2,377.0,292.0,0.0,0.0,0,28,11,0,0,0,none,none
+gen9draft-2217434048,[Gen 9] Draft,9,singles,38,1728259436,1728260192,756,Catalyxx,p2,Ninfire,0,2,6,229.0,433.0,50.0,20.833,5,24,23,0,0,0,none,none
+gen9anythinggoes-2246008348,[Gen 9] Anything Goes,9,singles,16,1731905214,1731906197,983,Clanksie,p1,Zrik,1,6,2,239.0,253.0,49.0,21.429,3,14,8,0,0,0,none,none
+gen9anythinggoes-2246008348,[Gen 9] Anything Goes,9,singles,16,1731905214,1731906197,983,Zrik,p2,Clanksie,0,2,6,253.0,239.0,0.0,20.0,2,10,10,0,0,0,none,none
+gen9draft-2301544736,[Gen 9] Draft,9,singles,66,1739663765,1739665182,1417,oberon123,p1,nysleepy,1,6,1,520.0,613.0,355.0,16.327,8,49,26,0,0,0,none,none
+gen9draft-2301544736,[Gen 9] Draft,9,singles,66,1739663765,1739665182,1417,nysleepy,p2,oberon123,0,0,6,576.0,554.0,34.0,0.0,0,33,33,0,0,0,none,none
+gen9draft-2360024737,[Gen 9] Draft,9,singles,26,1746752915,1746753517,602,Bombirdiero,p1,clissimo,1,6,2,479.0,193.0,0.0,0.0,0,17,11,0,0,0,none,none
+gen9draft-2360024737,[Gen 9] Draft,9,singles,26,1746752915,1746753517,602,clissimo,p2,Bombirdiero,0,2,6,193.0,479.0,50.0,0.0,0,13,14,0,0,0,none,none
+gen9natdexdraft-2430125617,[Gen 9] NatDex Draft,9,singles,30,1756349216,1756350125,909,clissimo,p1,clanksie,0,1,6,338.0,391.0,18.0,9.091,2,22,12,0,0,0,none,none
+gen9natdexdraft-2430125617,[Gen 9] NatDex Draft,9,singles,30,1756349216,1756350125,909,clanksie,p2,clissimo,1,5,1,367.0,361.0,23.0,4.0,1,25,9,0,0,0,none,none
+gen9natdexdraft-2486949099,[Gen 9] NatDex Draft,9,singles,19,1763938474,1763939462,988,oberon123,p1,jp789012,0,5,6,254.0,191.0,0.0,0.0,0,13,8,1,0,1,zoroark-hisui,none
+gen9natdexdraft-2486949099,[Gen 9] NatDex Draft,9,singles,19,1763938474,1763939462,988,jp789012,p2,oberon123,1,6,5,191.0,321.0,0.0,0.0,0,12,10,1,0,1,zoroark-hisui,none
+gen9ubers-2061770294,[Gen 9] Ubers,9,singles,35,1708214529,1708215087,558,Vecna4,p1,Koreki,0,4,6,358.0,472.0,71.0,0.0,0,21,15,0,0,0,none,none
+gen9ubers-2061770294,[Gen 9] Ubers,9,singles,35,1708214529,1708215087,558,Koreki,p2,Vecna4,1,6,4,434.0,370.0,39.0,19.231,5,26,15,0,0,0,none,none
+gen9anythinggoes-2148896398,[Gen 9] Anything Goes,9,singles,30,1719192744,1719193527,783,NYSleepy,p1,Deven711,1,6,3,358.0,482.0,100.0,13.043,3,23,11,0,0,0,none,none
+gen9anythinggoes-2148896398,[Gen 9] Anything Goes,9,singles,30,1719192744,1719193527,783,Deven711,p2,NYSleepy,0,3,6,482.0,358.0,0.0,4.762,1,21,11,0,0,0,none,none
+gen9draft-2245981669,[Gen 9] Draft,9,singles,14,1731901182,1731901724,542,BlakBackJK,p1,pineapplenoah,1,6,3,115.0,192.0,0.0,0.0,0,10,5,0,0,0,none,none
+gen9draft-2245981669,[Gen 9] Draft,9,singles,14,1731901182,1731901724,542,pineapplenoah,p2,BlakBackJK,0,3,6,192.0,115.0,0.0,30.0,3,10,6,0,0,0,none,none
+gen9draft-2302145323,[Gen 9] Draft,9,singles,21,1739752301,1739753023,722,therealtoad999,p1,Hunkadunks,0,1,6,238.0,422.0,0.0,0.0,0,13,9,0,0,0,none,none
+gen9draft-2302145323,[Gen 9] Draft,9,singles,21,1739752301,1739753023,722,Hunkadunks,p2,therealtoad999,1,6,1,409.0,238.0,0.0,6.25,1,16,8,0,0,0,none,none
+gen9draft-2362045390,[Gen 9] Draft,9,singles,24,1747017628,1747018442,814,Destroyva,p1,Catalyxx,0,3,6,322.0,349.0,0.0,7.143,1,14,12,0,0,0,none,none
+gen9draft-2362045390,[Gen 9] Draft,9,singles,24,1747017628,1747018442,814,Catalyxx,p2,Destroyva,1,6,3,349.0,322.0,0.0,6.25,1,16,12,0,0,0,none,none
+gen9natdexdraft-2414635887,[Gen 9] NatDex Draft,9,singles,14,1754243776,1754244370,594,cookiecorner,p1,PKMNSGaming!,0,1,6,129.0,237.0,0.0,0.0,0,8,7,0,0,0,none,none
+gen9natdexdraft-2414635887,[Gen 9] NatDex Draft,9,singles,14,1754243776,1754244370,594,PKMNSGaming!,p2,cookiecorner,1,6,1,237.0,129.0,0.0,15.385,2,13,5,0,0,0,none,none
+gen9natdexdraft-2491135656,[Gen 9] NatDex Draft,9,singles,21,1764541206,1764541495,289,LARGE MEATY KLAWFS,p1,Spottedwoot,1,6,3,200.0,340.0,0.0,0.0,0,14,9,0,0,0,none,none
+gen9natdexdraft-2491135656,[Gen 9] NatDex Draft,9,singles,21,1764541206,1764541495,289,Spottedwoot,p2,LARGE MEATY KLAWFS,0,3,6,340.0,200.0,0.0,0.0,0,13,11,0,0,0,none,none
+gen9anythinggoes-2062569856,[Gen 9] Anything Goes,9,singles,36,1708314787,1708315761,974,NYSleepy,p1,Catalyxx,1,4,4,469.0,429.0,0.0,14.815,4,27,17,0,0,0,none,none
+gen9anythinggoes-2062569856,[Gen 9] Anything Goes,9,singles,36,1708314787,1708315761,974,Catalyxx,p2,NYSleepy,0,4,6,410.0,469.0,50.0,4.348,1,23,17,0,0,0,none,none
+gen9anythinggoes-2148911790,[Gen 9] Anything Goes,9,singles,88,1719194889,1719197457,2568,Tripachuu,p1,the_loogie,0,1,6,591.0,992.0,291.0,6.122,3,49,44,0,0,0,none,none
+gen9anythinggoes-2148911790,[Gen 9] Anything Goes,9,singles,88,1719194889,1719197457,2568,the_loogie,p2,Tripachuu,1,5,1,729.0,591.0,392.0,0.0,0,51,38,0,0,0,none,none
+gen9draft-2245913288,[Gen 9] Draft,9,singles,33,1731892180,1731892955,775,cool260,p1,Puptup,1,6,4,229.0,419.0,50.0,15.385,4,26,13,0,0,0,none,none
+gen9draft-2245913288,[Gen 9] Draft,9,singles,33,1731892180,1731892955,775,Puptup,p2,cool260,0,4,6,386.0,229.0,0.0,0.0,0,20,16,0,0,0,none,none
+gen9draft-2302863637,[Gen 9] Draft,9,singles,36,1739847809,1739848615,806,jp789012,p1,the_loogie,1,6,1,462.0,312.0,50.0,3.571,1,28,10,0,0,0,none,none
+gen9draft-2302863637,[Gen 9] Draft,9,singles,36,1739847809,1739848615,806,the_loogie,p2,jp789012,0,1,6,312.0,462.0,100.0,0.0,0,21,17,0,0,0,none,none
+gen9natdexdraft-2491278497,[Gen 9] NatDex Draft,9,singles,12,1764560609,1764561070,461,cool260,p1,clanksie,1,6,1,0.0,117.0,0.0,0.0,0,11,3,0,0,0,none,none
+gen9natdexdraft-2491278497,[Gen 9] NatDex Draft,9,singles,12,1764560609,1764561070,461,clanksie,p2,cool260,0,1,6,117.0,0.0,0.0,0.0,0,5,7,0,0,0,none,none
+gen9ubers-2061126790,[Gen 9] Ubers,9,singles,17,1708130742,1708131118,376,On_we_clash,p1,Donjozo,1,6,1,247.0,153.0,0.0,28.571,4,14,7,0,0,0,none,none
+gen9ubers-2061126790,[Gen 9] Ubers,9,singles,17,1708130742,1708131118,376,Donjozo,p2,On_we_clash,0,1,6,129.0,247.0,50.0,0.0,0,11,9,0,0,0,none,none
+gen9anythinggoes-2148346466,[Gen 9] Anything Goes,9,singles,59,1719109465,1719110534,1069,jp789012,p1,Vecna4,0,3,6,212.0,653.0,219.0,5.882,2,34,28,0,0,0,none,none
+gen9anythinggoes-2148346466,[Gen 9] Anything Goes,9,singles,59,1719109465,1719110534,1069,Vecna4,p2,jp789012,1,5,4,616.0,212.0,0.0,0.0,0,36,29,0,0,0,none,none
+gen9draft-2275763353,[Gen 9] Draft,9,singles,39,1736128145,1736129116,971,ferguma,p1,PKMNSGaming!,1,6,1,437.0,264.0,0.0,16.667,5,30,16,0,0,0,none,none
+gen9draft-2275763353,[Gen 9] Draft,9,singles,39,1736128145,1736129116,971,PKMNSGaming!,p2,ferguma,0,0,6,161.0,456.0,0.0,16.667,4,24,22,0,0,0,none,none
+gen9draft-2301679989,[Gen 9] Draft,9,singles,22,1739683247,1739683790,543,radicate,p1,Koreki,1,6,5,277.0,227.0,0.0,25.0,4,16,10,0,0,0,none,none
+gen9draft-2301679989,[Gen 9] Draft,9,singles,22,1739683247,1739683790,543,Koreki,p2,radicate,0,5,6,191.0,277.0,0.0,0.0,0,13,9,0,0,0,none,none
+gen9natdexdraft-2490604529,[Gen 9] NatDex Draft,9,singles,36,1764457347,1764458510,1163,Zrik,p1,oberon123,1,5,2,422.0,366.0,0.0,11.111,3,27,13,0,1,1,none,zoroark-hisui
+gen9natdexdraft-2490604529,[Gen 9] NatDex Draft,9,singles,36,1764457347,1764458510,1163,oberon123,p2,Zrik,0,2,6,273.0,465.0,0.0,10.0,2,20,22,0,1,1,none,zoroark-hisui
+gen9anythinggoes-2062436691,[Gen 9] Anything Goes,9,singles,14,1708299784,1708300282,498,Oberon123,p1,benny22223,1,5,2,161.0,257.0,0.0,10.0,1,10,6,0,0,0,none,none
+gen9anythinggoes-2062436691,[Gen 9] Anything Goes,9,singles,14,1708299784,1708300282,498,benny22223,p2,Oberon123,0,2,6,257.0,161.0,0.0,7.692,1,13,7,0,0,0,none,none
+gen9anythinggoes-2148921095,[Gen 9] Anything Goes,9,singles,30,1719196177,1719197221,1044,bradybunchbtd,p1,benny22223,0,4,6,191.0,208.0,0.0,5.882,1,17,15,0,0,0,none,none
+gen9anythinggoes-2148921095,[Gen 9] Anything Goes,9,singles,30,1719196177,1719197221,1044,benny22223,p2,bradybunchbtd,1,6,4,129.0,257.0,12.0,0.0,0,21,12,0,0,0,none,none
+gen9draft-2271843212,[Gen 9] Draft,9,singles,36,1735528178,1735529510,1332,the_loogie,p1,ferguma,0,1,6,400.0,340.0,149.0,29.167,7,24,21,0,0,0,none,none
+gen9draft-2271843212,[Gen 9] Draft,9,singles,36,1735528178,1735529510,1332,ferguma,p2,the_loogie,1,6,1,340.0,400.0,43.0,14.286,3,21,13,0,0,0,none,none
+gen9draft-2302261997,[Gen 9] Draft,9,singles,24,1739768170,1739768738,568,Catalyxx,p1,clissimo,1,3,2,466.0,319.0,50.0,5.556,1,18,9,0,0,0,none,none
+gen9draft-2302261997,[Gen 9] Draft,9,singles,24,1739768170,1739768738,568,clissimo,p2,Catalyxx,0,2,6,319.0,466.0,0.0,0.0,0,13,14,0,0,0,none,none
+gen9natdexdraft-2491207295,[Gen 9] NatDex Draft,9,singles,22,1764550795,1764551354,559,ferguma,p1,Destroyva,1,5,3,197.0,357.0,0.0,10.526,2,19,8,0,0,0,none,none
+gen9natdexdraft-2491207295,[Gen 9] NatDex Draft,9,singles,22,1764550795,1764551354,559,Destroyva,p2,ferguma,0,3,6,357.0,259.0,69.0,0.0,0,16,7,0,0,0,none,none
+gen9anythinggoes-2061077208,[Gen 9] Anything Goes,9,singles,22,1708125188,1708125899,711,ferguma,p1,Jtheking,1,6,3,451.0,296.0,0.0,6.667,1,15,9,0,0,0,none,none
+gen9anythinggoes-2061077208,[Gen 9] Anything Goes,9,singles,22,1708125188,1708125899,711,Jtheking,p2,ferguma,0,3,6,296.0,451.0,73.0,0.0,0,18,10,0,0,0,none,none
+gen9anythinggoes-2271800752,[Gen 9] Anything Goes,9,singles,36,1735522134,1735523261,1127,Puptup,p1,PKMNSGaming!,0,4,6,547.0,433.0,99.0,8.333,2,24,14,0,0,0,none,none
+gen9anythinggoes-2271800752,[Gen 9] Anything Goes,9,singles,36,1735522134,1735523261,1127,PKMNSGaming!,p2,Puptup,1,5,4,421.0,585.0,75.0,12.0,3,25,18,0,0,0,none,none
+gen9draft-2302187473,[Gen 9] Draft,9,singles,34,1739757694,1739758630,936,ninfire,p1,cool260,1,6,3,321.0,250.0,0.0,0.0,0,20,15,0,0,0,none,none
+gen9draft-2302187473,[Gen 9] Draft,9,singles,34,1739757694,1739758630,936,cool260,p2,ninfire,0,2,6,250.0,321.0,0.0,27.586,8,29,16,0,0,0,none,none
+gen9anythinggoes-2062304031,[Gen 9] Anything Goes,9,singles,39,1708286331,1708287950,1619,Pakuiui,p1,PKMNSGaming!,0,4,6,367.0,405.0,87.0,30.769,8,26,26,0,0,0,none,none
+gen9anythinggoes-2062304031,[Gen 9] Anything Goes,9,singles,39,1708286331,1708287950,1619,PKMNSGaming!,p2,Pakuiui,1,6,4,380.0,385.0,0.0,17.391,4,23,23,0,0,0,none,none
+gen9anythinggoes-2152772331,[Gen 9] Anything Goes,9,singles,23,1719768128,1719769098,970,oberon123,p1,Catalyxx,0,1,6,296.0,340.0,164.0,0.0,0,14,11,0,0,0,none,none
+gen9anythinggoes-2152772331,[Gen 9] Anything Goes,9,singles,23,1719768128,1719769098,970,Catalyxx,p2,oberon123,1,6,1,215.0,296.0,50.0,27.778,5,18,8,0,0,0,none,none
+gen9draft-2268054703,[Gen 9] Draft,9,singles,37,1734923617,1734924801,1184,therealtoad999,p1,PKMNSGaming!,0,4,6,247.0,432.0,0.0,19.231,5,26,17,0,0,0,none,none
+gen9draft-2268054703,[Gen 9] Draft,9,singles,37,1734923617,1734924801,1184,PKMNSGaming!,p2,therealtoad999,1,5,4,420.0,247.0,7.0,11.538,3,26,18,0,0,0,none,none
+gen9natdexdraft-2491228079,[Gen 9] NatDex Draft,9,singles,19,1764553591,1764554274,683,therealtoad999,p1,radicate,1,6,5,159.0,321.0,0.0,0.0,0,15,6,0,0,0,none,none
+gen9natdexdraft-2491228079,[Gen 9] NatDex Draft,9,singles,19,1764553591,1764554274,683,radicate,p2,therealtoad999,0,4,6,321.0,159.0,0.0,15.385,2,13,13,0,0,0,none,none
+gen9ubers-2062588807,[Gen 9] Ubers,9,singles,50,1708317157,1708318011,854,Puptup,p1,Ninfire,0,0,6,407.0,637.0,284.0,0.0,0,28,23,0,0,0,none,none
+gen9ubers-2062588807,[Gen 9] Ubers,9,singles,50,1708317157,1708318011,854,Ninfire,p2,Puptup,1,5,0,571.0,431.0,302.0,2.632,1,38,14,0,0,0,none,none
+gen9anythinggoes-2151426952,[Gen 9] Anything Goes,9,singles,35,1719553565,1719554219,654,Donjozo,p1,NYSleepy,1,6,4,273.0,385.0,12.0,9.524,2,21,15,0,0,0,none,none
+gen9anythinggoes-2151426952,[Gen 9] Anything Goes,9,singles,35,1719553565,1719554219,654,NYSleepy,p2,Donjozo,0,4,6,385.0,285.0,0.0,3.571,1,28,11,0,0,0,none,none
+gen9draft-2268016924,[Gen 9] Draft,9,singles,30,1734918225,1734919157,932,ninfire,p1,the_loogie,0,3,6,355.0,345.0,0.0,4.762,1,21,11,0,0,0,none,none
+gen9draft-2268016924,[Gen 9] Draft,9,singles,30,1734918225,1734919157,932,the_loogie,p2,ninfire,1,6,3,322.0,379.0,0.0,15.385,4,26,12,0,0,0,none,none
+gen9draft-2366949918,[Gen 9] Draft,9,singles,20,1747619223,1747619994,771,blakbackjk,p1,radicate,0,1,6,197.0,182.0,6.0,28.571,4,14,13,0,0,0,none,none
+gen9draft-2366949918,[Gen 9] Draft,9,singles,20,1747619223,1747619994,771,radicate,p2,blakbackjk,1,6,2,170.0,268.0,58.0,7.143,1,14,9,0,0,0,none,none
+gen9natdexdraft-2419257172,[Gen 9] NatDex Draft,9,singles,33,1754875144,1754875685,541,Puptup,p1,ferguma,1,6,4,299.0,448.0,0.0,13.636,3,22,17,0,0,0,none,none
+gen9natdexdraft-2419257172,[Gen 9] NatDex Draft,9,singles,33,1754875144,1754875685,541,ferguma,p2,Puptup,0,4,6,355.0,362.0,20.0,11.765,2,17,21,0,0,0,none,none
+gen9natdexdraft-2491064980,[Gen 9] NatDex Draft,9,singles,19,1764532431,1764532716,285,jp789012,p1,Puptup,1,6,0,373.0,61.0,0.0,10.526,2,19,2,0,0,0,none,none
+gen9natdexdraft-2491064980,[Gen 9] NatDex Draft,9,singles,19,1764532431,1764532716,285,Puptup,p2,jp789012,0,0,6,61.0,373.0,0.0,9.091,1,11,9,0,0,0,none,none
+gen9anythinggoes-2062516319,[Gen 9] Anything Goes,9,singles,23,1708308643,1708309272,629,nom2.0,p1,the_loogie,1,6,1,368.0,189.0,18.0,5.556,1,18,6,0,0,0,none,none
+gen9anythinggoes-2062516319,[Gen 9] Anything Goes,9,singles,23,1708308643,1708309272,629,the_loogie,p2,nom2.0,0,1,6,178.0,368.0,0.0,20.0,3,15,15,0,0,0,none,none
+gen9anythinggoes-2152847543,[Gen 9] Anything Goes,9,singles,64,1719777866,1719779396,1530,ferguma,p1,Ninfire,0,5,6,509.0,697.0,8.0,17.949,7,39,31,0,0,0,none,none
+gen9anythinggoes-2152847543,[Gen 9] Anything Goes,9,singles,64,1719777866,1719779396,1530,Ninfire,p2,ferguma,1,6,5,645.0,515.0,70.0,43.182,19,44,41,0,0,0,none,none
+gen9anythinggoes-2267999153,[Gen 9] Anything Goes,9,singles,30,1734915731,1734916133,402,Puptup,p1,smoking da oberpak,1,6,3,366.0,343.0,0.0,4.545,1,22,12,0,0,0,none,none
+gen9anythinggoes-2267999153,[Gen 9] Anything Goes,9,singles,30,1734915731,1734916133,402,smoking da oberpak,p2,Puptup,0,2,6,267.0,366.0,0.0,10.526,2,19,15,0,0,0,none,none
+gen9draft-2306663553,[Gen 9] Draft,9,singles,18,1740370148,1740370942,794,Hunkadunks,p1,Zrik,0,2,6,190.0,175.0,0.0,12.5,1,8,13,0,0,0,none,none
+gen9draft-2306663553,[Gen 9] Draft,9,singles,18,1740370148,1740370942,794,Zrik,p2,Hunkadunks,1,6,2,175.0,190.0,0.0,8.333,1,12,9,0,0,0,none,none
+gen9draft-2366923810,[Gen 9] Draft,9,singles,18,1747615944,1747616476,532,Clanksie,p1,cookiecorner,0,1,6,14.0,84.0,0.0,11.111,1,9,11,0,0,0,none,none
+gen9draft-2366923810,[Gen 9] Draft,9,singles,18,1747615944,1747616476,532,cookiecorner,p2,Clanksie,1,6,1,84.0,26.0,6.0,0.0,0,16,3,0,0,0,none,none
+gen9nationaldex-2419288489,[Gen 9] National Dex,9,singles,27,1754879242,1754879873,631,therealtoad999,p1,the_loogie,1,6,1,326.0,442.0,0.0,5.263,1,19,10,0,0,0,none,none
+gen9nationaldex-2419288489,[Gen 9] National Dex,9,singles,27,1754879242,1754879873,631,the_loogie,p2,therealtoad999,0,1,6,397.0,345.0,100.0,10.526,2,19,12,0,0,0,none,none
+gen9natdexdraft-2491129235,[Gen 9] NatDex Draft,9,singles,25,1764540396,1764541429,1033,cookiecorner,p1,NYSleepy,1,6,4,161.0,416.0,101.0,20.0,4,20,14,0,0,0,none,none
+gen9natdexdraft-2491129235,[Gen 9] NatDex Draft,9,singles,25,1764540396,1764541429,1033,NYSleepy,p2,cookiecorner,0,4,6,385.0,185.0,0.0,0.0,0,13,13,0,0,0,none,none
+gen9anythinggoes-2152482822,[Gen 9] Anything Goes,9,singles,21,1719716626,1719717303,677,PKMNSGaming!,p1,On_we_clash,1,6,1,261.0,247.0,0.0,22.222,4,18,8,0,0,0,none,none
+gen9anythinggoes-2152482822,[Gen 9] Anything Goes,9,singles,21,1719716626,1719717303,677,On_we_clash,p2,PKMNSGaming!,0,1,6,234.0,261.0,0.0,0.0,0,12,12,0,0,0,none,none
+gen9draft-2267954098,[Gen 9] Draft,9,singles,20,1734909501,1734909946,445,ferguma,p1,NYSleepy,1,6,2,273.0,248.0,0.0,0.0,0,12,10,0,0,0,none,none
+gen9draft-2267954098,[Gen 9] Draft,9,singles,20,1734909501,1734909946,445,NYSleepy,p2,ferguma,0,2,6,248.0,297.0,0.0,12.5,2,16,10,0,0,0,none,none
+gen9draft-2309411391,[Gen 9] Draft,9,singles,38,1740713167,1740714304,1137,radicate,p1,saurass,1,5,3,407.0,370.0,0.0,27.586,8,29,19,0,0,0,none,none
+gen9draft-2309411391,[Gen 9] Draft,9,singles,38,1740713167,1740714304,1137,saurass,p2,radicate,0,3,6,296.0,413.0,85.0,4.762,1,21,21,0,0,0,none,none
+gen9draft-2366843195,[Gen 9] Draft,9,singles,43,1747606119,1747607560,1441,the_loogie,p1,cool260,0,3,6,400.0,489.0,0.0,13.793,4,29,19,0,0,0,none,none
+gen9draft-2366843195,[Gen 9] Draft,9,singles,43,1747606119,1747607560,1441,cool260,p2,the_loogie,1,6,3,458.0,400.0,0.0,2.632,1,38,11,0,0,0,none,none
+gen9natdexdraft-2418978976,[Gen 9] NatDex Draft,9,singles,25,1754841239,1754841987,748,nom2.0,p1,saurass,1,6,2,287.0,222.0,0.0,22.222,4,18,11,0,0,0,none,none
+gen9natdexdraft-2418978976,[Gen 9] NatDex Draft,9,singles,25,1754841239,1754841987,748,saurass,p2,nom2.0,0,2,6,222.0,287.0,0.0,11.111,1,9,18,0,0,0,none,none
+gen9anythinggoes-2067009250,[Gen 9] Anything Goes,9,singles,36,1708827785,1708828798,1013,nom2.0,p1,NYSleepy,1,6,5,445.0,292.0,0.0,8.696,2,23,19,0,0,0,none,none
+gen9anythinggoes-2067009250,[Gen 9] Anything Goes,9,singles,36,1708827785,1708828798,1013,NYSleepy,p2,nom2.0,0,5,6,292.0,445.0,0.0,25.0,5,20,24,0,0,0,none,none
+gen9anythinggoes-2153017592,[Gen 9] Anything Goes,9,singles,20,1719801535,1719802760,1225,benny22223,p1,Puptup,0,2,6,240.0,412.0,0.0,25.0,3,12,12,0,0,0,none,none
+gen9anythinggoes-2153017592,[Gen 9] Anything Goes,9,singles,20,1719801535,1719802760,1225,Puptup,p2,benny22223,1,6,4,412.0,240.0,0.0,26.667,4,15,12,0,0,0,none,none
+gen9draft-2263789592,[Gen 9] Draft,9,singles,56,1734317420,1734318435,1015,NYSleepy,p1,Deven711,1,6,4,640.0,434.0,209.0,7.5,3,40,23,0,0,0,none,none
+gen9draft-2263789592,[Gen 9] Draft,9,singles,56,1734317420,1734318435,1015,Deven711,p2,NYSleepy,0,4,6,434.0,716.0,430.0,2.381,1,42,20,0,0,0,none,none
+gen9draft-2306618137,[Gen 9] Draft,9,singles,24,1740363807,1740364730,923,ninfire,p1,nysleepy,1,5,2,283.0,457.0,108.0,27.778,5,18,13,0,0,0,none,none
+gen9draft-2306618137,[Gen 9] Draft,9,singles,24,1740363807,1740364730,923,nysleepy,p2,ninfire,0,2,6,457.0,356.0,0.0,11.765,2,17,13,0,0,0,none,none
+gen9draft-2367002242,[Gen 9] Draft,9,singles,40,1747626122,1747627437,1315,Destroyva,p1,Pakuiui,1,6,5,477.0,681.0,259.0,8.0,2,25,9,0,0,0,none,none
+gen9draft-2367002242,[Gen 9] Draft,9,singles,40,1747626122,1747627437,1315,Pakuiui,p2,Destroyva,0,4,6,671.0,477.0,0.0,29.032,9,31,19,0,0,0,none,none
+gen9natdexdraft-2419925592,[Gen 9] NatDex Draft,9,singles,29,1754964975,1754965785,810,cool260,p1,nysleepy,0,2,6,243.0,343.0,0.0,23.529,4,17,15,0,0,0,none,none
+gen9natdexdraft-2419925592,[Gen 9] NatDex Draft,9,singles,29,1754964975,1754965785,810,nysleepy,p2,cool260,1,6,2,343.0,243.0,0.0,0.0,0,22,10,0,0,0,none,none
+gen9natdexdraft-2495341907,[Gen 9] NatDex Draft,9,singles,11,1765134196,1765134542,346,LARGE MEATY KLAWFS,p1,Zrik,1,6,1,161.0,136.0,0.0,0.0,0,11,2,0,0,0,none,none
+gen9natdexdraft-2495341907,[Gen 9] NatDex Draft,9,singles,11,1765134196,1765134542,346,Zrik,p2,LARGE MEATY KLAWFS,0,1,6,136.0,161.0,0.0,0.0,0,4,7,0,0,0,none,none
+gen9anythinggoes-2064721827,[Gen 9] Anything Goes,9,singles,28,1708556174,1708556960,786,oberon123,p1,Vecna4,1,5,0,396.0,387.0,0.0,26.316,5,19,14,0,0,0,none,none
+gen9anythinggoes-2064721827,[Gen 9] Anything Goes,9,singles,28,1708556174,1708556960,786,Vecna4,p2,oberon123,0,0,6,387.0,408.0,0.0,5.263,1,19,13,0,0,0,none,none
+gen9anythinggoes-2153009178,[Gen 9] Anything Goes,9,singles,18,1719800321,1719800736,415,bradybunchbtd,p1,Deven711,0,0,5,186.0,250.0,0.0,18.182,2,11,13,0,0,0,none,none
+gen9anythinggoes-2153009178,[Gen 9] Anything Goes,9,singles,18,1719800321,1719800736,415,Deven711,p2,bradybunchbtd,1,5,0,216.0,186.0,36.0,0.0,0,12,6,0,0,0,none,none
+gen9draft-2263779346,[Gen 9] Draft,9,singles,33,1734316022,1734317196,1174,ninfire,p1,cool260,1,6,1,361.0,237.0,68.0,25.0,5,20,20,0,0,0,none,none
+gen9draft-2263779346,[Gen 9] Draft,9,singles,33,1734316022,1734317196,1174,cool260,p2,ninfire,0,1,6,206.0,379.0,0.0,12.0,3,25,14,0,0,0,none,none
+gen9draft-2304876559,[Gen 9] Draft,9,singles,25,1740110880,1740111249,369,Donjozo,p1,ferguma,0,3,6,284.0,236.0,0.0,0.0,0,15,14,0,0,0,none,none
+gen9draft-2304876559,[Gen 9] Draft,9,singles,25,1740110880,1740111249,369,ferguma,p2,Donjozo,1,6,3,236.0,284.0,0.0,15.0,3,20,10,0,0,0,none,none
+gen9draft-2366958236,[Gen 9] Draft,9,singles,35,1747620301,1747621576,1275,Puptup,p1,Hunkadunks,1,5,2,364.0,459.0,155.0,27.273,6,22,22,0,0,0,none,none
+gen9draft-2366958236,[Gen 9] Draft,9,singles,35,1747620301,1747621576,1275,Hunkadunks,p2,Puptup,0,1,6,435.0,400.0,149.0,44.0,11,25,23,0,0,0,none,none
+gen9natdexdraft-2419200631,[Gen 9] NatDex Draft,9,singles,37,1754867688,1754868530,842,jp789012,p1,blakbackjk,0,3,6,521.0,515.0,50.0,3.846,1,26,12,0,0,0,none,none
+gen9natdexdraft-2419200631,[Gen 9] NatDex Draft,9,singles,37,1754867688,1754868530,842,blakbackjk,p2,jp789012,1,5,3,386.0,521.0,119.0,10.345,3,29,15,0,0,0,none,none
+gen9natdexdraft-2494452364,[Gen 9] NatDex Draft,9,singles,18,1764989473,1764990060,587,jp789012,p1,cool260,1,6,4,261.0,189.0,0.0,0.0,0,13,7,0,0,0,none,none
+gen9natdexdraft-2494452364,[Gen 9] NatDex Draft,9,singles,18,1764989473,1764990060,587,cool260,p2,jp789012,0,3,6,183.0,273.0,0.0,0.0,0,12,9,0,0,0,none,none
+gen9anythinggoes-2067515267,[Gen 9] Anything Goes,9,singles,33,1708897183,1708898586,1403,the_loogie,p1,Jtheking,0,4,6,276.0,361.0,30.0,4.545,1,22,13,0,0,0,none,none
+gen9anythinggoes-2067515267,[Gen 9] Anything Goes,9,singles,33,1708897183,1708898586,1403,Jtheking,p2,the_loogie,1,6,4,312.0,276.0,0.0,7.692,2,26,12,0,0,0,none,none
+gen9anythinggoes-2152271705,[Gen 9] Anything Goes,9,singles,34,1719686120,1719686882,762,nom2.0,p1,Vecna4,1,5,3,282.0,305.0,32.0,34.783,8,23,20,0,0,0,none,none
+gen9anythinggoes-2152271705,[Gen 9] Anything Goes,9,singles,34,1719686120,1719686882,762,Vecna4,p2,nom2.0,0,3,6,280.0,282.0,0.0,9.524,2,21,19,0,0,0,none,none
+gen9draft-2263768792,[Gen 9] Draft,9,singles,38,1734314601,1734315960,1359,pineapplenoah,p1,PKMNSGaming!,0,4,6,445.0,543.0,44.0,3.333,1,30,15,0,0,0,none,none
+gen9draft-2263768792,[Gen 9] Draft,9,singles,38,1734314601,1734315960,1359,PKMNSGaming!,p2,pineapplenoah,1,5,4,506.0,445.0,0.0,4.167,1,24,16,0,0,0,none,none
+gen9draft-2306677290,[Gen 9] Draft,9,singles,32,1740372369,1740373478,1109,jp789012,p1,clissimo,1,5,0,411.0,306.0,64.0,12.5,3,24,12,0,0,0,none,none
+gen9draft-2306677290,[Gen 9] Draft,9,singles,32,1740372369,1740373478,1109,clissimo,p2,jp789012,0,0,6,306.0,411.0,0.0,0.0,0,17,19,0,0,0,none,none
+gen9draft-2364175949,[Gen 9] Draft,9,singles,17,1747263926,1747264720,794,oberon123,p1,clissimo,0,1,6,84.0,268.0,0.0,25.0,2,8,9,0,0,0,none,none
+gen9draft-2364175949,[Gen 9] Draft,9,singles,17,1747263926,1747264720,794,clissimo,p2,oberon123,1,6,1,268.0,84.0,0.0,0.0,0,14,5,0,0,0,none,none
+gen9natdexdraft-2419207601,[Gen 9] NatDex Draft,9,singles,18,1754868612,1754869106,494,Ninfire,p1,benny22223,1,6,2,219.0,137.0,0.0,0.0,0,13,7,0,0,0,none,none
+gen9natdexdraft-2419207601,[Gen 9] NatDex Draft,9,singles,18,1754868612,1754869106,494,benny22223,p2,Ninfire,0,2,6,137.0,219.0,0.0,22.222,2,9,13,0,0,0,none,none
+gen9natdexdraft-2493716719,[Gen 9] NatDex Draft,9,singles,36,1764887686,1764888643,957,Deven711,p1,oberon123,1,6,5,387.0,434.0,0.0,0.0,0,28,10,0,1,1,none,zoroark-hisui
+gen9natdexdraft-2493716719,[Gen 9] NatDex Draft,9,singles,36,1764887686,1764888643,957,oberon123,p2,Deven711,0,5,6,434.0,387.0,213.0,17.391,4,23,16,0,1,1,none,zoroark-hisui
+gen9ubers-2067695084,[Gen 9] Ubers,9,singles,30,1708917439,1708918345,906,On_we_clash,p1,Puptup,0,3,6,501.0,325.0,0.0,10.0,2,20,14,0,0,0,none,none
+gen9ubers-2067695084,[Gen 9] Ubers,9,singles,30,1708917439,1708918345,906,Puptup,p2,On_we_clash,1,6,3,325.0,501.0,237.0,13.636,3,22,14,0,0,0,none,none
+gen9anythinggoes-2152516552,[Gen 9] Anything Goes,9,singles,37,1719722257,1719723171,914,the_loogie,p1,koreki,0,2,6,163.0,312.0,50.0,0.0,0,21,19,0,0,0,none,none
+gen9anythinggoes-2152516552,[Gen 9] Anything Goes,9,singles,37,1719722257,1719723171,914,koreki,p2,the_loogie,1,6,2,312.0,163.0,0.0,12.5,3,24,19,0,0,0,none,none
+gen9draft-2263756218,[Gen 9] Draft,9,singles,30,1734312948,1734313431,483,ferguma,p1,Catalyxx,1,6,3,415.0,299.0,0.0,4.167,1,24,11,0,0,0,none,none
+gen9draft-2263756218,[Gen 9] Draft,9,singles,30,1734312948,1734313431,483,Catalyxx,p2,ferguma,0,3,6,293.0,415.0,25.0,0.0,0,19,14,0,0,0,none,none
+gen9draft-2306321018,[Gen 9] Draft,9,singles,23,1740327031,1740327908,877,Destroyva,p1,therealtoad999,1,6,3,190.0,289.0,50.0,7.143,1,14,11,0,0,0,none,none
+gen9draft-2306321018,[Gen 9] Draft,9,singles,23,1740327031,1740327908,877,therealtoad999,p2,Destroyva,0,3,6,277.0,190.0,0.0,0.0,0,13,13,0,0,0,none,none
+gen9draft-2365552277,[Gen 9] Draft,9,singles,37,1747429208,1747430149,941,Donjozo,p1,Zrik,1,5,1,92.0,259.0,206.0,10.345,3,29,12,0,0,0,none,none
+gen9draft-2365552277,[Gen 9] Draft,9,singles,37,1747429208,1747430149,941,Zrik,p2,Donjozo,0,1,6,259.0,184.0,0.0,0.0,0,26,15,0,0,0,none,none
+gen9natdexdraft-2418986245,[Gen 9] NatDex Draft,9,singles,30,1754842154,1754843240,1086,PKMNSGaming!,p1,Catalyxx,1,6,4,361.0,448.0,21.0,20.0,4,20,15,0,0,0,none,none
+gen9natdexdraft-2418986245,[Gen 9] NatDex Draft,9,singles,30,1754842154,1754843240,1086,Catalyxx,p2,PKMNSGaming!,0,4,6,448.0,427.0,12.0,27.273,6,22,17,0,0,0,none,none
+gen9natdexdraft-2495425859,[Gen 9] NatDex Draft,9,singles,16,1765144553,1765144818,265,spottedwoot,p1,ferguma,1,6,1,194.0,231.0,0.0,14.286,2,14,6,0,0,0,none,none
+gen9natdexdraft-2495425859,[Gen 9] NatDex Draft,9,singles,16,1765144553,1765144818,265,ferguma,p2,spottedwoot,0,1,6,231.0,194.0,0.0,0.0,0,11,9,0,0,0,none,none
+gen9anythinggoes-2067687850,[Gen 9] Anything Goes,9,singles,27,1708916556,1708917338,782,Ninfire,p1,ferguma,1,6,4,207.0,387.0,0.0,0.0,0,16,14,0,0,0,none,none
+gen9anythinggoes-2067687850,[Gen 9] Anything Goes,9,singles,27,1708916556,1708917338,782,ferguma,p2,Ninfire,0,4,6,387.0,207.0,9.0,18.75,3,16,12,0,0,0,none,none
+gen9anythinggoes-2153026686,[Gen 9] Anything Goes,9,singles,31,1719802884,1719803942,1058,Tripachuu,p1,jp789012,1,6,1,274.0,361.0,92.0,0.0,0,27,8,0,0,0,none,none
+gen9anythinggoes-2153026686,[Gen 9] Anything Goes,9,singles,31,1719802884,1719803942,1058,jp789012,p2,Tripachuu,0,1,6,330.0,286.0,126.0,8.696,2,23,12,0,0,0,none,none
+gen9draft-2263740578,[Gen 9] Draft,9,singles,32,1734310906,1734311991,1085,Hunkadunks,p1,On_we_clash,0,2,6,585.0,318.0,42.0,22.727,5,22,17,0,1,1,none,zoroark-hisui
+gen9draft-2263740578,[Gen 9] Draft,9,singles,32,1734310906,1734311991,1085,On_we_clash,p2,Hunkadunks,1,6,2,236.0,616.0,231.0,0.0,0,23,10,0,1,1,none,zoroark-hisui
+gen9draft-2306676451,[Gen 9] Draft,9,singles,33,1740372228,1740372865,637,the_loogie,p1,Koreki,1,6,4,261.0,303.0,25.0,7.407,2,27,12,0,0,0,none,none
+gen9draft-2306676451,[Gen 9] Draft,9,singles,33,1740372228,1740372865,637,Koreki,p2,the_loogie,0,4,6,303.0,342.0,37.0,0.0,0,22,11,0,0,0,none,none
+gen9draft-2366251720,[Gen 9] Draft,9,singles,67,1747525389,1747527269,1880,saurass,p1,Deven711,0,4,6,414.0,772.0,50.0,13.514,5,37,34,0,0,0,none,none
+gen9draft-2366251720,[Gen 9] Draft,9,singles,67,1747525389,1747527269,1880,Deven711,p2,saurass,1,6,4,676.0,513.0,258.0,6.667,3,45,28,0,0,0,none,none
+gen9natdexdraft-2419236052,[Gen 9] NatDex Draft,9,singles,29,1754872334,1754873292,958,Deven711,p1,mrkillza,1,6,4,365.0,308.0,0.0,0.0,0,19,10,0,0,0,none,none
+gen9natdexdraft-2419236052,[Gen 9] NatDex Draft,9,singles,29,1754872334,1754873292,958,mrkillza,p2,Deven711,0,4,6,283.0,365.0,0.0,0.0,0,20,11,0,0,0,none,none
+gen9natdexdraft-2495033762,[Gen 9] NatDex Draft,9,singles,28,1765080986,1765081903,917,puptup,p1,clanksie,0,2,6,169.0,552.0,51.0,12.5,2,16,16,0,0,0,none,none
+gen9natdexdraft-2495033762,[Gen 9] NatDex Draft,9,singles,28,1765080986,1765081903,917,clanksie,p2,puptup,1,6,2,552.0,169.0,50.0,12.5,3,24,9,0,0,0,none,none
+gen9anythinggoes-2066193147,[Gen 9] Anything Goes,9,singles,72,1708722591,1708724001,1410,Pakuiui,p1,Donjozo,0,3,6,453.0,844.0,0.0,17.857,10,56,29,0,0,0,none,none
+gen9anythinggoes-2066193147,[Gen 9] Anything Goes,9,singles,72,1708722591,1708724001,1410,Donjozo,p2,Pakuiui,1,5,3,672.0,453.0,0.0,13.208,7,53,22,0,0,0,none,none
+gen9draft-2263707517,[Gen 9] Draft,9,singles,25,1734306477,1734307582,1105,Zrik,p1,the_loogie,1,6,5,364.0,292.0,97.0,0.0,0,16,9,0,0,0,none,none
+gen9draft-2263707517,[Gen 9] Draft,9,singles,25,1734306477,1734307582,1105,the_loogie,p2,Zrik,0,5,6,292.0,370.0,0.0,33.333,7,21,18,0,0,0,none,none
+gen9draft-2306552172,[Gen 9] Draft,9,singles,26,1740355358,1740356173,815,Puptup,p1,cookiecorner,0,2,6,419.0,364.0,0.0,0.0,0,19,11,0,0,0,none,none
+gen9draft-2306552172,[Gen 9] Draft,9,singles,26,1740355358,1740356173,815,cookiecorner,p2,Puptup,1,6,2,364.0,419.0,0.0,11.111,2,18,11,0,0,0,none,none
+gen9draft-2365982651,[Gen 9] Draft,9,singles,32,1747494152,1747494875,723,nysleepy,p1,Koreki,0,3,6,330.0,167.0,36.0,9.524,2,21,12,0,0,0,none,none
+gen9draft-2365982651,[Gen 9] Draft,9,singles,32,1747494152,1747494875,723,Koreki,p2,nysleepy,1,6,3,167.0,360.0,85.0,9.091,2,22,13,0,0,0,none,none
+gen9natdexdraft-2416801927,[Gen 9] NatDex Draft,9,singles,35,1754527644,1754528651,1007,Zrik,p1,Destroyva,0,4,6,671.0,403.0,33.0,4.167,1,24,15,0,0,0,none,none
+gen9natdexdraft-2416801927,[Gen 9] NatDex Draft,9,singles,35,1754527644,1754528651,1007,Destroyva,p2,Zrik,1,5,4,386.0,683.0,307.0,16.0,4,25,17,0,0,0,none,none
+gen9natdexdraft-2495445320,[Gen 9] NatDex Draft,9,singles,23,1765147006,1765147781,775,Destroyva,p1,therealtoad999,0,3,6,290.0,206.0,25.0,7.143,1,14,10,0,0,0,none,none
+gen9natdexdraft-2495445320,[Gen 9] NatDex Draft,9,singles,23,1765147006,1765147781,775,therealtoad999,p2,Destroyva,1,6,3,182.0,296.0,0.0,0.0,0,19,6,0,0,0,none,none
+gen9anythinggoes-2067550130,[Gen 9] Anything Goes,9,singles,44,1708900875,1708902404,1529,Catalyxx,p1,PKMNSGaming!,1,6,2,591.0,596.0,374.0,6.452,2,31,17,0,0,0,none,none
+gen9anythinggoes-2067550130,[Gen 9] Anything Goes,9,singles,44,1708900875,1708902404,1529,PKMNSGaming!,p2,Catalyxx,0,1,6,431.0,622.0,329.0,9.375,3,32,19,0,0,0,none,none
+gen9anythinggoes-2156827052,[Gen 9] Anything Goes,9,singles,19,1720379008,1720380053,1045,Tripachuu,p1,Catalyxx,0,2,6,123.0,229.0,62.0,0.0,0,11,9,0,0,0,none,none
+gen9anythinggoes-2156827052,[Gen 9] Anything Goes,9,singles,19,1720379008,1720380053,1045,Catalyxx,p2,Tripachuu,1,6,2,186.0,123.0,0.0,0.0,0,13,8,0,0,0,none,none
+gen9draft-2263250003,[Gen 9] Draft,9,singles,49,1734235267,1734236151,884,oberon123,p1,Donjozo,1,4,4,397.0,569.0,182.0,0.0,0,31,13,0,0,0,none,none
+gen9draft-2263250003,[Gen 9] Draft,9,singles,49,1734235267,1734236151,884,Donjozo,p2,oberon123,0,4,5,569.0,422.0,156.0,5.263,2,38,13,0,0,0,none,none
+gen9draft-2305941293,[Gen 9] Draft,9,singles,26,1740264772,1740265817,1045,oberon123,p1,cool260,1,5,4,356.0,283.0,16.0,15.0,3,20,12,0,1,1,none,zoroark-hisui
+gen9draft-2305941293,[Gen 9] Draft,9,singles,26,1740264772,1740265817,1045,cool260,p2,oberon123,0,3,6,240.0,435.0,24.0,5.263,1,19,12,0,1,1,none,zoroark-hisui
+gen9draft-2366227915,[Gen 9] Draft,9,singles,29,1747522277,1747522843,566,nom2.0,p1,Catalyxx,0,4,6,455.0,322.0,0.0,21.053,4,19,17,0,0,0,none,none
+gen9draft-2366227915,[Gen 9] Draft,9,singles,29,1747522277,1747522843,566,Catalyxx,p2,nom2.0,1,5,4,316.0,455.0,0.0,15.789,3,19,16,0,0,0,none,none
+gen9natdexdraft-2419154144,[Gen 9] NatDex Draft,9,singles,29,1754861835,1754862768,933,cookiecorner,p1,adekunle,1,6,4,182.0,334.0,0.0,5.263,1,19,14,0,0,0,none,none
+gen9natdexdraft-2419154144,[Gen 9] NatDex Draft,9,singles,29,1754861835,1754862768,933,adekunle,p2,cookiecorner,0,4,6,334.0,252.0,21.0,0.0,0,17,15,0,0,0,none,none
+gen9ubers-2066328362,[Gen 9] Ubers,9,singles,32,1708737238,1708738476,1238,benny22223,p1,Koreki,0,4,6,262.0,552.0,194.0,0.0,0,26,7,0,0,0,none,none
+gen9ubers-2066328362,[Gen 9] Ubers,9,singles,32,1708737238,1708738476,1238,Koreki,p2,benny22223,1,6,4,484.0,280.0,0.0,3.846,1,26,13,0,0,0,none,none
+gen9anythinggoes-2153045603,[Gen 9] Anything Goes,9,singles,40,1719805840,1719806259,419,Donjozo,p1,ferguma,0,3,6,329.0,379.0,40.0,0.0,0,19,22,0,0,0,none,none
+gen9anythinggoes-2153045603,[Gen 9] Anything Goes,9,singles,40,1719805840,1719806259,419,ferguma,p2,Donjozo,1,6,3,356.0,341.0,12.0,17.391,4,23,22,0,0,0,none,none
+gen9draft-2261942240,[Gen 9] Draft,9,singles,38,1734044447,1734045224,777,Pakuiui,p1,jp789012,1,6,4,400.0,529.0,0.0,4.167,1,24,14,0,0,0,none,none
+gen9draft-2261942240,[Gen 9] Draft,9,singles,38,1734044447,1734045224,777,jp789012,p2,Pakuiui,0,4,6,529.0,400.0,0.0,8.333,2,24,17,0,0,0,none,none
+gen9draft-2302923554,[Gen 9] Draft,9,singles,41,1739857003,1739857827,824,Seattle Sewattles,p1,Catalyxx,1,6,3,367.0,348.0,71.0,3.704,1,27,19,0,0,0,none,none
+gen9draft-2302923554,[Gen 9] Draft,9,singles,41,1739857003,1739857827,824,Catalyxx,p2,Seattle Sewattles,0,3,6,335.0,367.0,100.0,8.0,2,25,18,0,0,0,none,none
+gen9draft-2366704644,[Gen 9] Draft,9,singles,24,1747591251,1747591842,591,ninfire,p1,Bombirdiero,1,6,4,161.0,393.0,0.0,12.5,2,16,12,0,0,0,none,none
+gen9draft-2366704644,[Gen 9] Draft,9,singles,24,1747591251,1747591842,591,Bombirdiero,p2,ninfire,0,3,6,393.0,161.0,0.0,10.0,2,20,9,0,0,0,none,none
+gen9natdexdraft-2493146638,[Gen 9] NatDex Draft,9,singles,57,1764811206,1764812246,1040,Catalyxx,p1,cookiecorner,1,6,1,549.0,251.0,0.0,0.0,0,48,11,0,0,0,none,none
+gen9natdexdraft-2493146638,[Gen 9] NatDex Draft,9,singles,57,1764811206,1764812246,1040,cookiecorner,p2,Catalyxx,0,1,6,206.0,698.0,226.0,11.628,5,43,21,0,0,0,none,none
+gen9anythinggoes-2155120228,[Gen 9] Anything Goes,9,singles,50,1720111908,1720114052,2144,oberon123,p1,PKMNSGaming!,1,6,4,499.0,558.0,217.0,5.882,2,34,21,0,0,0,none,none
+gen9anythinggoes-2155120228,[Gen 9] Anything Goes,9,singles,50,1720111908,1720114052,2144,PKMNSGaming!,p2,oberon123,0,4,6,484.0,542.0,59.0,6.897,2,29,19,0,0,0,none,none
+gen9draft-2260705596,[Gen 9] Draft,9,singles,14,1733880819,1733881213,394,BlakBackJK,p1,oberon123,0,1,6,235.0,142.0,0.0,0.0,0,9,7,0,0,0,none,none
+gen9draft-2260705596,[Gen 9] Draft,9,singles,14,1733880819,1733881213,394,oberon123,p2,BlakBackJK,1,6,1,136.0,235.0,0.0,7.692,1,13,4,0,0,0,none,none
+gen9draft-2306495635,[Gen 9] Draft,9,singles,15,1740348417,1740349051,634,Deven711,p1,blakbackjk,1,6,0,425.0,80.0,0.0,15.385,2,13,5,0,0,0,none,none
+gen9draft-2306495635,[Gen 9] Draft,9,singles,15,1740348417,1740349051,634,blakbackjk,p2,Deven711,0,0,6,80.0,425.0,0.0,0.0,0,7,11,0,0,0,none,none
+gen9draft-2366607335,[Gen 9] Draft,9,singles,30,1747580643,1747581675,1032,PKMNSGaming!,p1,pecharunthater,0,3,6,337.0,544.0,255.0,8.333,2,24,12,0,0,0,none,none
+gen9draft-2366607335,[Gen 9] Draft,9,singles,30,1747580643,1747581675,1032,pecharunthater,p2,PKMNSGaming!,1,5,4,544.0,380.0,0.0,0.0,0,22,10,0,0,0,none,none
+gen9natdexdraft-2419298764,[Gen 9] NatDex Draft,9,singles,41,1754880633,1754881383,750,clissimo,p1,seattle sewattles,0,1,6,587.0,579.0,50.0,13.333,4,30,19,0,0,0,none,none
+gen9natdexdraft-2419298764,[Gen 9] NatDex Draft,9,singles,41,1754880633,1754881383,750,seattle sewattles,p2,clissimo,1,5,1,503.0,639.0,43.0,26.667,8,30,22,0,0,0,none,none
+gen9natdexdraft-2494983746,[Gen 9] NatDex Draft,9,singles,61,1765073527,1765075056,1529,Ninfire,p1,nysleepy,0,3,6,450.0,560.0,205.0,0.0,0,44,22,0,0,0,none,none
+gen9natdexdraft-2494983746,[Gen 9] NatDex Draft,9,singles,61,1765073527,1765075056,1529,nysleepy,p2,Ninfire,1,6,4,535.0,450.0,0.0,2.703,1,37,28,0,0,0,none,none
+gen9anythinggoes-2072196704,[Gen 9] Anything Goes,9,singles,20,1709434559,1709435374,815,Pakuiui,p1,Ninfire,0,2,6,314.0,421.0,0.0,0.0,0,12,10,0,0,0,none,none
+gen9anythinggoes-2072196704,[Gen 9] Anything Goes,9,singles,20,1709434559,1709435374,815,Ninfire,p2,Pakuiui,1,6,2,421.0,314.0,0.0,0.0,0,14,8,0,0,0,none,none
+gen9anythinggoes-2156715118,[Gen 9] Anything Goes,9,singles,46,1720364651,1720365977,1326,Koreki,p1,Ninfire,1,6,4,338.0,475.0,227.0,35.484,11,31,29,0,0,0,none,none
+gen9anythinggoes-2156715118,[Gen 9] Anything Goes,9,singles,46,1720364651,1720365977,1326,Ninfire,p2,Koreki,0,2,6,459.0,338.0,0.0,7.692,2,26,21,0,0,0,none,none
+gen9natdexdraft-2499713357,[Gen 9] NatDex Draft,9,singles,25,1765746323,1765747028,705,cookiecorner,p1,spottedwoot,0,4,6,257.0,396.0,18.0,25.0,4,16,15,0,0,0,none,none
+gen9natdexdraft-2499713357,[Gen 9] NatDex Draft,9,singles,25,1765746323,1765747028,705,spottedwoot,p2,cookiecorner,1,6,4,396.0,257.0,30.0,6.25,1,16,11,0,0,0,none,none
+gen9anythinggoes-2072128312,[Gen 9] Anything Goes,9,singles,39,1709426564,1709427347,783,NYSleepy,p1,Koreki,1,2,0,326.0,329.0,132.0,22.222,6,27,19,0,0,0,none,none
+gen9anythinggoes-2072128312,[Gen 9] Anything Goes,9,singles,39,1709426564,1709427347,783,Koreki,p2,NYSleepy,0,0,2,329.0,367.0,104.0,17.857,5,28,18,0,0,0,none,none
+gen9anythinggoes-2154771801,[Gen 9] Anything Goes,9,singles,30,1720054656,1720055341,685,Puptup,p1,Deven711,1,6,3,411.0,536.0,149.0,17.391,4,23,12,0,0,0,none,none
+gen9anythinggoes-2154771801,[Gen 9] Anything Goes,9,singles,30,1720054656,1720055341,685,Deven711,p2,Puptup,0,3,6,536.0,411.0,0.0,0.0,0,23,11,0,0,0,none,none
+gen9anythinggoes-2259466177,[Gen 9] Anything Goes,9,singles,21,1733718640,1733719355,715,Puptup,p1,clanksie,1,5,4,386.0,320.0,0.0,7.692,1,13,12,0,0,0,none,none
+gen9anythinggoes-2259466177,[Gen 9] Anything Goes,9,singles,21,1733718640,1733719355,715,clanksie,p2,Puptup,0,2,6,320.0,386.0,75.0,0.0,0,13,10,0,0,0,none,none
+gen9natdexdraft-2499907505,[Gen 9] NatDex Draft,9,singles,26,1765771687,1765772328,641,ferguma,p1,the_loogie,1,4,2,383.0,294.0,0.0,5.556,1,18,11,0,0,0,none,none
+gen9natdexdraft-2499907505,[Gen 9] NatDex Draft,9,singles,26,1765771687,1765772328,641,the_loogie,p2,ferguma,0,2,6,276.0,407.0,0.0,10.0,2,20,12,0,0,0,none,none
+gen9ubers-2072885283,[Gen 9] Ubers,9,singles,24,1709521759,1709523131,1372,benny22223,p1,the_loogie,1,6,0,197.0,303.0,49.0,5.882,1,17,9,0,0,0,none,none
+gen9ubers-2072885283,[Gen 9] Ubers,9,singles,24,1709521759,1709523131,1372,the_loogie,p2,benny22223,0,0,6,303.0,209.0,0.0,13.333,2,15,14,0,0,0,none,none
+gen9anythinggoes-2153078200,[Gen 9] Anything Goes,9,singles,31,1719811855,1719812649,794,nom2.0,p1,NYSleepy,1,6,4,300.0,413.0,6.0,0.0,0,22,11,0,0,0,none,none
+gen9anythinggoes-2153078200,[Gen 9] Anything Goes,9,singles,31,1719811855,1719812649,794,NYSleepy,p2,nom2.0,0,4,6,310.0,300.0,41.0,4.545,1,22,15,0,0,0,none,none
+gen9draft-2259400809,[Gen 9] Draft,9,singles,25,1733709543,1733710524,981,therealtoad999,p1,pineapplenoah,1,6,0,258.0,248.0,31.0,18.75,3,16,11,0,0,0,none,none
+gen9draft-2259400809,[Gen 9] Draft,9,singles,25,1733709543,1733710524,981,pineapplenoah,p2,therealtoad999,0,0,6,228.0,276.0,50.0,18.75,3,16,13,0,0,0,none,none
+gen9draft-2309330037,[Gen 9] Draft,9,singles,93,1740703086,1740704295,1209,cookiecorner,p1,Koreki,0,3,6,450.0,595.0,112.0,0.0,0,71,23,0,0,0,none,none
+gen9draft-2309330037,[Gen 9] Draft,9,singles,93,1740703086,1740704295,1209,Koreki,p2,cookiecorner,1,6,3,541.0,536.0,151.0,0.0,0,61,34,0,0,0,none,none
+gen9natdexdraft-2500508610,[Gen 9] NatDex Draft,9,singles,21,1765851911,1765852400,489,LARGE MEATY KLAWFS,p1,jp789012,0,3,6,328.0,399.0,0.0,0.0,0,17,7,0,0,0,none,none
+gen9natdexdraft-2500508610,[Gen 9] NatDex Draft,9,singles,21,1765851911,1765852400,489,jp789012,p2,LARGE MEATY KLAWFS,1,4,3,399.0,328.0,0.0,11.111,2,18,6,0,0,0,none,none
+gen9anythinggoes-2072643581,[Gen 9] Anything Goes,9,singles,26,1709496216,1709496957,741,Donjozo,p1,nom2.0,0,5,6,431.0,296.0,0.0,10.0,2,20,12,0,0,0,none,none
+gen9anythinggoes-2072643581,[Gen 9] Anything Goes,9,singles,26,1709496216,1709496957,741,nom2.0,p2,Donjozo,1,6,5,289.0,443.0,0.0,11.765,2,17,15,0,0,0,none,none
+gen9ubers-2156465473,[Gen 9] Ubers,9,singles,34,1720318152,1720319555,1403,Vecna4,p1,On_we_clash,1,6,3,304.0,391.0,15.0,0.0,0,18,17,0,0,0,none,none
+gen9ubers-2156465473,[Gen 9] Ubers,9,singles,34,1720318152,1720319555,1403,On_we_clash,p2,Vecna4,0,3,6,391.0,304.0,0.0,20.833,5,24,17,0,0,0,none,none
+gen9draft-2259395494,[Gen 9] Draft,9,singles,24,1733708856,1733709470,614,Zrik,p1,NYSleepy,0,3,6,352.0,214.0,0.0,6.25,1,16,10,0,0,0,none,none
+gen9draft-2259395494,[Gen 9] Draft,9,singles,24,1733708856,1733709470,614,NYSleepy,p2,Zrik,1,6,3,214.0,352.0,98.0,16.667,3,18,11,0,0,0,none,none
+gen9natdexdraft-2503869754,[Gen 9] NatDex Draft,9,singles,18,1766330239,1766330855,616,ferguma,p1,Catalyxx,1,6,2,321.0,127.0,0.0,15.385,2,13,8,0,0,0,none,none
+gen9natdexdraft-2503869754,[Gen 9] NatDex Draft,9,singles,18,1766330239,1766330855,616,Catalyxx,p2,ferguma,0,2,6,84.0,321.0,0.0,0.0,0,10,10,0,0,0,none,none
+gen9anythinggoes-2070786236,[Gen 9] Anything Goes,9,singles,44,1709260349,1709261769,1420,oberon123,p1,Puptup,0,3,5,280.0,578.0,199.0,32.258,10,31,23,0,0,0,none,none
+gen9anythinggoes-2070786236,[Gen 9] Anything Goes,9,singles,44,1709260349,1709261769,1420,Puptup,p2,oberon123,1,4,3,466.0,280.0,0.0,12.0,3,25,24,0,0,0,none,none
+gen9anythinggoes-2156995059,[Gen 9] Anything Goes,9,singles,23,1720401118,1720401729,611,the_loogie,p1,benny22223,1,6,2,474.0,136.0,0.0,5.556,1,18,8,0,0,0,none,none
+gen9anythinggoes-2156995059,[Gen 9] Anything Goes,9,singles,23,1720401118,1720401729,611,benny22223,p2,the_loogie,0,2,6,136.0,510.0,150.0,0.0,0,16,8,0,0,0,none,none
+gen9draft-2258804944,[Gen 9] Draft,9,singles,15,1733619081,1733619586,505,smoking da oberpak,p1,cool260,1,6,2,110.0,226.0,0.0,11.111,1,9,8,0,0,0,none,none
+gen9draft-2258804944,[Gen 9] Draft,9,singles,15,1733619081,1733619586,505,cool260,p2,smoking da oberpak,0,2,6,226.0,110.0,0.0,11.111,1,9,7,0,0,0,none,none
+gen9draft-2311216456,[Gen 9] Draft,9,singles,37,1740959884,1740960613,729,Deven711,p1,clissimo,1,6,5,496.0,370.0,0.0,7.143,2,28,14,0,0,0,none,none
+gen9draft-2311216456,[Gen 9] Draft,9,singles,37,1740959884,1740960613,729,clissimo,p2,Deven711,0,5,6,370.0,496.0,74.0,8.696,2,23,17,0,0,0,none,none
+gen9natdexdraft-2504149464,[Gen 9] NatDex Draft,9,singles,26,1766365068,1766365542,474,jp789012,p1,Spottedwoot,1,6,4,416.0,253.0,0.0,4.762,1,21,9,0,0,0,none,none
+gen9natdexdraft-2504149464,[Gen 9] NatDex Draft,9,singles,26,1766365068,1766365542,474,Spottedwoot,p2,jp789012,0,4,6,196.0,416.0,12.0,0.0,0,17,12,0,0,0,none,none
+gen9ubers-2072625816,[Gen 9] Ubers,9,singles,44,1709494459,1709495355,896,Vecna4,p1,Jtheking,0,2,6,351.0,658.0,173.0,0.0,0,28,16,0,0,0,none,none
+gen9ubers-2072625816,[Gen 9] Ubers,9,singles,44,1709494459,1709495355,896,Jtheking,p2,Vecna4,1,6,2,566.0,351.0,24.0,13.889,5,36,15,0,0,0,none,none
+gen9draft-2258786884,[Gen 9] Draft,9,singles,50,1733616643,1733618227,1584,ninfire,p1,PKMNSGaming!,0,4,6,596.0,720.0,236.0,0.0,0,33,19,0,0,0,none,none
+gen9draft-2258786884,[Gen 9] Draft,9,singles,50,1733616643,1733618227,1584,PKMNSGaming!,p2,ninfire,1,6,4,627.0,608.0,156.0,14.634,6,41,19,0,0,0,none,none
+gen9draft-2310118084,[Gen 9] Draft,9,singles,49,1740803398,1740804407,1009,nysleepy,p1,Zrik,0,4,6,447.0,627.0,0.0,6.25,2,32,20,0,0,0,none,none
+gen9draft-2310118084,[Gen 9] Draft,9,singles,49,1740803398,1740804407,1009,Zrik,p2,nysleepy,1,6,5,609.0,603.0,6.0,16.216,6,37,21,0,0,0,none,none
+gen9draft-2371673472,[Gen 9] Draft,9,singles,25,1748193896,1748194517,621,nom2.0,p1,blakbackjk,1,6,1,565.0,201.0,0.0,28.571,6,21,11,0,0,0,none,none
+gen9draft-2371673472,[Gen 9] Draft,9,singles,25,1748193896,1748194517,621,blakbackjk,p2,nom2.0,0,1,6,201.0,565.0,0.0,14.286,2,14,15,0,0,0,none,none
+gen9natdexdraft-2422467276,[Gen 9] NatDex Draft,9,singles,30,1755312879,1755313794,915,nysleepy,p1,therealtoad999,1,6,2,446.0,315.0,0.0,12.5,3,24,11,0,0,0,none,none
+gen9natdexdraft-2422467276,[Gen 9] NatDex Draft,9,singles,30,1755312879,1755313794,915,therealtoad999,p2,nysleepy,0,1,6,259.0,446.0,0.0,5.0,1,20,12,0,0,0,none,none
+gen9natdexdraft-2508136918,[Gen 9] NatDex Draft,9,singles,25,1766976865,1766977245,380,jp789012,p1,ferguma,1,6,4,229.0,327.0,0.0,20.0,3,15,15,0,0,0,none,none
+gen9natdexdraft-2508136918,[Gen 9] NatDex Draft,9,singles,25,1766976865,1766977245,380,ferguma,p2,jp789012,0,4,6,327.0,235.0,0.0,18.75,3,16,16,0,0,0,none,none
+gen9anythinggoes-2072165218,[Gen 9] Anything Goes,9,singles,49,1709430859,1709432159,1300,Catalyxx,p1,Ferguma,0,3,6,389.0,734.0,427.0,2.857,1,35,18,0,0,0,none,none
+gen9anythinggoes-2072165218,[Gen 9] Anything Goes,9,singles,49,1709430859,1709432159,1300,Ferguma,p2,Catalyxx,1,6,4,710.0,389.0,0.0,17.949,7,39,21,0,0,0,none,none
+gen9draft-2258116456,[Gen 9] Draft,9,singles,25,1733517172,1733517688,516,ferguma,p1,Deven711,1,6,3,283.0,208.0,0.0,14.286,2,14,16,0,0,0,none,none
+gen9draft-2258116456,[Gen 9] Draft,9,singles,25,1733517172,1733517688,516,Deven711,p2,ferguma,0,3,6,202.0,344.0,0.0,7.692,1,13,13,0,0,0,none,none
+gen9draft-2309346722,[Gen 9] Draft,9,singles,28,1740705083,1740705605,522,Donjozo,p1,ninfire,0,5,6,396.0,470.0,79.0,0.0,0,21,9,0,0,0,none,none
+gen9draft-2309346722,[Gen 9] Draft,9,singles,28,1740705083,1740705605,522,ninfire,p2,Donjozo,1,6,5,446.0,396.0,0.0,0.0,0,20,10,0,0,0,none,none
+gen9draft-2371105267,[Gen 9] Draft,9,singles,32,1748113326,1748114284,958,cookiecorner,p1,PKMNSGaming!,1,6,4,283.0,479.0,48.0,8.333,2,24,15,0,0,0,none,none
+gen9draft-2371105267,[Gen 9] Draft,9,singles,32,1748113326,1748114284,958,PKMNSGaming!,p2,cookiecorner,0,4,6,479.0,283.0,25.0,13.636,3,22,16,0,0,0,none,none
+gen9natdexdraft-2423615702,[Gen 9] NatDex Draft,9,singles,25,1755488097,1755488724,627,Ninfire,p1,the_loogie,1,6,3,141.0,227.0,0.0,14.286,2,14,14,0,0,0,none,none
+gen9natdexdraft-2423615702,[Gen 9] NatDex Draft,9,singles,25,1755488097,1755488724,627,the_loogie,p2,Ninfire,0,3,6,210.0,141.0,0.0,21.429,3,14,17,0,0,0,none,none
+gen9natdexdraft-2497487586,[Gen 9] NatDex Draft,9,singles,28,1765426461,1765427138,677,Catalyxx,p1,NYSleepy,1,6,2,277.0,275.0,0.0,12.0,3,25,13,0,0,0,none,none
+gen9natdexdraft-2497487586,[Gen 9] NatDex Draft,9,singles,28,1765426461,1765427138,677,NYSleepy,p2,Catalyxx,0,2,6,275.0,307.0,0.0,0.0,0,19,14,0,0,0,none,none
+gen9ubers-2072652388,[Gen 9] Ubers,9,singles,20,1709497088,1709497855,767,On_we_clash,p1,PKMNSGaming!,0,1,6,307.0,151.0,0.0,9.091,1,11,12,0,0,0,none,none
+gen9ubers-2072652388,[Gen 9] Ubers,9,singles,20,1709497088,1709497855,767,PKMNSGaming!,p2,On_we_clash,1,6,1,151.0,307.0,0.0,22.222,4,18,7,0,0,0,none,none
+gen9anythinggoes-2161109404,[Gen 9] Anything Goes,9,singles,50,1721014444,1721015738,1294,koreki,p1,Catalyxx,0,4,6,242.0,628.0,305.0,21.212,7,33,27,0,0,0,none,none
+gen9anythinggoes-2161109404,[Gen 9] Anything Goes,9,singles,50,1721014444,1721015738,1294,Catalyxx,p2,koreki,1,6,4,628.0,242.0,42.0,12.821,5,39,18,0,0,0,none,none
+gen9draft-2255645192,[Gen 9] Draft,9,singles,10,1733199322,1733199697,375,Catalyxx,p1,Clanksie,1,6,2,185.0,124.0,0.0,0.0,0,14,3,0,0,0,none,none
+gen9draft-2255645192,[Gen 9] Draft,9,singles,10,1733199322,1733199697,375,Clanksie,p2,Catalyxx,0,2,6,124.0,185.0,0.0,0.0,0,4,6,0,0,0,none,none
+gen9draft-2311226152,[Gen 9] Draft,9,singles,33,1740961071,1740962089,1018,Ferguma,p1,saurass,1,6,5,370.0,457.0,43.0,8.696,2,23,16,0,0,0,none,none
+gen9draft-2311226152,[Gen 9] Draft,9,singles,33,1740961071,1740962089,1018,saurass,p2,Ferguma,0,5,6,375.0,370.0,0.0,4.762,1,21,17,0,0,0,none,none
+gen9draft-2369224311,[Gen 9] Draft,9,singles,24,1747880361,1747880884,523,cool260,p1,ninfire,0,2,6,377.0,347.0,0.0,5.882,1,17,9,0,0,0,none,none
+gen9draft-2369224311,[Gen 9] Draft,9,singles,24,1747880361,1747880884,523,ninfire,p2,cool260,1,6,2,347.0,395.0,18.0,11.111,2,18,8,0,0,0,none,none
+gen9natdexdraft-2423572416,[Gen 9] NatDex Draft,9,singles,20,1755481991,1755482426,435,cool260,p1,nom2.0,0,1,6,192.0,279.0,0.0,20.0,2,10,11,0,0,0,none,none
+gen9natdexdraft-2423572416,[Gen 9] NatDex Draft,9,singles,20,1755481991,1755482426,435,nom2.0,p2,cool260,1,6,1,279.0,192.0,20.0,0.0,0,16,6,0,0,0,none,none
+gen9anythinggoes-2161454142,[Gen 9] Anything Goes,9,singles,29,1721068725,1721069262,537,ferguma,p1,nom2.0,1,6,2,197.0,407.0,0.0,10.0,2,20,14,0,0,0,none,none
+gen9anythinggoes-2161454142,[Gen 9] Anything Goes,9,singles,29,1721068725,1721069262,537,nom2.0,p2,ferguma,0,2,6,407.0,234.0,0.0,18.75,3,16,18,0,0,0,none,none
+gen9anythinggoes-2255617408,[Gen 9] Anything Goes,9,singles,33,1733195487,1733196477,990,jp789012,p1,the_loogie,0,1,6,304.0,483.0,86.0,10.526,2,19,16,0,0,0,none,none
+gen9anythinggoes-2255617408,[Gen 9] Anything Goes,9,singles,33,1733195487,1733196477,990,the_loogie,p2,jp789012,1,6,3,483.0,304.0,0.0,25.0,6,24,17,0,0,0,none,none
+gen9draft-2311347060,[Gen 9] Draft,9,singles,23,1740976415,1740976724,309,Catalyxx,p1,jp789012,0,2,6,276.0,216.0,50.0,15.0,3,20,10,0,0,0,none,none
+gen9draft-2311347060,[Gen 9] Draft,9,singles,23,1740976415,1740976724,309,jp789012,p2,Catalyxx,1,5,2,216.0,276.0,68.0,0.0,0,16,4,0,0,0,none,none
+gen9draft-2381119308,[Gen 9] Draft,9,singles,14,1749415027,1749415489,462,Zrik,p1,Hunkadunks,1,6,3,243.0,203.0,0.0,8.333,1,12,6,0,0,0,none,none
+gen9draft-2381119308,[Gen 9] Draft,9,singles,14,1749415027,1749415489,462,Hunkadunks,p2,Zrik,0,3,6,203.0,243.0,39.0,14.286,1,7,11,0,0,0,none,none
+gen9natdexdraft-2424226391,[Gen 9] NatDex Draft,9,singles,21,1755568944,1755569276,332,jp789012,p1,ferguma,1,6,4,303.0,212.0,0.0,12.5,2,16,11,0,0,0,none,none
+gen9natdexdraft-2424226391,[Gen 9] NatDex Draft,9,singles,21,1755568944,1755569276,332,ferguma,p2,jp789012,0,4,6,163.0,303.0,49.0,27.273,3,11,14,0,0,0,none,none
+gen9ubers-2088448686,[Gen 9] Ubers,9,singles,23,1711332006,1711332468,462,Puptup,p1,ferguma,0,4,6,281.0,319.0,50.0,0.0,0,13,14,0,0,0,none,none
+gen9ubers-2088448686,[Gen 9] Ubers,9,singles,23,1711332006,1711332468,462,ferguma,p2,Puptup,1,5,4,319.0,281.0,0.0,5.882,1,17,9,0,0,0,none,none
+gen9anythinggoes-2160559488,[Gen 9] Anything Goes,9,singles,26,1720926974,1720927444,470,Donjozo,p1,Puptup,0,3,6,187.0,312.0,100.0,0.0,0,18,8,0,0,0,none,none
+gen9anythinggoes-2160559488,[Gen 9] Anything Goes,9,singles,26,1720926974,1720927444,470,Puptup,p2,Donjozo,1,6,3,312.0,237.0,0.0,22.727,5,22,13,0,0,0,none,none
+gen9draft-2311327367,[Gen 9] Draft,9,singles,33,1740973578,1740974456,878,Seattle Sewattles,p1,the_loogie,1,5,4,279.0,273.0,0.0,0.0,0,31,6,0,0,0,none,none
+gen9draft-2311327367,[Gen 9] Draft,9,singles,33,1740973578,1740974456,878,the_loogie,p2,Seattle Sewattles,0,3,6,172.0,464.0,93.0,0.0,0,25,10,0,0,0,none,none
+gen9draft-2381071164,[Gen 9] Draft,9,singles,27,1749409322,1749410267,945,Pakuiui,p1,Deven711,1,6,3,255.0,257.0,0.0,5.556,1,18,13,0,0,0,none,none
+gen9draft-2381071164,[Gen 9] Draft,9,singles,27,1749409322,1749410267,945,Deven711,p2,Pakuiui,0,3,6,257.0,267.0,98.0,0.0,0,20,12,0,0,0,none,none
+gen9natdexdraft-2423521139,[Gen 9] NatDex Draft,9,singles,31,1755475219,1755476150,931,benny22223,p1,Puptup,0,3,6,343.0,589.0,143.0,19.231,5,26,13,0,0,0,none,none
+gen9natdexdraft-2423521139,[Gen 9] NatDex Draft,9,singles,31,1755475219,1755476150,931,Puptup,p2,benny22223,1,5,3,541.0,343.0,0.0,0.0,0,21,11,0,0,0,none,none
+gen9anythinggoes-2088128619,[Gen 9] Anything Goes,9,singles,29,1711297852,1711299489,1637,NYSleepy,p1,PKMNSGaming!,1,6,5,415.0,324.0,50.0,4.545,1,22,11,0,0,0,none,none
+gen9anythinggoes-2088128619,[Gen 9] Anything Goes,9,singles,29,1711297852,1711299489,1637,PKMNSGaming!,p2,NYSleepy,0,5,6,324.0,415.0,0.0,10.0,2,20,10,0,0,0,none,none
+gen9anythinggoes-2161032175,[Gen 9] Anything Goes,9,singles,23,1721003167,1721004287,1120,Ninfire,p1,oberon123,1,6,4,391.0,360.0,0.0,20.0,3,15,14,0,0,0,none,none
+gen9anythinggoes-2161032175,[Gen 9] Anything Goes,9,singles,23,1721003167,1721004287,1120,oberon123,p2,Ninfire,0,4,6,360.0,391.0,0.0,14.286,2,14,12,0,0,0,none,none
+gen9draft-2310550101,[Gen 9] Draft,9,singles,37,1740867765,1740868634,869,blakbackjk,p1,cool260,0,0,6,286.0,487.0,50.0,24.138,7,29,18,0,1,1,none,zoroark-hisui
+gen9draft-2310550101,[Gen 9] Draft,9,singles,37,1740867765,1740868634,869,cool260,p2,blakbackjk,1,6,0,487.0,286.0,190.0,22.581,7,31,11,0,1,1,none,zoroark-hisui
+gen9draft-2379999672,[Gen 9] Draft,9,singles,25,1749247761,1749248272,511,oberon123,p1,nysleepy,1,6,1,600.0,178.0,0.0,0.0,0,20,6,0,0,0,none,none
+gen9draft-2379999672,[Gen 9] Draft,9,singles,25,1749247761,1749248272,511,nysleepy,p2,oberon123,0,1,6,172.0,600.0,255.0,0.0,0,17,10,0,0,0,none,none
+gen9natdexdraft-2423532971,[Gen 9] NatDex Draft,9,singles,26,1755476756,1755477692,936,saurass,p1,blakbackjk,0,2,6,387.0,308.0,0.0,27.778,5,18,15,0,0,0,none,none
+gen9natdexdraft-2423532971,[Gen 9] NatDex Draft,9,singles,26,1755476756,1755477692,936,blakbackjk,p2,saurass,1,6,2,308.0,405.0,62.0,20.0,4,20,12,0,0,0,none,none
+gen9anythinggoes-2087666943,[Gen 9] Anything Goes,9,singles,32,1711231195,1711232981,1786,oberon123,p1,nom2.0,1,6,2,404.0,310.0,0.0,16.0,4,25,13,0,0,0,none,none
+gen9anythinggoes-2087666943,[Gen 9] Anything Goes,9,singles,32,1711231195,1711232981,1786,nom2.0,p2,oberon123,0,2,6,310.0,429.0,0.0,11.765,2,17,18,0,0,0,none,none
+gen9draft-2310565582,[Gen 9] Draft,9,singles,47,1740869605,1740870617,1012,oberon123,p1,Puptup,1,6,4,442.0,514.0,182.0,11.429,4,35,16,0,0,0,none,none
+gen9draft-2310565582,[Gen 9] Draft,9,singles,47,1740869605,1740870617,1012,Puptup,p2,oberon123,0,3,6,514.0,515.0,167.0,0.0,0,29,15,0,0,0,none,none
+gen9draft-2380457967,[Gen 9] Draft,9,singles,25,1749319235,1749320085,850,Bombirdiero,p1,saurass,1,6,4,385.0,428.0,43.0,5.556,1,18,9,0,0,0,none,none
+gen9draft-2380457967,[Gen 9] Draft,9,singles,25,1749319235,1749320085,850,saurass,p2,Bombirdiero,0,3,6,428.0,385.0,48.0,15.789,3,19,12,0,0,0,none,none
+gen9natdexdraft-2423462158,[Gen 9] NatDex Draft,9,singles,24,1755467709,1755468668,959,mrkillza,p1,PKMNSGaming!,0,0,6,200.0,277.0,0.0,0.0,0,14,11,0,0,0,none,none
+gen9natdexdraft-2423462158,[Gen 9] NatDex Draft,9,singles,24,1755467709,1755468668,959,PKMNSGaming!,p2,mrkillza,1,6,0,247.0,200.0,0.0,31.25,5,16,14,0,0,0,none,none
+gen9anythinggoes-2088484068,[Gen 9] Anything Goes,9,singles,41,1711336402,1711337514,1112,Catalyxx,p1,Ninfire,1,5,1,444.0,249.0,50.0,14.815,4,27,20,0,0,0,none,none
+gen9anythinggoes-2088484068,[Gen 9] Anything Goes,9,singles,41,1711336402,1711337514,1112,Ninfire,p2,Catalyxx,0,1,6,249.0,542.0,18.0,5.263,1,19,23,0,0,0,none,none
+gen9anythinggoes-2165089307,[Gen 9] Anything Goes,9,singles,42,1721608494,1721609509,1015,Ninfire,p1,Catalyxx,0,4,6,427.0,566.0,151.0,17.857,5,28,21,0,0,0,none,none
+gen9anythinggoes-2165089307,[Gen 9] Anything Goes,9,singles,42,1721608494,1721609509,1015,Catalyxx,p2,Ninfire,1,4,4,553.0,427.0,100.0,15.152,5,33,17,0,0,0,none,none
+gen9draft-2311337593,[Gen 9] Draft,9,singles,41,1740975022,1740976363,1341,Hunkadunks,p1,Destroyva,0,4,6,643.0,469.0,51.0,3.333,1,30,14,0,0,0,none,none
+gen9draft-2311337593,[Gen 9] Draft,9,singles,41,1740975022,1740976363,1341,Destroyva,p2,Hunkadunks,1,5,5,469.0,643.0,286.0,6.667,2,30,16,0,0,0,none,none
+gen9draft-2381123148,[Gen 9] Draft,9,singles,66,1749415509,1749416434,925,Donjozo,p1,jp789012,1,5,2,657.0,551.0,361.0,13.333,6,45,28,0,0,0,none,none
+gen9draft-2381123148,[Gen 9] Draft,9,singles,66,1749415509,1749416434,925,jp789012,p2,Donjozo,0,2,6,544.0,761.0,174.0,2.381,1,42,27,0,0,0,none,none
+gen9natdexdraft-2423500869,[Gen 9] NatDex Draft,9,singles,22,1755472545,1755473875,1330,Destroyva,p1,oberon123,0,1,6,318.0,268.0,0.0,27.273,3,11,15,0,0,0,none,none
+gen9natdexdraft-2423500869,[Gen 9] NatDex Draft,9,singles,22,1755472545,1755473875,1330,oberon123,p2,Destroyva,1,6,1,268.0,318.0,50.0,21.053,4,19,9,0,0,0,none,none
+gen9anythinggoes-2165051853,[Gen 9] Anything Goes,9,singles,41,1721603166,1721603773,607,Puptup,p1,ferguma,0,4,6,571.0,593.0,161.0,3.846,1,26,19,0,0,0,none,none
+gen9anythinggoes-2165051853,[Gen 9] Anything Goes,9,singles,41,1721603166,1721603773,607,ferguma,p2,Puptup,1,6,5,539.0,571.0,0.0,12.0,3,25,22,0,0,0,none,none
+gen9draft-2381081144,[Gen 9] Draft,9,singles,24,1749410529,1749410971,442,Catalyxx,p1,Koreki,1,6,3,175.0,212.0,0.0,4.545,1,22,6,0,0,0,none,none
+gen9draft-2381081144,[Gen 9] Draft,9,singles,24,1749410529,1749410971,442,Koreki,p2,Catalyxx,0,2,6,212.0,175.0,0.0,18.75,3,16,13,0,0,0,none,none
+gen9natdexdraft-2423511239,[Gen 9] NatDex Draft,9,singles,31,1755473924,1755474498,574,seattle sewattles,p1,Zrik,1,5,1,252.0,747.0,0.0,0.0,0,15,17,0,0,0,none,none
+gen9natdexdraft-2423511239,[Gen 9] NatDex Draft,9,singles,31,1755473924,1755474498,574,Zrik,p2,seattle sewattles,0,1,6,747.0,363.0,0.0,30.769,8,26,15,0,0,0,none,none
+gen9anythinggoes-2093163428,[Gen 9] Anything Goes,9,singles,26,1711920049,1711921042,993,oberon123,p1,ferguma,0,3,6,473.0,331.0,0.0,5.882,1,17,14,0,0,0,none,none
+gen9anythinggoes-2093163428,[Gen 9] Anything Goes,9,singles,26,1711920049,1711921042,993,ferguma,p2,oberon123,1,6,4,313.0,485.0,216.0,15.0,3,20,11,0,0,0,none,none
+gen9draft-2376697891,[Gen 9] Draft,9,singles,26,1748827475,1748828496,1021,Clanksie,p1,clissimo,1,6,3,346.0,298.0,19.0,0.0,0,18,10,0,0,0,none,none
+gen9draft-2376697891,[Gen 9] Draft,9,singles,26,1748827475,1748828496,1021,clissimo,p2,Clanksie,0,3,6,254.0,346.0,44.0,0.0,0,15,16,0,0,0,none,none
+gen9natdexdraft-2423599577,[Gen 9] NatDex Draft,9,singles,28,1755485704,1755486540,836,adekunle,p1,clissimo,1,6,4,361.0,373.0,0.0,9.524,2,21,14,0,0,0,none,none
+gen9natdexdraft-2423599577,[Gen 9] NatDex Draft,9,singles,28,1755485704,1755486540,836,clissimo,p2,adekunle,0,3,6,337.0,397.0,50.0,9.524,2,21,11,0,0,0,none,none
+gen9anythinggoes-2093241824,[Gen 9] Anything Goes,9,singles,32,1711929266,1711930498,1232,Catalyxx,p1,NYSleepy,1,6,2,355.0,457.0,50.0,9.524,2,21,14,0,0,0,none,none
+gen9anythinggoes-2093241824,[Gen 9] Anything Goes,9,singles,32,1711929266,1711930498,1232,NYSleepy,p2,Catalyxx,0,2,6,444.0,355.0,0.0,5.0,1,20,14,0,0,0,none,none
+gen9anythinggoes-2169265414,[Gen 9] Anything Goes,9,singles,43,1722219267,1722220138,871,ferguma,p1,Catalyxx,0,1,6,562.0,467.0,12.0,20.0,5,25,24,0,0,0,none,none
+gen9anythinggoes-2169265414,[Gen 9] Anything Goes,9,singles,43,1722219267,1722220138,871,Catalyxx,p2,ferguma,1,6,2,455.0,598.0,100.0,30.303,10,33,21,0,0,0,none,none
+gen9draft-2314072587,[Gen 9] Draft,9,singles,8,1741303684,1741303996,312,saurass,p1,Deven711,0,0,6,0.0,5.0,0.0,0.0,0,0,8,0,0,0,none,none
+gen9draft-2314072587,[Gen 9] Draft,9,singles,8,1741303684,1741303996,312,Deven711,p2,saurass,1,6,0,5.0,0.0,0.0,12.5,1,8,2,0,0,0,none,none
+gen9draft-2376068179,[Gen 9] Draft,9,singles,23,1748739767,1748740564,797,radicate,p1,Puptup,1,6,2,360.0,340.0,0.0,7.143,1,14,12,0,0,0,none,none
+gen9draft-2376068179,[Gen 9] Draft,9,singles,23,1748739767,1748740564,797,Puptup,p2,radicate,0,2,6,340.0,398.0,25.0,13.333,2,15,13,0,0,0,none,none
+gen9natdexdraft-2421587398,[Gen 9] NatDex Draft,9,singles,19,1755193383,1755193922,539,Catalyxx,p1,Deven711,1,6,4,269.0,262.0,0.0,7.692,1,13,10,0,0,0,none,none
+gen9natdexdraft-2421587398,[Gen 9] NatDex Draft,9,singles,19,1755193383,1755193922,539,Deven711,p2,Catalyxx,0,4,6,238.0,312.0,0.0,9.091,1,11,10,0,0,0,none,none
+gen9anythinggoes-2092635388,[Gen 9] Anything Goes,9,singles,24,1711842944,1711843994,1050,PKMNSGaming!,p1,Puptup,0,3,6,354.0,227.0,0.0,25.0,3,12,17,0,0,0,none,none
+gen9anythinggoes-2092635388,[Gen 9] Anything Goes,9,singles,24,1711842944,1711843994,1050,Puptup,p2,PKMNSGaming!,1,6,3,227.0,354.0,34.0,0.0,0,17,9,0,0,0,none,none
+gen9draft-2312004704,[Gen 9] Draft,9,singles,30,1741056361,1741057038,677,the_loogie,p1,Puptup,1,5,5,424.0,350.0,38.0,0.0,0,20,15,0,0,0,none,none
+gen9draft-2312004704,[Gen 9] Draft,9,singles,30,1741056361,1741057038,677,Puptup,p2,the_loogie,0,5,6,332.0,424.0,0.0,0.0,0,20,13,0,0,0,none,none
+gen9draft-2376721719,[Gen 9] Draft,9,singles,14,1748830664,1748831223,559,Destroyva,p1,the_loogie,1,4,2,307.0,217.0,6.0,0.0,0,13,4,0,0,0,none,none
+gen9draft-2376721719,[Gen 9] Draft,9,singles,14,1748830664,1748831223,559,the_loogie,p2,Destroyva,0,1,6,168.0,307.0,0.0,22.222,2,9,11,0,0,0,none,none
+gen9natdexdraft-2423564652,[Gen 9] NatDex Draft,9,singles,38,1755480897,1755481920,1023,cookiecorner,p1,clanksie,0,1,6,436.0,331.0,61.0,10.714,3,28,17,0,0,0,none,none
+gen9natdexdraft-2423564652,[Gen 9] NatDex Draft,9,singles,38,1755480897,1755481920,1023,clanksie,p2,cookiecorner,1,6,1,306.0,484.0,104.0,20.0,6,30,15,0,0,0,none,none
+gen9anythinggoes-2093793121,[Gen 9] Anything Goes,9,singles,33,1712001083,1712001867,784,nom2.0,p1,Ninfire,1,6,2,513.0,267.0,0.0,16.0,4,25,13,0,0,0,none,none
+gen9anythinggoes-2093793121,[Gen 9] Anything Goes,9,singles,33,1712001083,1712001867,784,Ninfire,p2,nom2.0,0,2,6,243.0,513.0,117.0,26.087,6,23,16,0,0,0,none,none
+gen9draft-2315308951,[Gen 9] Draft,9,singles,21,1741465106,1741465839,733,Hunkadunks,p1,NYSleepy,0,2,6,287.0,243.0,25.0,12.5,2,16,9,0,0,0,none,none
+gen9draft-2315308951,[Gen 9] Draft,9,singles,21,1741465106,1741465839,733,NYSleepy,p2,Hunkadunks,1,5,2,164.0,287.0,0.0,10.526,2,19,7,0,0,0,none,none
+gen9anythinggoes-2098285312,[Gen 9] Anything Goes,9,singles,43,1712528727,1712529934,1207,Catalyxx,p1,ferguma,0,3,6,292.0,735.0,256.0,6.897,2,29,18,0,0,0,none,none
+gen9anythinggoes-2098285312,[Gen 9] Anything Goes,9,singles,43,1712528727,1712529934,1207,ferguma,p2,Catalyxx,1,6,5,735.0,446.0,49.0,11.765,4,34,16,0,0,0,none,none
+gen9anythinggoes-2316038180,[Gen 9] Anything Goes,9,singles,44,1741561496,1741562788,1292,jp789012,p1,blakbackjk,1,6,2,414.0,400.0,131.0,14.286,4,28,22,0,0,0,none,none
+gen9anythinggoes-2316038180,[Gen 9] Anything Goes,9,singles,44,1741561496,1741562788,1292,blakbackjk,p2,jp789012,0,1,6,320.0,470.0,99.0,21.429,6,28,22,0,0,0,none,none
+gen9anythinggoes-2097636965,[Gen 9] Anything Goes,9,singles,41,1712444718,1712446577,1859,oberon123,p1,NYSleepy,1,6,1,492.0,469.0,0.0,17.241,5,29,19,0,0,0,none,none
+gen9anythinggoes-2097636965,[Gen 9] Anything Goes,9,singles,41,1712444718,1712446577,1859,NYSleepy,p2,oberon123,0,1,6,432.0,492.0,125.0,12.0,3,25,15,0,0,0,none,none
+gen9draft-2311940909,[Gen 9] Draft,9,singles,25,1741048889,1741049656,767,Catalyxx,p1,therealtoad999,1,5,2,351.0,192.0,6.0,25.0,4,16,14,0,0,0,none,none
+gen9draft-2311940909,[Gen 9] Draft,9,singles,25,1741048889,1741049656,767,therealtoad999,p2,Catalyxx,0,2,6,186.0,351.0,0.0,0.0,0,14,15,0,0,0,none,none
+gen9anythinggoes-2098308371,[Gen 9] Anything Goes,9,singles,35,1712531273,1712531993,720,nom2.0,p1,Puptup,0,4,6,307.0,155.0,0.0,13.636,3,22,20,0,0,0,none,none
+gen9anythinggoes-2098308371,[Gen 9] Anything Goes,9,singles,35,1712531273,1712531993,720,Puptup,p2,nom2.0,1,6,5,155.0,307.0,173.0,9.677,3,31,12,0,0,0,none,none
+gen9draft-2311359221,[Gen 9] Draft,9,singles,20,1740978286,1740978658,372,Seattle Sewattles,p1,Ferguma,1,6,2,296.0,307.0,0.0,5.263,1,19,5,0,0,0,none,none
+gen9draft-2311359221,[Gen 9] Draft,9,singles,20,1740978286,1740978658,372,Ferguma,p2,Seattle Sewattles,0,0,6,307.0,296.0,0.0,46.154,6,13,15,0,0,0,none,none
+gen9anythinggoes-2097693286,[Gen 9] Anything Goes,9,singles,31,1712451490,1712452467,977,PKMNSGaming!,p1,Ninfire,1,6,4,494.0,262.0,50.0,0.0,0,23,9,0,0,0,none,none
+gen9anythinggoes-2097693286,[Gen 9] Anything Goes,9,singles,31,1712451490,1712452467,977,Ninfire,p2,PKMNSGaming!,0,3,6,212.0,494.0,100.0,15.789,3,19,14,0,0,0,none,none
+gen9draft-2314887689,[Gen 9] Draft,9,singles,40,1741402860,1741403845,985,Destroyva,p1,radicate,1,6,2,434.0,231.0,45.0,17.857,5,28,17,0,0,0,none,none
+gen9draft-2314887689,[Gen 9] Draft,9,singles,40,1741402860,1741403845,985,radicate,p2,Destroyva,0,2,6,231.0,440.0,41.0,35.714,10,28,22,0,0,0,none,none
+gen9draft-2372644038,[Gen 9] Draft,9,singles,16,1748312112,1748312731,619,radicate,p1,Hunkadunks,1,6,1,23.0,83.0,0.0,0.0,0,12,5,0,0,0,none,none
+gen9draft-2372644038,[Gen 9] Draft,9,singles,16,1748312112,1748312731,619,Hunkadunks,p2,radicate,0,1,6,83.0,36.0,0.0,11.111,1,9,11,0,0,0,none,none
+gen9natdexdraft-2428661679,[Gen 9] NatDex Draft,9,singles,34,1756168963,1756169701,738,ferguma,p1,benny22223,1,4,3,290.0,399.0,146.0,10.0,2,20,19,0,0,0,none,none
+gen9natdexdraft-2428661679,[Gen 9] NatDex Draft,9,singles,34,1756168963,1756169701,738,benny22223,p2,ferguma,0,3,6,399.0,302.0,0.0,18.182,4,22,21,0,0,0,none,none
+gen9draft-2315299424,[Gen 9] Draft,9,singles,36,1741464031,1741464858,827,Donjozo,p1,cookiecorner,1,5,4,528.0,343.0,25.0,7.407,2,27,15,0,0,0,none,none
+gen9draft-2315299424,[Gen 9] Draft,9,singles,36,1741464031,1741464858,827,cookiecorner,p2,Donjozo,0,2,6,306.0,528.0,131.0,4.348,1,23,15,0,0,0,none,none
+gen9draft-2371200667,[Gen 9] Draft,9,singles,44,1748124452,1748125738,1286,Pakuiui,p1,the_loogie,1,6,4,352.0,433.0,42.0,0.0,0,30,17,0,0,0,none,none
+gen9draft-2371200667,[Gen 9] Draft,9,singles,44,1748124452,1748125738,1286,the_loogie,p2,Pakuiui,0,3,6,433.0,427.0,0.0,19.355,6,31,23,0,0,0,none,none
+gen9natdexdraft-2428669328,[Gen 9] NatDex Draft,9,singles,27,1756169881,1756170400,519,jp789012,p1,nysleepy,0,3,6,327.0,302.0,0.0,12.5,2,16,16,0,0,0,none,none
+gen9natdexdraft-2428669328,[Gen 9] NatDex Draft,9,singles,27,1756169881,1756170400,519,nysleepy,p2,jp789012,1,6,3,302.0,402.0,0.0,5.0,1,20,10,0,0,0,none,none
+gen9draft-2314109566,[Gen 9] Draft,9,singles,25,1741308055,1741308940,885,oberon123,p1,Zrik,1,6,3,338.0,177.0,0.0,0.0,0,18,8,0,0,0,none,none
+gen9draft-2314109566,[Gen 9] Draft,9,singles,25,1741308055,1741308940,885,Zrik,p2,oberon123,0,3,6,177.0,338.0,0.0,6.667,1,15,13,0,0,0,none,none
+gen9draft-2370614932,[Gen 9] Draft,9,singles,32,1748043601,1748044630,1029,oberon123,p1,Clanksie,1,6,4,412.0,360.0,0.0,5.556,1,18,19,0,0,0,none,none
+gen9draft-2370614932,[Gen 9] Draft,9,singles,32,1748043601,1748044630,1029,Clanksie,p2,oberon123,0,4,6,332.0,412.0,0.0,8.0,2,25,12,0,0,0,none,none
+gen9natdexdraft-2428034046,[Gen 9] NatDex Draft,9,singles,26,1756089504,1756090587,1083,blakbackjk,p1,the_loogie,0,3,6,366.0,407.0,0.0,0.0,0,12,16,0,0,0,none,none
+gen9natdexdraft-2428034046,[Gen 9] NatDex Draft,9,singles,26,1756089504,1756090587,1083,the_loogie,p2,blakbackjk,1,5,3,407.0,366.0,0.0,19.048,4,21,13,0,0,0,none,none
+gen9draft-2314915101,[Gen 9] Draft,9,singles,33,1741406584,1741407731,1147,Koreki,p1,cool260,0,3,6,373.0,431.0,31.0,5.263,1,19,16,0,1,1,none,zoroark-hisui
+gen9draft-2314915101,[Gen 9] Draft,9,singles,33,1741406584,1741407731,1147,cool260,p2,Koreki,1,4,3,308.0,398.0,0.0,18.519,5,27,13,0,1,1,none,zoroark-hisui
+gen9draft-2370534197,[Gen 9] Draft,9,singles,57,1748034194,1748035644,1450,Catalyxx,p1,nysleepy,0,3,6,690.0,528.0,107.0,18.919,7,37,24,0,0,0,none,none
+gen9draft-2370534197,[Gen 9] Draft,9,singles,57,1748034194,1748035644,1450,nysleepy,p2,Catalyxx,1,6,4,485.0,824.0,402.0,0.0,0,40,19,0,0,0,none,none
+gen9natdexdraft-2427915501,[Gen 9] NatDex Draft,9,singles,16,1756074988,1756075309,321,Ninfire,p1,nom2.0,1,6,0,242.0,182.0,0.0,27.273,3,11,9,0,0,0,none,none
+gen9natdexdraft-2427915501,[Gen 9] NatDex Draft,9,singles,16,1756074988,1756075309,321,nom2.0,p2,Ninfire,0,0,6,182.0,242.0,0.0,12.5,1,8,12,0,0,0,none,none
+gen9draft-2371084039,[Gen 9] Draft,9,singles,22,1748111004,1748111465,461,Deven711,p1,bombirdiero,0,1,6,189.0,70.0,58.0,0.0,0,9,9,0,0,0,none,none
+gen9draft-2371084039,[Gen 9] Draft,9,singles,22,1748111004,1748111465,461,bombirdiero,p2,Deven711,1,6,1,58.0,189.0,166.0,0.0,0,20,4,0,0,0,none,none
+gen9natdexdraft-2427925499,[Gen 9] NatDex Draft,9,singles,32,1756076213,1756077152,939,cool260,p1,saurass,0,3,6,304.0,378.0,0.0,18.182,4,22,16,0,0,0,none,none
+gen9natdexdraft-2427925499,[Gen 9] NatDex Draft,9,singles,32,1756076213,1756077152,939,saurass,p2,cool260,1,6,3,378.0,304.0,99.0,4.348,1,23,13,0,0,0,none,none
+gen9draft-2370912870,[Gen 9] Draft,9,singles,26,1748091200,1748091755,555,jp789012,p1,Zrik,1,6,1,61.0,367.0,0.0,0.0,0,22,6,0,0,0,none,none
+gen9draft-2370912870,[Gen 9] Draft,9,singles,26,1748091200,1748091755,555,Zrik,p2,jp789012,0,1,6,367.0,61.0,0.0,0.0,0,19,11,0,0,0,none,none
+gen9natdexdraft-2428003915,[Gen 9] NatDex Draft,9,singles,29,1756085829,1756086601,772,Puptup,p1,therealtoad999,1,5,1,489.0,264.0,0.0,9.091,2,22,10,0,0,0,none,none
+gen9natdexdraft-2428003915,[Gen 9] NatDex Draft,9,singles,29,1756085829,1756086601,772,therealtoad999,p2,Puptup,0,1,6,264.0,556.0,42.0,0.0,0,15,16,0,0,0,none,none
+gen9draft-2321267690,[Gen 9] Draft,9,singles,18,1742176065,1742176590,525,cool260,p1,ferguma,0,0,6,168.0,173.0,0.0,7.692,1,13,10,1,0,1,zoroark-hisui,none
+gen9draft-2321267690,[Gen 9] Draft,9,singles,18,1742176065,1742176590,525,ferguma,p2,cool260,1,6,0,148.0,186.0,0.0,33.333,5,15,9,1,0,1,zoroark-hisui,none
+gen9draft-2376074414,[Gen 9] Draft,9,singles,54,1748740619,1748741333,714,Donjozo,p1,cool260,1,6,0,407.0,466.0,275.0,9.677,3,31,29,0,0,0,none,none
+gen9draft-2376074414,[Gen 9] Draft,9,singles,54,1748740619,1748741333,714,cool260,p2,Donjozo,0,0,6,382.0,407.0,0.0,2.632,1,38,20,0,0,0,none,none
+gen9natdexdraft-2427189135,[Gen 9] NatDex Draft,9,singles,14,1755976272,1755976637,365,Deven711,p1,Seattle SEWATTLES,0,3,6,169.0,311.0,0.0,37.5,3,8,10,0,0,0,none,none
+gen9natdexdraft-2427189135,[Gen 9] NatDex Draft,9,singles,14,1755976272,1755976637,365,Seattle SEWATTLES,p2,Deven711,1,6,3,311.0,169.0,0.0,0.0,0,14,4,0,0,0,none,none
+gen9draft-2321194054,[Gen 9] Draft,9,singles,31,1742168015,1742168350,335,Seattle Sewattles,p1,Donjozo,1,6,3,439.0,397.0,101.0,0.0,0,25,10,0,0,0,none,none
+gen9draft-2321194054,[Gen 9] Draft,9,singles,31,1742168015,1742168350,335,Donjozo,p2,Seattle Sewattles,0,3,6,397.0,439.0,96.0,0.0,0,22,14,0,0,0,none,none
+gen9draft-2376581479,[Gen 9] Draft,9,singles,40,1748812920,1748813811,891,cookiecorner,p1,saurass,0,0,6,526.0,495.0,87.0,0.0,0,28,12,0,0,0,none,none
+gen9draft-2376581479,[Gen 9] Draft,9,singles,40,1748812920,1748813811,891,saurass,p2,cookiecorner,1,6,0,398.0,526.0,248.0,12.903,4,31,14,0,0,0,none,none
+gen9natdexdraft-2428654400,[Gen 9] NatDex Draft,9,singles,19,1756168098,1756168915,817,Destroyva,p1,adekunle,0,3,6,159.0,232.0,0.0,30.769,4,13,11,0,0,0,none,none
+gen9natdexdraft-2428654400,[Gen 9] NatDex Draft,9,singles,19,1756168098,1756168915,817,adekunle,p2,Destroyva,1,6,3,232.0,183.0,0.0,7.143,1,14,8,0,0,0,none,none
+gen9draft-2321303572,[Gen 9] Draft,9,singles,30,1742180118,1742181012,894,Zrik,p1,cookiecorner,1,5,2,374.0,196.0,25.0,13.636,3,22,11,0,0,0,none,none
+gen9draft-2321303572,[Gen 9] Draft,9,singles,30,1742180118,1742181012,894,cookiecorner,p2,Zrik,0,2,6,159.0,374.0,26.0,0.0,0,18,15,0,0,0,none,none
+gen9draft-2376689860,[Gen 9] Draft,9,singles,45,1748826434,1748827369,935,blakbackjk,p1,koreki,0,2,6,712.0,353.0,0.0,7.317,3,41,13,0,0,0,none,none
+gen9draft-2376689860,[Gen 9] Draft,9,singles,45,1748826434,1748827369,935,koreki,p2,blakbackjk,1,6,2,353.0,805.0,401.0,10.714,3,28,21,0,0,0,none,none
+gen9natdexdraft-2428692001,[Gen 9] NatDex Draft,9,singles,21,1756172612,1756173128,516,mrkillza,p1,Catalyxx,0,0,6,296.0,343.0,0.0,0.0,0,15,8,0,0,0,none,none
+gen9natdexdraft-2428692001,[Gen 9] NatDex Draft,9,singles,21,1756172612,1756173128,516,Catalyxx,p2,mrkillza,1,6,0,343.0,296.0,0.0,0.0,0,18,5,0,0,0,none,none
+gen9draft-2321198945,[Gen 9] Draft,9,singles,25,1742168543,1742169064,521,jp789012,p1,radicate,1,6,4,450.0,402.0,0.0,18.182,4,22,11,0,0,0,none,none
+gen9draft-2321198945,[Gen 9] Draft,9,singles,25,1742168543,1742169064,521,radicate,p2,jp789012,0,4,6,378.0,450.0,0.0,0.0,0,17,11,0,0,0,none,none
+gen9draft-2385483229,[Gen 9] Draft,9,singles,37,1750019463,1750020188,725,nom2.0,p1,clissimo,1,6,2,759.0,303.0,45.0,14.286,4,28,13,0,0,0,none,none
+gen9draft-2385483229,[Gen 9] Draft,9,singles,37,1750019463,1750020188,725,clissimo,p2,nom2.0,0,2,6,303.0,765.0,299.0,0.0,0,26,13,0,0,0,none,none
+gen9natdexdraft-2427061090,[Gen 9] NatDex Draft,9,singles,29,1755961714,1755962669,955,oberon123,p1,clissimo,1,6,4,421.0,388.0,50.0,4.762,1,21,12,0,0,0,none,none
+gen9natdexdraft-2427061090,[Gen 9] NatDex Draft,9,singles,29,1755961714,1755962669,955,clissimo,p2,oberon123,0,3,6,322.0,421.0,0.0,5.556,1,18,14,0,0,0,none,none
+gen9draft-2385438122,[Gen 9] Draft,9,singles,26,1750014229,1750015258,1029,Destroyva,p1,PKMNSGaming!,0,2,6,221.0,485.0,18.0,20.0,3,15,16,0,0,0,none,none
+gen9draft-2385438122,[Gen 9] Draft,9,singles,26,1750014229,1750015258,1029,PKMNSGaming!,p2,Destroyva,1,6,3,404.0,258.0,0.0,15.0,3,20,12,0,0,0,none,none
+gen9natdexdraft-2428675262,[Gen 9] NatDex Draft,9,singles,27,1756170608,1756171402,794,Zrik,p1,cookiecorner,0,3,6,222.0,357.0,93.0,5.0,1,20,11,0,0,0,none,none
+gen9natdexdraft-2428675262,[Gen 9] NatDex Draft,9,singles,27,1756170608,1756171402,794,cookiecorner,p2,Zrik,1,6,3,293.0,222.0,0.0,4.348,1,23,8,0,0,0,none,none
+gen9draft-2385556245,[Gen 9] Draft,9,singles,43,1750028458,1750029380,922,PupTup,p1,Ninfire,0,4,6,521.0,514.0,100.0,3.704,1,27,18,0,0,0,none,none
+gen9draft-2385556245,[Gen 9] Draft,9,singles,43,1750028458,1750029380,922,Ninfire,p2,PupTup,1,6,4,514.0,558.0,146.0,3.226,1,31,17,0,0,0,none,none
+gen9natdexdraft-2428023675,[Gen 9] NatDex Draft,9,singles,37,1756088241,1756089405,1164,pkmnsgaming!,p1,clanksie,1,5,2,453.0,395.0,0.0,19.231,5,26,16,0,0,0,none,none
+gen9natdexdraft-2428023675,[Gen 9] NatDex Draft,9,singles,37,1756088241,1756089405,1164,clanksie,p2,pkmnsgaming!,0,2,6,395.0,526.0,0.0,21.429,6,28,18,0,0,0,none,none
+gen9draft-2326335059,[Gen 9] Draft,9,singles,21,1742766150,1742766582,432,oberon123,p1,Deven711,0,3,6,98.0,244.0,0.0,9.091,1,11,9,0,0,0,none,none
+gen9draft-2326335059,[Gen 9] Draft,9,singles,21,1742766150,1742766582,432,Deven711,p2,oberon123,1,6,3,244.0,111.0,0.0,0.0,0,14,9,0,0,0,none,none
+gen9draft-2326516860,[Gen 9] Draft,9,singles,37,1742786042,1742786984,942,Ninfire,p1,Zrik,0,2,6,427.0,403.0,6.0,17.391,4,23,21,0,0,0,none,none
+gen9draft-2326516860,[Gen 9] Draft,9,singles,37,1742786042,1742786984,942,Zrik,p2,Ninfire,1,5,3,397.0,449.0,19.0,12.903,4,31,12,0,0,0,none,none
+gen9draft-2326478962,[Gen 9] Draft,9,singles,55,1742781613,1742782639,1026,jp789012,p1,Catalyxx,1,6,3,379.0,508.0,200.0,10.256,4,39,22,0,0,0,none,none
+gen9draft-2326478962,[Gen 9] Draft,9,singles,55,1742781613,1742782639,1026,Catalyxx,p2,jp789012,0,3,6,470.0,578.0,391.0,15.909,7,44,21,0,0,0,none,none
+gen9draft-2326447397,[Gen 9] Draft,9,singles,34,1742778112,1742778889,777,seattle sewattles,p1,ferguma,0,4,6,251.0,351.0,28.0,3.704,1,27,11,0,0,0,none,none
+gen9draft-2326447397,[Gen 9] Draft,9,singles,34,1742778112,1742778889,777,ferguma,p2,seattle sewattles,1,5,5,351.0,264.0,0.0,19.048,4,21,19,0,0,0,none,none
+gen9draft-2331620555,[Gen 9] Draft,9,singles,24,1743381380,1743381757,377,Deven711,p1,ferguma,0,4,6,318.0,341.0,19.0,20.0,3,15,13,0,0,0,none,none
+gen9draft-2331620555,[Gen 9] Draft,9,singles,24,1743381380,1743381757,377,ferguma,p2,Deven711,1,6,4,335.0,324.0,0.0,18.182,4,22,11,0,0,0,none,none
+gen9draft-2371212424,[Gen 9] Draft,9,singles,31,1748125873,1748126783,910,saurass,p1,Destroyva,1,6,2,398.0,313.0,83.0,10.0,2,20,15,0,0,0,none,none
+gen9draft-2371212424,[Gen 9] Draft,9,singles,31,1748125873,1748126783,910,Destroyva,p2,saurass,0,2,6,313.0,404.0,0.0,19.048,4,21,17,0,0,0,none,none
+gen9natdexdraft-2432741483,[Gen 9] NatDex Draft,9,singles,41,1756695443,1756696529,1086,benny22223,p1,therealtoad999,0,2,6,492.0,580.0,119.0,14.706,5,34,17,0,0,0,none,none
+gen9natdexdraft-2432741483,[Gen 9] NatDex Draft,9,singles,41,1756695443,1756696529,1086,therealtoad999,p2,benny22223,1,6,2,476.0,492.0,60.0,10.0,3,30,17,0,0,0,none,none
+gen9draft-2331666301,[Gen 9] Draft,9,singles,65,1743386422,1743387923,1501,Zrik,p1,jp789012,1,5,5,802.0,922.0,305.0,0.0,0,47,17,0,0,0,none,none
+gen9draft-2331666301,[Gen 9] Draft,9,singles,65,1743386422,1743387923,1501,jp789012,p2,Zrik,0,5,6,922.0,802.0,446.0,1.818,1,55,15,0,0,0,none,none
+gen9draft-2369927830,[Gen 9] Draft,9,singles,42,1747961450,1747962348,898,Donjozo,p1,clissimo,1,5,2,476.0,731.0,462.0,3.03,1,33,11,0,0,0,none,none
+gen9draft-2369927830,[Gen 9] Draft,9,singles,42,1747961450,1747962348,898,clissimo,p2,Donjozo,0,2,6,718.0,494.0,24.0,3.226,1,31,16,0,0,0,none,none
+gen9natdexdraft-2432604257,[Gen 9] NatDex Draft,9,singles,52,1756678635,1756679840,1205,nom2.0,p1,blakbackjk,1,6,2,766.0,399.0,110.0,6.25,2,32,24,0,0,0,none,none
+gen9natdexdraft-2432604257,[Gen 9] NatDex Draft,9,singles,52,1756678635,1756679840,1205,blakbackjk,p2,nom2.0,0,1,6,340.0,771.0,373.0,8.824,3,34,23,0,0,0,none,none
+gen9draft-2371565085,[Gen 9] Draft,9,singles,34,1748181699,1748182412,713,Puptup,p1,koreki,1,6,2,557.0,299.0,30.0,0.0,0,26,10,0,0,0,none,none
+gen9draft-2371565085,[Gen 9] Draft,9,singles,34,1748181699,1748182412,713,koreki,p2,Puptup,0,2,6,257.0,575.0,46.0,15.789,3,19,18,0,0,0,none,none
+gen9natdexdraft-2432671114,[Gen 9] NatDex Draft,9,singles,43,1756686696,1756687617,921,ferguma,p1,Ninfire,0,3,6,261.0,306.0,127.0,9.091,2,22,22,0,0,0,none,none
+gen9natdexdraft-2432671114,[Gen 9] NatDex Draft,9,singles,43,1756686696,1756687617,921,Ninfire,p2,ferguma,1,6,3,234.0,273.0,0.0,0.0,0,25,20,0,0,0,none,none
+gen9draft-2385589137,[Gen 9] Draft,9,singles,24,1750033046,1750033787,741,blakbackjk,p1,Zrik,0,3,6,356.0,408.0,10.0,0.0,0,16,11,0,0,0,none,none
+gen9draft-2385589137,[Gen 9] Draft,9,singles,24,1750033046,1750033787,741,Zrik,p2,blakbackjk,1,6,3,408.0,356.0,44.0,11.111,2,18,10,0,0,0,none,none
+gen9natdexdraft-2432723987,[Gen 9] NatDex Draft,9,singles,28,1756693237,1756694023,786,the_loogie,p1,nysleepy,0,1,6,366.0,288.0,0.0,0.0,0,19,11,0,0,0,none,none
+gen9natdexdraft-2432723987,[Gen 9] NatDex Draft,9,singles,28,1756693237,1756694023,786,nysleepy,p2,the_loogie,1,5,1,282.0,366.0,0.0,5.263,1,19,12,0,0,0,none,none
+gen9draft-2385619583,[Gen 9] Draft,9,singles,39,1750037259,1750037949,690,cookiecorner,p1,Deven711,1,6,3,336.0,402.0,0.0,3.846,1,26,16,0,0,0,none,none
+gen9draft-2385619583,[Gen 9] Draft,9,singles,39,1750037259,1750037949,690,Deven711,p2,cookiecorner,0,3,6,402.0,373.0,150.0,3.846,1,26,19,0,0,0,none,none
+gen9natdexdraft-2430025225,[Gen 9] NatDex Draft,9,singles,30,1756337004,1756337759,755,cool260,p1,puptup,1,6,3,319.0,486.0,0.0,5.0,1,20,14,0,0,0,none,none
+gen9natdexdraft-2430025225,[Gen 9] NatDex Draft,9,singles,30,1756337004,1756337759,755,puptup,p2,cool260,0,2,6,486.0,319.0,0.0,0.0,0,15,18,0,0,0,none,none
+gen9draft-2337072857,[Gen 9] Draft,9,singles,31,1743995605,1743996168,563,ferguma,p1,Zrik,1,6,2,427.0,355.0,150.0,18.519,5,27,11,0,0,0,none,none
+gen9draft-2337072857,[Gen 9] Draft,9,singles,31,1743995605,1743996168,563,Zrik,p2,ferguma,0,2,6,355.0,452.0,0.0,25.0,4,16,20,0,0,0,none,none
+gen9draft-2385640210,[Gen 9] Draft,9,singles,23,1750040128,1750040762,634,cool260,p1,NYSleepy,0,3,6,251.0,364.0,0.0,0.0,0,17,8,0,0,0,none,none
+gen9draft-2385640210,[Gen 9] Draft,9,singles,23,1750040128,1750040762,634,NYSleepy,p2,cool260,1,6,4,303.0,311.0,47.0,12.5,2,16,12,0,0,0,none,none
+gen9natdexdraft-2432680833,[Gen 9] NatDex Draft,9,singles,23,1756687891,1756688511,620,jp789012,p1,saurass,0,2,6,184.0,310.0,0.0,8.333,1,12,13,0,0,0,none,none
+gen9natdexdraft-2432680833,[Gen 9] NatDex Draft,9,singles,23,1756687891,1756688511,620,saurass,p2,jp789012,1,6,2,310.0,184.0,0.0,15.789,3,19,9,0,0,0,none,none
+gen9draft-2374828349,[Gen 9] Draft,9,singles,40,1748571888,1748572489,601,Pakuiui,p1,jp789012,1,6,5,502.0,426.0,0.0,14.706,5,34,13,0,0,0,none,none
+gen9draft-2374828349,[Gen 9] Draft,9,singles,40,1748571888,1748572489,601,jp789012,p2,Pakuiui,0,4,6,356.0,552.0,295.0,3.571,1,28,13,0,0,0,none,none
+gen9natdexdraft-2433351172,[Gen 9] NatDex Draft,9,singles,32,1756773895,1756774636,741,Deven711,p1,Zrik,1,6,4,276.0,482.0,146.0,9.524,2,21,16,0,0,0,none,none
+gen9natdexdraft-2433351172,[Gen 9] NatDex Draft,9,singles,32,1756773895,1756774636,741,Zrik,p2,Deven711,0,3,6,451.0,282.0,12.0,0.0,0,17,18,0,0,0,none,none
+gen9draft-2374082948,[Gen 9] Draft,9,singles,18,1748480740,1748481193,453,Krookodilo,p1,oberon123,1,6,3,55.0,228.0,0.0,0.0,0,16,5,0,0,0,none,none
+gen9draft-2374082948,[Gen 9] Draft,9,singles,18,1748480740,1748481193,453,oberon123,p2,Krookodilo,0,3,6,228.0,105.0,0.0,15.385,2,13,8,0,0,0,none,none
+gen9natdexdraft-2431353535,[Gen 9] NatDex Draft,9,singles,26,1756504846,1756505850,1004,oberon123,p1,cookiecorner,1,5,5,444.0,447.0,12.0,5.263,1,19,13,0,0,0,none,none
+gen9natdexdraft-2431353535,[Gen 9] NatDex Draft,9,singles,26,1756504846,1756505850,1004,cookiecorner,p2,oberon123,0,3,6,435.0,463.0,0.0,13.333,2,15,15,0,0,0,none,none
+gen9draft-2376743199,[Gen 9] Draft,9,singles,31,1748833533,1748834273,740,Catalyxx,p1,Hunkadunks,1,6,0,186.0,172.0,73.0,0.0,0,22,7,0,0,0,none,none
+gen9draft-2376743199,[Gen 9] Draft,9,singles,31,1748833533,1748834273,740,Hunkadunks,p2,Catalyxx,0,0,6,172.0,204.0,36.0,14.815,4,27,14,0,0,0,none,none
+gen9natdexdraft-2432499957,[Gen 9] NatDex Draft,9,singles,27,1756667357,1756668310,953,Catalyxx,p1,clissimo,1,4,1,320.0,254.0,0.0,17.647,3,17,15,0,0,0,none,none
+gen9natdexdraft-2432499957,[Gen 9] NatDex Draft,9,singles,27,1756667357,1756668310,953,clissimo,p2,Catalyxx,0,1,4,248.0,320.0,31.0,23.529,4,17,15,0,0,0,none,none
+gen9draft-2380702491,[Gen 9] Draft,9,singles,28,1749351537,1749352365,828,Clanksie,p1,PKMNSGaming!,0,1,6,413.0,181.0,0.0,5.0,1,20,10,0,0,0,none,none
+gen9draft-2380702491,[Gen 9] Draft,9,singles,28,1749351537,1749352365,828,PKMNSGaming!,p2,Clanksie,1,6,2,181.0,472.0,155.0,13.636,3,22,12,0,0,0,none,none
+gen9natdexdraft-2432757923,[Gen 9] NatDex Draft,9,singles,19,1756697615,1756698382,767,Destroyva,p1,clanksie,0,1,6,222.0,190.0,0.0,23.077,3,13,12,0,0,0,none,none
+gen9natdexdraft-2432757923,[Gen 9] NatDex Draft,9,singles,19,1756697615,1756698382,767,clanksie,p2,Destroyva,1,5,1,190.0,222.0,0.0,25.0,3,12,11,0,0,0,none,none
+gen9draft-2380114838,[Gen 9] Draft,9,singles,30,1749263952,1749264593,641,nom2.0,p1,radicate,1,5,2,261.0,341.0,0.0,54.545,12,22,20,0,0,0,none,none
+gen9draft-2380114838,[Gen 9] Draft,9,singles,30,1749263952,1749264593,641,radicate,p2,nom2.0,0,2,6,316.0,261.0,9.0,12.5,2,16,20,0,0,0,none,none
+gen9natdexdraft-2430806649,[Gen 9] NatDex Draft,9,singles,42,1756434426,1756435894,1468,mrkillza,p1,seattle sewattles,0,2,6,311.0,407.0,50.0,0.0,0,31,13,0,0,0,none,none
+gen9natdexdraft-2430806649,[Gen 9] NatDex Draft,9,singles,42,1756434426,1756435894,1468,seattle sewattles,p2,mrkillza,1,5,3,407.0,405.0,0.0,2.857,1,35,11,0,0,0,none,none
+gen9draft-2381242206,[Gen 9] Draft,9,singles,22,1749430735,1749431501,766,Ninfire,p1,the_loogie,1,4,3,339.0,400.0,0.0,6.25,1,16,9,0,0,0,none,none
+gen9draft-2381242206,[Gen 9] Draft,9,singles,22,1749430735,1749431501,766,the_loogie,p2,Ninfire,0,3,6,400.0,351.0,0.0,14.286,2,14,14,0,0,0,none,none
+gen9natdexdraft-2432698213,[Gen 9] NatDex Draft,9,singles,28,1756690052,1756691110,1058,adekunle,p1,PKMNSGaming!,0,3,6,467.0,353.0,0.0,0.0,0,19,13,0,0,0,none,none
+gen9natdexdraft-2432698213,[Gen 9] NatDex Draft,9,singles,28,1756690052,1756691110,1058,PKMNSGaming!,p2,adekunle,1,6,5,280.0,480.0,0.0,15.0,3,20,15,0,0,0,none,none
+gen9natdexdraft-2436527980,[Gen 9] NatDex Draft,9,singles,34,1757189461,1757190678,1217,oberon123,p1,saurass,1,6,4,402.0,436.0,51.0,9.091,2,22,14,0,0,0,none,none
+gen9natdexdraft-2436527980,[Gen 9] NatDex Draft,9,singles,34,1757189461,1757190678,1217,saurass,p2,oberon123,0,4,6,339.0,409.0,57.0,28.571,6,21,20,0,0,0,none,none
+gen9draft-2394685753,[Gen 9] Draft,9,singles,23,1751329843,1751330620,777,bombirdiero,p1,PKMNSGaming!,0,5,6,238.0,422.0,24.0,0.0,0,17,8,0,0,0,none,none
+gen9draft-2394685753,[Gen 9] Draft,9,singles,23,1751329843,1751330620,777,PKMNSGaming!,p2,bombirdiero,1,5,5,380.0,238.0,0.0,0.0,0,14,11,0,0,0,none,none
+gen9draft-2394632121,[Gen 9] Draft,9,singles,36,1751322746,1751323922,1176,Ninfire,p1,Catalyxx,1,6,5,391.0,553.0,146.0,4.0,1,25,17,0,0,0,none,none
+gen9draft-2394632121,[Gen 9] Draft,9,singles,36,1751322746,1751323922,1176,Catalyxx,p2,Ninfire,0,5,6,451.0,435.0,0.0,0.0,0,23,15,0,0,0,none,none
+gen9draft-2393926116,[Gen 9] Draft,9,singles,43,1751222094,1751222878,784,nom2.0,p1,jp789012,1,5,3,572.0,514.0,129.0,28.571,10,35,21,0,0,0,none,none
+gen9draft-2393926116,[Gen 9] Draft,9,singles,43,1751222094,1751222878,784,jp789012,p2,nom2.0,0,3,6,394.0,578.0,0.0,9.375,3,32,18,0,0,0,none,none
+gen9natdexdraft-2437223788,[Gen 9] NatDex Draft,9,singles,19,1757289640,1757290513,873,Puptup,p1,adekunle,0,2,6,215.0,203.0,0.0,10.0,1,10,12,0,0,0,none,none
+gen9natdexdraft-2437223788,[Gen 9] NatDex Draft,9,singles,19,1757289640,1757290513,873,adekunle,p2,Puptup,1,6,2,203.0,215.0,0.0,0.0,0,14,9,0,0,0,none,none
+gen9draft-2389861621,[Gen 9] Draft,9,singles,30,1750632701,1750633645,944,Catalyxx,p1,Zrik,1,6,4,248.0,427.0,0.0,0.0,0,20,11,0,0,0,none,none
+gen9draft-2389861621,[Gen 9] Draft,9,singles,30,1750632701,1750633645,944,Zrik,p2,Catalyxx,0,4,6,427.0,248.0,0.0,13.636,3,22,12,0,0,0,none,none
+gen9draft-2389758793,[Gen 9] Draft,9,singles,37,1750620250,1750621071,821,bombirdiero,p1,nysleepy,0,2,6,613.0,322.0,0.0,7.143,2,28,18,0,0,0,none,none
+gen9draft-2389758793,[Gen 9] Draft,9,singles,37,1750620250,1750621071,821,nysleepy,p2,bombirdiero,1,6,2,322.0,728.0,512.0,4.0,1,25,13,0,0,0,none,none
+gen9draft-2389840816,[Gen 9] Draft,9,singles,28,1750630034,1750630507,473,jp789012,p1,Deven711,1,6,1,562.0,115.0,0.0,0.0,0,28,2,0,0,0,none,none
+gen9draft-2389840816,[Gen 9] Draft,9,singles,28,1750630034,1750630507,473,Deven711,p2,jp789012,0,1,6,90.0,562.0,157.0,5.556,1,18,13,0,0,0,none,none
+gen9natdexdraft-2437303274,[Gen 9] NatDex Draft,9,singles,34,1757299858,1757300838,980,clanksie,p1,nom2.0,0,2,6,404.0,462.0,189.0,0.0,0,24,10,0,0,0,none,none
+gen9natdexdraft-2437303274,[Gen 9] NatDex Draft,9,singles,34,1757299858,1757300838,980,nom2.0,p2,clanksie,1,6,2,462.0,529.0,150.0,28.571,8,28,14,0,0,0,none,none
+gen9draft-2389777675,[Gen 9] Draft,9,singles,18,1750622448,1750622839,391,Koreki,p1,PKMNSGaming!,0,1,6,99.0,247.0,50.0,14.286,1,7,12,0,0,0,none,none
+gen9draft-2389777675,[Gen 9] Draft,9,singles,18,1750622448,1750622839,391,PKMNSGaming!,p2,Koreki,1,6,1,234.0,99.0,0.0,20.0,3,15,8,0,0,0,none,none
+gen9draft-2389298586,[Gen 9] Draft,9,singles,24,1750547560,1750548203,643,nom2.0,p1,saurass,1,6,1,501.0,268.0,0.0,10.526,2,19,9,0,0,0,none,none
+gen9draft-2389298586,[Gen 9] Draft,9,singles,24,1750547560,1750548203,643,saurass,p2,nom2.0,0,1,6,268.0,526.0,200.0,11.765,2,17,13,0,0,0,none,none
+gen9draft-2388841710,[Gen 9] Draft,9,singles,21,1750474959,1750475502,543,Donjozo,p1,Ninfire,0,3,6,402.0,431.0,0.0,17.647,3,17,11,0,0,0,none,none
+gen9draft-2388841710,[Gen 9] Draft,9,singles,21,1750474959,1750475502,543,Ninfire,p2,Donjozo,1,5,3,364.0,402.0,0.0,0.0,0,16,8,0,0,0,none,none
+gen9natdexdraft-2437077818,[Gen 9] NatDex Draft,9,singles,72,1757272099,1757273711,1612,ferguma,p1,PKMNSGaming!,1,6,5,999.0,444.0,50.0,0.0,0,56,21,0,0,0,none,none
+gen9natdexdraft-2437077818,[Gen 9] NatDex Draft,9,singles,72,1757272099,1757273711,1612,PKMNSGaming!,p2,ferguma,0,5,6,420.0,1116.0,0.0,28.261,13,46,40,0,0,0,none,none
+gen9natdexdraft-2440684293,[Gen 9] NatDex Draft,9,singles,31,1757736217,1757737330,1113,oberon123,p1,nysleepy,0,2,6,369.0,308.0,0.0,12.5,2,16,20,0,0,0,none,none
+gen9natdexdraft-2440684293,[Gen 9] NatDex Draft,9,singles,31,1757736217,1757737330,1113,nysleepy,p2,oberon123,1,6,2,302.0,369.0,0.0,10.0,2,20,14,0,0,0,none,none
+gen9natdexdraft-2441742255,[Gen 9] NatDex Draft,9,singles,52,1757896229,1757897738,1509,adekunle,p1,seattle sewattles,0,4,6,518.0,657.0,351.0,6.818,3,44,15,0,0,0,none,none
+gen9natdexdraft-2441742255,[Gen 9] NatDex Draft,9,singles,52,1757896229,1757897738,1509,seattle sewattles,p2,adekunle,1,6,4,498.0,531.0,0.0,10.811,4,37,20,0,0,0,none,none
+gen9natdexdraft-2441196067,[Gen 9] NatDex Draft,9,singles,23,1757811600,1757812340,740,Catalyxx,p1,nom2.0,0,2,6,286.0,299.0,0.0,36.364,4,11,14,0,0,0,none,none
+gen9natdexdraft-2441196067,[Gen 9] NatDex Draft,9,singles,23,1757811600,1757812340,740,nom2.0,p2,Catalyxx,1,6,2,299.0,286.0,54.0,5.882,1,17,9,0,0,0,none,none
+gen9natdexdraft-2441720240,[Gen 9] NatDex Draft,9,singles,39,1757893530,1757894370,840,Ninfire,p1,ferguma,0,2,6,306.0,262.0,0.0,13.636,3,22,26,0,0,0,none,none
+gen9natdexdraft-2441720240,[Gen 9] NatDex Draft,9,singles,39,1757893530,1757894370,840,ferguma,p2,Ninfire,1,6,2,176.0,306.0,100.0,8.696,2,23,17,0,0,0,none,none
+gen9natdexdraft-2446581925,[Gen 9] NatDex Draft,9,singles,42,1758503261,1758504362,1101,nysleepy,p1,seattle sewattles,1,6,3,604.0,358.0,50.0,3.333,1,30,16,0,0,0,none,none
+gen9natdexdraft-2446581925,[Gen 9] NatDex Draft,9,singles,42,1758503261,1758504362,1101,seattle sewattles,p2,nysleepy,0,2,6,265.0,604.0,0.0,40.0,8,20,34,0,0,0,none,none
+gen9natdexdraft-2446593669,[Gen 9] NatDex Draft,9,singles,54,1758504736,1758505446,710,nom2.0,p1,ferguma,0,5,6,600.0,338.0,25.0,18.421,7,38,29,0,0,0,none,none
+gen9natdexdraft-2446593669,[Gen 9] NatDex Draft,9,singles,54,1758504736,1758505446,710,ferguma,p2,nom2.0,1,4,5,320.0,673.0,235.0,7.407,2,27,28,0,0,0,none,none
+gen9natdexdraft-2451381028,[Gen 9] NatDex Draft,9,singles,77,1759111657,1759112793,1136,nysleepy,p1,ferguma,0,4,6,746.0,915.0,158.0,20.37,11,54,38,0,0,0,none,none
+gen9natdexdraft-2451381028,[Gen 9] NatDex Draft,9,singles,77,1759111657,1759112793,1136,ferguma,p2,nysleepy,1,4,4,702.0,746.0,339.0,6.0,3,50,29,0,0,0,none,none
